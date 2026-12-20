@@ -1,6 +1,7 @@
 import { Space_Grotesk, Instrument_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_CONFIG } from "@/lib/constants";
+import Script from "next/script";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import "./globals.css";
@@ -109,6 +110,13 @@ export default function RootLayout({ children }) {
         </main>
         <Footer />
         <Analytics />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-948X1VDD6J" strategy="afterInteractive" />
+        <Script id="divo-google-analytics" strategy="afterInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-948X1VDD6J');
+        `}</Script>
       </body>
     </html>
   );
