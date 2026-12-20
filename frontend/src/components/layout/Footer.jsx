@@ -7,25 +7,24 @@ const columns = [
   {
     title: "Company",
     links: [
-      { label: "Services", href: "#services" },
-      { label: "Case Studies", href: "#case-studies" },
-      { label: "Process", href: "#process" },
+      { label: "Services", href: "/#services" },
+      { label: "Case Studies", href: "/#case-studies" },
+      { label: "Process", href: "/#process" },
     ],
   },
   {
     title: "Services",
     links: [
-      { label: "Web Development", href: "#services" },
-      { label: "SEO", href: "#services" },
-      { label: "Google Ads", href: "#services" },
+      { label: "Web Development", href: "/#services" },
+      { label: "SEO", href: "/#services" },
+      { label: "Google Ads", href: "/#services" },
     ],
   },
   {
     title: "Connect",
     links: [
-      { label: "Instagram", href: SITE_CONFIG.social.instagram },
-      { label: "LinkedIn", href: SITE_CONFIG.social.linkedin },
-      { label: "Facebook", href: SITE_CONFIG.social.facebook },
+      { label: "WhatsApp", href: SITE_CONFIG.whatsappUrl },
+      { label: "Call us", href: `tel:+${SITE_CONFIG.whatsapp}` },
     ],
   },
 ];

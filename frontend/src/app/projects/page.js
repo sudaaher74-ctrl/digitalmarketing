@@ -2,6 +2,7 @@ import CaseStudies from "@/components/sections/CaseStudies";
 import GalaxyBackground from "@/components/ui/GalaxyBackground";
 
 export const metadata = {
+  alternates: { canonical: "/projects" },
   title: "Projects | Divo",
   description: "View our portfolio of case studies and successful digital marketing projects.",
 };

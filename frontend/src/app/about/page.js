@@ -2,6 +2,7 @@ import { TEAM_MEMBERS } from "@/lib/constants";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: "About Us | Divo",
   description: "Learn more about the team behind Divo and our mission to deliver exceptional digital experiences.",
 };

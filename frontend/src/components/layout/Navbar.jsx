@@ -92,7 +92,7 @@ export default function Navbar() {
                 </Link>
               )
             ))}
-            <a href={`https://wa.me/${SITE_CONFIG.whatsapp}`} target="_blank" rel="noopener noreferrer" className="btn-lime !py-2.5 !px-5 !text-sm">
+            <a href={SITE_CONFIG.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-lime !py-2.5 !px-5 !text-sm">
               Get in touch →
             </a>
           </div>
@@ -160,7 +160,7 @@ export default function Navbar() {
                 )
               ))}
               <a
-                href={`https://wa.me/${SITE_CONFIG.whatsapp}`}
+                href={SITE_CONFIG.whatsappUrl}
                 target="_blank" rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}
                 className="btn-lime w-full justify-center mt-5"

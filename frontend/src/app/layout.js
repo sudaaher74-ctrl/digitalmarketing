@@ -1,4 +1,6 @@
 import { Space_Grotesk, Instrument_Sans } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import { SITE_CONFIG } from "@/lib/constants";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import "./globals.css";
@@ -17,6 +19,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
+  metadataBase: new URL(SITE_CONFIG.url),
+  alternates: { canonical: "/" },
   icons: {
     icon: "/divo-logo.jpg?v=2",
     shortcut: "/divo-logo.jpg?v=2",
@@ -46,9 +50,9 @@ export const metadata = {
       "We create powerful digital experiences that generate leads, increase sales, and build strong brands.",
     images: [
       {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "/divo-logo.jpg",
+        width: 6144,
+        height: 4096,
         alt: "Divo - Digital Marketing Agency",
       },
     ],
@@ -58,7 +62,7 @@ export const metadata = {
     title: "Divo | Digital Marketing Agency",
     description:
       "We create powerful digital experiences that generate leads, increase sales, and build strong brands.",
-    images: ["/og-image.png"],
+    images: ["/divo-logo.jpg"],
   },
   robots: {
     index: true,
@@ -87,11 +91,7 @@ export default function RootLayout({ children }) {
       contactType: "customer service",
       availableLanguage: ["English", "Hindi"],
     },
-    sameAs: [
-      "https://instagram.com/youragencyname",
-      "https://facebook.com/youragencyname",
-      "https://linkedin.com/company/youragencyname",
-    ],
+    logo: `${SITE_CONFIG.url}/divo-logo.jpg`,
   };
 
   return (
@@ -108,6 +108,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

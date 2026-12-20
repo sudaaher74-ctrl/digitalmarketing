@@ -17,6 +17,7 @@ export async function generateMetadata({ params }) {
   
   return {
     title: `${study.title} | Case Study | Divo`,
+    alternates: { canonical: `/projects/${slug}` },
     description: study.challenge,
   };
 }

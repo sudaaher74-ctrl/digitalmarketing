@@ -55,7 +55,7 @@ export default function Hero() {
 
             <div className="flex flex-wrap gap-4">
               <Magnetic>
-                <a href={`https://wa.me/${SITE_CONFIG.whatsapp}`} target="_blank" rel="noopener noreferrer" className="btn-glass">Get in touch →</a>
+                <a href={SITE_CONFIG.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-glass">Get in touch →</a>
               </Magnetic>
               <Magnetic>
                 <a href="#case-studies" className="btn-glass-outline">View Our Work</a>

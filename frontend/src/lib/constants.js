@@ -2,15 +2,13 @@
 export const SITE_CONFIG = {
   name: "Divo",
   tagline: "Digital Marketing & Web Solutions",
-  email: "hello@youragencyname.com",
+  email: null,
+  url: "https://divo.co.in",
+  whatsappUrl: "https://wa.me/918767067884?text=Hi%20Divo%2C%20I%27d%20like%20to%20discuss%20a%20project.",
   phone: "+91 87670 67884",
   address: "Mumbai, Maharashtra, India",
   whatsapp: "918767067884",
-  social: {
-    instagram: "https://instagram.com/youragencyname",
-    facebook: "https://facebook.com/youragencyname",
-    linkedin: "https://linkedin.com/company/youragencyname",
-  },
+  social: {},
 };
 
 export const NAV_LINKS = [
