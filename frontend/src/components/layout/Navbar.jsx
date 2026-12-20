@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiOutlineBars3, HiXMark } from "react-icons/hi2";
 import Link from "next/link";
+import Image from "next/image";
 import { SITE_CONFIG, CASE_STUDIES } from "@/lib/constants";
 
 const NAV_LINKS = [
@@ -16,11 +17,8 @@ const NAV_LINKS = [
 
 const Logo = () => (
   <div className="flex items-center gap-3">
-    <span
-      className="w-[38px] h-[38px] grid place-items-center text-[#0B0B0D] font-bold text-base"
-      style={{ background: "var(--lime)", fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
-    >
-      D
+    <span className="relative block w-12 h-12 shrink-0 overflow-hidden rounded-lg bg-white">
+      <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="48px" className="object-cover" />
     </span>
     <span className="text-lg font-semibold text-white" style={{ fontFamily: "var(--font-heading)" }}>
       Divo

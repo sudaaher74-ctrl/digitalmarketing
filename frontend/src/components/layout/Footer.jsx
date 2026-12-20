@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const columns = [
@@ -36,7 +37,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 pb-14">
           <div>
             <div className="flex items-center gap-3 mb-4.5" style={{ marginBottom: 18 }}>
-              <span className="w-[38px] h-[38px] grid place-items-center text-[#0B0B0D] font-bold text-base" style={{ background: "var(--lime)", fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}>D</span>
+              <span className="relative block w-12 h-12 shrink-0 overflow-hidden rounded-lg bg-white">
+      <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="48px" className="object-cover" />
+    </span>
               <span className="text-lg font-semibold text-white" style={{ fontFamily: "var(--font-heading)" }}>Divo</span>
             </div>
             <p className="text-[var(--muted)] text-[15px] max-w-[260px]">
