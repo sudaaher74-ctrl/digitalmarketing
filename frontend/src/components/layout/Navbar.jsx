@@ -20,10 +20,10 @@ const Logo = () => (
       className="w-[38px] h-[38px] grid place-items-center text-[#0B0B0D] font-bold text-base"
       style={{ background: "var(--lime)", fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
     >
-      YA
+      D
     </span>
     <span className="text-lg font-semibold text-white" style={{ fontFamily: "var(--font-heading)" }}>
-      My Agency
+      Divo
     </span>
   </div>
 );
