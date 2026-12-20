@@ -17,6 +17,11 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
+  icons: {
+    icon: "/divo-logo.jpg?v=2",
+    shortcut: "/divo-logo.jpg?v=2",
+    apple: "/divo-logo.jpg?v=2",
+  },
   title: "Divo | Digital Marketing & Web Development Agency",
   description:
     "We help businesses grow through powerful digital marketing strategies, high-converting websites, SEO optimization, Google Ads, and branding solutions. Get a free consultation today.",
