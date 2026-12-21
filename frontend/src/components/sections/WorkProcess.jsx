@@ -88,31 +88,31 @@ export default function WorkProcess() {
             />
           </svg>
 
-          {/* 3x2 Grid of Pinned Note Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 relative z-10">
+          {/* Horizontal Swipe Carousel on Mobile, 3x2 Grid on Tablet/Desktop */}
+          <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8 lg:gap-10 overflow-x-auto sm:overflow-visible pt-5 pb-4 px-1 sm:px-0 snap-x snap-mandatory relative z-10">
             {PROCESS_STEPS.map((step, i) => {
               const theme = CARD_THEMES[i % CARD_THEMES.length];
 
               return (
                 <motion.div
                   key={step.step}
-                  initial={{ opacity: 0, y: 40, rotate: theme.tilt * 2 }}
-                  whileInView={{ opacity: 1, y: 0, rotate: theme.tilt }}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   whileHover={{
                     rotate: 0,
                     y: -8,
                     scale: 1.02,
                     transition: { type: "spring", stiffness: 300, damping: 20 },
                   }}
-                  viewport={{ once: true, amount: 0.25 }}
+                  viewport={{ once: true, amount: 0.2 }}
                   transition={{
                     type: "spring",
                     stiffness: 160,
                     damping: 18,
-                    delay: (i % 3) * 0.08,
+                    delay: (i % 3) * 0.06,
                   }}
-                  className="relative p-3.5 rounded-[26px] shadow-[0_18px_38px_-14px_rgba(15,23,42,0.18)] cursor-default"
-                  style={{ background: theme.frame }}
+                  className="shrink-0 w-[265px] sm:w-auto snap-center relative p-2.5 sm:p-3.5 rounded-[22px] sm:rounded-[26px] shadow-[0_14px_30px_-12px_rgba(15,23,42,0.16)] cursor-default sm:[transform:rotate(var(--tilt))]"
+                  style={{ background: theme.frame, "--tilt": `${theme.tilt}deg` }}
                 >
                   {/* 3D Push-Pin */}
                   <motion.div
@@ -136,7 +136,7 @@ export default function WorkProcess() {
                   </motion.div>
 
                   {/* Crisp White Inner Note Card */}
-                  <div className="bg-white rounded-[18px] p-6 sm:p-7 min-h-[210px] flex flex-col justify-between shadow-inner">
+                  <div className="bg-white rounded-[15px] sm:rounded-[18px] p-5 sm:p-7 min-h-[170px] sm:min-h-[210px] flex flex-col justify-between shadow-inner">
                     <div className="flex items-center justify-between mb-5">
                       <span
                         className="text-2xl font-bold text-[#0F172A]/85"

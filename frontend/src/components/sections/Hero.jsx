@@ -6,10 +6,10 @@ import { SITE_CONFIG, CLIENTS } from "@/lib/constants";
 
 export default function Hero() {
   return (
-    <section id="hero" className="bg-white pt-2.5 sm:pt-3.5 px-2.5 sm:px-5 pb-4">
-      {/* Rounded Sky + Clouds Hero Container */}
+    <section id="hero" className="bg-white pt-0 px-0 sm:pt-3.5 sm:px-5 pb-3 sm:pb-4">
+      {/* Full-screen edge-to-edge on mobile; rounded sky+clouds card on sm+ */}
       <div
-        className="relative overflow-hidden rounded-[26px] sm:rounded-[34px] max-w-[1400px] mx-auto min-h-[540px] sm:min-h-[620px] flex flex-col items-center justify-center pt-[110px] pb-16 px-5 sm:px-10"
+        className="relative overflow-hidden rounded-none sm:rounded-[34px] max-w-[1400px] mx-auto min-h-[100svh] sm:min-h-[620px] flex flex-col items-center justify-center pt-[88px] sm:pt-[110px] pb-12 sm:pb-16 px-5 sm:px-10"
         style={{
           backgroundImage: `linear-gradient(180deg, rgba(28, 114, 204, 0.35) 0%, rgba(28, 114, 204, 0.08) 55%, rgba(255,255,255,0.12) 100%), url('/hero-clouds.jpg')`,
           backgroundSize: "cover",
@@ -72,8 +72,8 @@ export default function Hero() {
           </div>
 
           {/* Rating line */}
-          <div className="mt-10">
-            <div className="inline-flex flex-col items-center px-5 py-2 rounded-full bg-white/70 backdrop-blur-md border border-white/80 shadow-xs">
+          <div className="mt-8 sm:mt-10">
+            <div className="inline-flex flex-col items-center px-4 sm:px-5 py-1.5 sm:py-2 rounded-full bg-white/75 backdrop-blur-md border border-white/80 shadow-xs">
               <div className="text-xs font-semibold text-[#0F172A]">
                 Rated 4.9/5 by our clients
               </div>
@@ -86,7 +86,7 @@ export default function Hero() {
       </div>
 
       {/* Client Marquee Strip on Pure White */}
-      <div className="max-w-[1200px] mx-auto pt-8 pb-2">
+      <div className="max-w-[1200px] mx-auto pt-5 sm:pt-8 pb-1 sm:pb-2">
         <div className="marquee">
           <div className="mq-track">
             {[...CLIENTS, ...CLIENTS].map((client, i) => (

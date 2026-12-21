@@ -17,7 +17,7 @@ export default function CaseStudies() {
           lede="Explore how we design, build, and scale digital experiences for ambitious brands."
         />
 
-        <div className="flex flex-col gap-8">
+        <div className="flex flex-col gap-5 sm:gap-8">
           {CASE_STUDIES.map((study, i) => {
             const isReversed = i % 2 === 1;
             const cleanDomain = study.link.replace(/^https?:\/\//, "");
@@ -29,13 +29,13 @@ export default function CaseStudies() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.55, delay: 0.05 }}
-                className="group rounded-3xl bg-white border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:border-slate-300/80 transition-all duration-300"
+                className="group rounded-2xl sm:rounded-3xl bg-white border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:border-slate-300/80 transition-all duration-300"
               >
                 <div className="grid lg:grid-cols-12 items-stretch">
                   {/* Visual Website Homescreen Preview */}
                   <Link
                     href={`/projects/${study.slug}`}
-                    className={`lg:col-span-7 bg-[#F5F7FA] p-5 sm:p-8 lg:p-10 flex items-center justify-center relative overflow-hidden ${
+                    className={`lg:col-span-7 bg-[#F5F7FA] p-3.5 sm:p-8 lg:p-10 flex items-center justify-center relative overflow-hidden ${
                       isReversed ? "lg:order-2" : "lg:order-1"
                     }`}
                   >
@@ -68,7 +68,7 @@ export default function CaseStudies() {
 
                   {/* Editorial Content & Metrics */}
                   <div
-                    className={`lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between ${
+                    className={`lg:col-span-5 p-5 sm:p-10 flex flex-col justify-between ${
                       isReversed ? "lg:order-1" : "lg:order-2"
                     }`}
                   >

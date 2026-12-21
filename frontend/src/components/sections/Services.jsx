@@ -92,7 +92,7 @@ export default function Services() {
           lede="A full-stack marketing team — from the site your customers land on to the campaigns that get them there."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-5 auto-rows-[minmax(270px,auto)]">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-3.5 md:gap-5 auto-rows-auto md:auto-rows-[minmax(270px,auto)]">
           {SERVICES.map((service, i) => {
             const isLarge = i === 0 || i === 3;
             const spanClass = isLarge ? "md:col-span-2" : "md:col-span-1";
@@ -106,7 +106,7 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.5, delay: i * 0.06 }}
-                className={`group flex flex-col justify-between p-7 sm:p-8 rounded-3xl shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${spanClass} ${theme.bg}`}
+                className={`group flex flex-col justify-between p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${spanClass} ${theme.bg}`}
               >
                 <div className="flex justify-between items-start mb-6">
                   <span

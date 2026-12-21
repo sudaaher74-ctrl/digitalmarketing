@@ -126,8 +126,8 @@ export default function Testimonials() {
           </p>
         </motion.div>
 
-        {/* Staggered Interactive Card Cluster */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-7 lg:gap-4 items-start relative">
+        {/* Horizontal Swipe on Mobile, Staggered Cluster on Desktop */}
+        <div className="flex md:grid md:grid-cols-2 lg:grid-cols-12 gap-5 lg:gap-4 overflow-x-auto md:overflow-visible pb-6 pt-3 px-2 md:px-0 snap-x snap-mandatory items-stretch md:items-start relative">
           {TESTIMONIALS.map((t, i) => {
             const style = CARD_STYLES[i % CARD_STYLES.length];
             const initials = t.name
@@ -147,12 +147,8 @@ export default function Testimonials() {
               <motion.div
                 key={t.name}
                 onClick={() => setActiveCard(i)}
-                style={{
-                  ...scrollMotion,
-                  zIndex: isActive ? 40 : 10 + i,
-                }}
-                initial={{ opacity: 0, y: 36, rotate: style.baseRotate * 1.4 }}
-                whileInView={{ opacity: 1, y: 0, rotate: style.baseRotate }}
+                initial={{ opacity: 0, y: 28 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 whileHover={{
                   rotate: 0,
                   y: -10,
@@ -166,7 +162,12 @@ export default function Testimonials() {
                   damping: 18,
                   delay: i * 0.08,
                 }}
-                className={`relative cursor-pointer rounded-2xl p-7 sm:p-8 flex flex-col justify-between transition-shadow duration-300 ${style.positionClass}`}
+                className={`shrink-0 w-[82vw] max-w-[320px] md:w-auto md:max-w-none snap-center relative cursor-pointer rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-shadow duration-300 md:[transform:rotate(var(--tilt))] ${style.positionClass}`}
+                style={{
+                  ...scrollMotion,
+                  "--tilt": `${style.baseRotate}deg`,
+                  zIndex: isActive ? 40 : 10 + i,
+                }}
               >
                 {/* Card Body with Solid Neo-Brutalist Shadow */}
                 <div

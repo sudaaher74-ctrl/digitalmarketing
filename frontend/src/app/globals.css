@@ -202,8 +202,8 @@ select.form-input option { background: var(--canvas); color: var(--text); }
 .reveal.in { opacity: 1; transform: none; }
 
 @media (max-width: 768px) {
-  .section { padding: 68px 0; }
-  .container { padding-left: 20px; padding-right: 20px; }
+  .section { padding: 44px 0; }
+  .container { padding-left: 16px; padding-right: 16px; }
 }
 
 /* ===== GLASS CARD ===== */
