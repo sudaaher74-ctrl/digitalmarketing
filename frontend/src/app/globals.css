@@ -5,11 +5,13 @@
   --canvas: #FFFFFF;
   --panel: #F8FAFC;
   --card: #FFFFFF;
-  --lime: #D8FF5E;
-  --lime-hover: #E2FF82;
-  --sky: #2B85E4;
-  --sky-light: #7EC2F7;
-  --violet: #7C3AED;
+  --lime: #10D95E;
+  --lime-hover: #06B6D4;
+  --sky: #2563EB;
+  --sky-light: #06B6D4;
+  --violet: #8B5CF6;
+  --pink: #EC4899;
+  --brand-gradient: linear-gradient(135deg, #10D95E 0%, #06B6D4 28%, #2563EB 56%, #8B5CF6 78%, #EC4899 100%);
   --hair: rgba(15, 23, 42, 0.08);
   --text: #0F172A;
   --muted: #475569;
@@ -19,9 +21,9 @@
   --bg-primary: #FFFFFF;
   --bg-secondary: #F8FAFC;
   --bg-tertiary: #F1F5F9;
-  --color-primary: #D8FF5E;
-  --color-secondary: #2B85E4;
-  --color-accent: #D8FF5E;
+  --color-primary: #2563EB;
+  --color-secondary: #8B5CF6;
+  --color-accent: #10D95E;
   --color-text: #0F172A;
   --color-text-secondary: #475569;
   --color-text-muted: #64748B;
@@ -33,9 +35,9 @@
 @theme inline {
   --color-background: var(--canvas);
   --color-foreground: var(--text);
-  --color-primary: #D8FF5E;
-  --color-secondary: #2B85E4;
-  --color-accent: #D8FF5E;
+  --color-primary: #2563EB;
+  --color-secondary: #8B5CF6;
+  --color-accent: #10D95E;
   --font-sans: var(--font-body);
   --font-heading: var(--font-heading);
 }
@@ -65,7 +67,7 @@ h1, h2, h3, h4, .display {
   font-weight: 700;
 }
 
-::selection { background: var(--lime); color: #0F172A; }
+::selection { background: #2563EB; color: #FFFFFF; }
 
 /* ===== SCROLLBAR ===== */
 ::-webkit-scrollbar { width: 8px; }
@@ -125,15 +127,15 @@ h1, h2, h3, h4, .display {
   border-radius: 9999px;
 }
 .btn-lime, .btn-primary {
-  background: var(--lime);
-  color: #0F172A;
-  border-color: var(--lime);
-  box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.14);
+  background: var(--brand-gradient);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.35), 0 4px 12px -4px rgba(236, 72, 153, 0.25);
 }
 .btn-lime:hover, .btn-primary:hover {
-  background: var(--lime-hover);
+  background: var(--brand-gradient);
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.2);
+  box-shadow: 0 14px 32px -6px rgba(37, 99, 235, 0.45), 0 6px 16px -4px rgba(236, 72, 153, 0.35);
 }
 .btn-outline:hover, .btn-secondary:hover {
   transform: translateY(-2px);

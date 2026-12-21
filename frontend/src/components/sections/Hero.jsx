@@ -60,11 +60,14 @@ export default function Hero() {
                 href={SITE_CONFIG.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 pl-6 pr-2 py-2 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#0F172A] bg-[#D8FF5E] hover:bg-[#E2FF82] transition-all shadow-lg"
-                style={{ fontFamily: "var(--font-heading)" }}
+                className="inline-flex items-center gap-2.5 pl-6 pr-2 py-2 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-white transition-all shadow-lg hover:-translate-y-0.5"
+                style={{
+                  fontFamily: "var(--font-heading)",
+                  background: "var(--brand-gradient)",
+                }}
               >
                 Get Started
-                <span className="w-8 h-8 rounded-full bg-[#0F172A] text-white grid place-items-center text-sm">
+                <span className="w-8 h-8 rounded-full bg-white text-[#0F172A] grid place-items-center text-sm font-bold">
                   ↗
                 </span>
               </a>

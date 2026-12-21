@@ -17,11 +17,11 @@ export default function AboutPage() {
         <div className="rounded-3xl bg-[#F8FAFC] border border-slate-200/80 p-7 sm:p-12 lg:p-14 mb-16 relative overflow-hidden">
           <div
             className="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full opacity-20 blur-[90px]"
-            style={{ background: "#2B85E4" }}
+            style={{ background: "#06B6D4" }}
           />
           <div className="max-w-3xl relative z-10">
             <span
-              className="inline-block uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider mb-4"
+              className="inline-block uppercase px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-semibold tracking-wider mb-4"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Who We Are
@@ -62,7 +62,7 @@ export default function AboutPage() {
                   <div
                     className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 flex items-center justify-center rounded-2xl text-2xl sm:text-3xl font-bold text-white shadow-sm"
                     style={{
-                      background: idx === 0 ? "#2B85E4" : "#111315",
+                      background: idx === 0 ? "#2563EB" : "#8B5CF6",
                       fontFamily: "var(--font-heading)",
                     }}
                   >
@@ -75,7 +75,7 @@ export default function AboutPage() {
                     >
                       {member.name}
                     </h3>
-                    <p className="text-sm sm:text-base font-semibold text-[#2B85E4] mb-2">
+                    <p className="text-sm sm:text-base font-semibold text-[#2563EB] mb-2">
                       {member.role}
                     </p>
                     {member.phone && (
@@ -121,24 +121,27 @@ export default function AboutPage() {
         </section>
 
         {/* Bottom CTA */}
-        <div className="mt-16 rounded-3xl bg-[#111315] text-white p-7 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div
+          className="mt-16 rounded-3xl text-white p-7 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6"
+          style={{ background: "linear-gradient(135deg, #06B6D4 0%, #2563EB 55%, #8B5CF6 100%)" }}
+        >
           <div>
             <h3 className="text-2xl font-bold mb-1" style={{ fontFamily: "var(--font-heading)" }}>
               Ready to grow your brand?
             </h3>
-            <p className="text-white/70 text-sm">
+            <p className="text-white/85 text-sm">
               Let&apos;s discuss your website, SEO, or marketing goals.
             </p>
           </div>
           <div className="flex flex-wrap gap-3 w-full sm:w-auto">
-            <Link href="/projects" className="btn-outline !bg-white/10 !text-white !border-white/20 hover:!bg-white/20">
+            <Link href="/projects" className="btn-outline !bg-white/15 !text-white !border-white/25 hover:!bg-white/25">
               View Work
             </Link>
             <a
               href={SITE_CONFIG.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-lime"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#2563EB] font-semibold text-sm hover:bg-white/90 transition-colors"
             >
               Get in Touch ↗
             </a>

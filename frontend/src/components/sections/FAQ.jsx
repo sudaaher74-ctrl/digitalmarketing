@@ -50,7 +50,7 @@ export default function FAQ() {
                   <span
                     className={`shrink-0 w-9 h-9 rounded-full grid place-items-center text-lg font-bold transition-all duration-300 ${
                       open
-                        ? "bg-[#D8FF5E] text-[#0F172A] rotate-45"
+                        ? "bg-[#2563EB] text-white rotate-45"
                         : "bg-white text-[#0F172A] border border-slate-200"
                     }`}
                   >

@@ -6,12 +6,12 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import { PROCESS_STEPS, SITE_CONFIG } from "@/lib/constants";
 
 const CARD_THEMES = [
-  { frame: "#2B85E4", pin: "#111315", icon: "💬", tilt: -2.5 },
-  { frame: "#111315", pin: "#2B85E4", icon: "🔍", tilt: 2.2 },
-  { frame: "#D8FF5E", pin: "#111315", icon: "🧭", tilt: -1.8 },
-  { frame: "#111315", pin: "#10D95E", icon: "🎨", tilt: 2.5 },
-  { frame: "#2B85E4", pin: "#D8FF5E", icon: "🚀", tilt: -2.0 },
-  { frame: "#10D95E", pin: "#111315", icon: "📈", tilt: 1.8 },
+  { frame: "#10D95E", pin: "#2563EB", icon: "💬", tilt: -2.5 },
+  { frame: "#06B6D4", pin: "#8B5CF6", icon: "🔍", tilt: 2.2 },
+  { frame: "#2563EB", pin: "#10D95E", icon: "🧭", tilt: -1.8 },
+  { frame: "#8B5CF6", pin: "#EC4899", icon: "🎨", tilt: 2.5 },
+  { frame: "#EC4899", pin: "#06B6D4", icon: "🚀", tilt: -2.0 },
+  { frame: "linear-gradient(135deg, #10D95E 0%, #06B6D4 40%, #2563EB 75%, #EC4899 100%)", pin: "#2563EB", icon: "📈", tilt: 1.8 },
 ];
 
 export default function WorkProcess() {
@@ -56,7 +56,7 @@ export default function WorkProcess() {
             </span>
             <div className="w-24 h-1.5 rounded-full bg-slate-100 overflow-hidden">
               <motion.div
-                className="h-full rounded-full bg-[#2B85E4]"
+                className="h-full rounded-full bg-[#2563EB]"
                 style={{ scaleX: smoothProgress, transformOrigin: "left" }}
               />
             </div>
@@ -80,7 +80,7 @@ export default function WorkProcess() {
             />
             <motion.path
               d="M 200 150 C 350 110, 450 190, 600 150 C 750 110, 850 190, 1000 150 C 1100 190, 1100 340, 980 390 C 820 450, 720 410, 600 450 C 450 490, 350 410, 200 450"
-              stroke="#2B85E4"
+              stroke="#2563EB"
               strokeWidth="3"
               strokeDasharray="8 8"
               strokeLinecap="round"

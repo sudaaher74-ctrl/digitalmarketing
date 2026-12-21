@@ -6,22 +6,22 @@ import { TESTIMONIALS } from "@/lib/constants";
 
 const CARD_STYLES = [
   {
-    bg: "#DCFF70", // Divo Lime
-    avatarBg: "#0F172A",
+    bg: "#ECFDF5", // Soft Logo Emerald Tint
+    avatarBg: "#10D95E",
     baseRotate: -6,
     positionClass: "lg:col-start-1 lg:col-end-7 lg:row-start-1 lg:mt-4 z-10",
     sparklePos: "-top-4 -right-4",
   },
   {
-    bg: "#FBCFE8", // Logo Pink Pastel
-    avatarBg: "#2B85E4",
+    bg: "#FDF2F8", // Soft Logo Pink Tint
+    avatarBg: "#EC4899",
     baseRotate: 5,
     positionClass: "lg:col-start-7 lg:col-end-13 lg:row-start-1 lg:mt-8 z-20",
     sparklePos: "-bottom-4 -right-4",
   },
   {
-    bg: "#FFFFFF", // Crisp White
-    avatarBg: "#10B981",
+    bg: "#EFF6FF", // Soft Logo Blue Tint
+    avatarBg: "#2563EB",
     baseRotate: -2,
     positionClass: "lg:col-start-4 lg:col-end-10 lg:row-start-2 lg:-mt-12 z-30",
     sparklePos: "-bottom-4 -right-3",
@@ -106,7 +106,7 @@ export default function Testimonials() {
           className="text-center mb-14"
         >
           <span
-            className="text-xs uppercase tracking-[1.6px] font-semibold text-[#2B85E4] block mb-3"
+            className="text-xs uppercase tracking-[1.6px] font-semibold text-[#2563EB] block mb-3"
             style={{ fontFamily: "var(--font-heading)" }}
           >
             05 — Client Testimonials

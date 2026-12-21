@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({ params }) {
       <div className="container max-w-[1040px]">
         <Link
           href="/#services"
-          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-[#2B85E4] transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-[#2563EB] transition-colors mb-8"
           style={{ fontFamily: "var(--font-heading)" }}
         >
           ← All Services
@@ -134,7 +134,7 @@ export default async function ServiceDetailPage({ params }) {
 
         <div className="rounded-3xl bg-[#F8FAFC] border border-slate-200/80 p-7 sm:p-12 mb-12">
           <span
-            className="inline-block uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider mb-4"
+            className="inline-block uppercase px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-semibold tracking-wider mb-4"
             style={{ fontFamily: "var(--font-heading)" }}
           >
             {service.eyebrow}
@@ -180,7 +180,7 @@ export default async function ServiceDetailPage({ params }) {
               key={d.title}
               className="rounded-2xl bg-white border border-slate-200/80 p-6 shadow-xs"
             >
-              <div className="w-7 h-7 rounded-full bg-[#D8FF5E] text-[#0F172A] grid place-items-center text-xs font-bold mb-4">
+              <div className="w-7 h-7 rounded-full bg-[#10D95E] text-white grid place-items-center text-xs font-bold mb-4">
                 ✓
               </div>
               <h3

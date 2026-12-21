@@ -63,7 +63,7 @@ export default function Footer() {
                 <a
                   key={l.label}
                   href={l.href}
-                  className="block text-slate-600 text-[14.5px] py-1.5 hover:text-[#2B85E4] transition-colors"
+                  className="block text-slate-600 text-[14.5px] py-1.5 hover:text-[#2563EB] transition-colors"
                 >
                   {l.label}
                 </a>

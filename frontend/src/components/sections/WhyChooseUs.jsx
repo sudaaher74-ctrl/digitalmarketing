@@ -32,11 +32,11 @@ export default function WhyChooseUs() {
             }}
           >
             A digital growth partner dedicated to building{" "}
-            <span className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#7EC2F7] text-[#0F172A] align-middle mx-1 text-base">
+            <span className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#06B6D4] text-white align-middle mx-1 text-base">
               ⚡
             </span>{" "}
             faster <span className="text-slate-400 font-normal">and</span>{" "}
-            <span className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#D8FF5E] text-[#0F172A] align-middle mx-1 text-base">
+            <span className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#EC4899] text-white align-middle mx-1 text-base">
               ✦
             </span>{" "}
             <span className="text-slate-500">more profitable brands</span>
@@ -53,7 +53,7 @@ export default function WhyChooseUs() {
             transition={{ duration: 0.5 }}
             className="col-span-2 md:col-span-1 relative rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:min-h-[340px] flex flex-col justify-between overflow-hidden"
             style={{
-              background: "linear-gradient(160deg, #1E78CE 0%, #4EA4EB 65%, #90CBFA 100%)",
+              background: "linear-gradient(155deg, #10D95E 0%, #06B6D4 48%, #2563EB 100%)",
             }}
           >
             <div className="flex items-center justify-between">
@@ -104,9 +104,9 @@ export default function WhyChooseUs() {
             <div className="mt-4">
               <div className="flex -space-x-2 mb-2.5 sm:mb-4">
                 {[
-                  { init: "AE", bg: "#1E78CE" },
-                  { init: "MF", bg: "#6C63FF" },
-                  { init: "OS", bg: "#10B981" },
+                  { init: "AE", bg: "#10D95E" },
+                  { init: "MF", bg: "#06B6D4" },
+                  { init: "OS", bg: "#2563EB" },
                   { init: "BK", bg: "#EC4899" },
                 ].map((av) => (
                   <span
@@ -132,9 +132,12 @@ export default function WhyChooseUs() {
             transition={{ duration: 0.5, delay: 0.16 }}
             className="col-span-1 flex flex-col gap-3 sm:gap-5 md:min-h-[340px]"
           >
-            {/* Top Neon Lime Card */}
-            <div className="flex-1 rounded-2xl sm:rounded-3xl p-4 sm:p-7 bg-[#D8FF5E] text-[#0F172A] flex flex-col justify-between">
-              <div className="text-[11px] sm:text-xs font-medium text-[#0F172A]/75">
+            {/* Top Logo Violet-to-Pink Card */}
+            <div
+              className="flex-1 rounded-2xl sm:rounded-3xl p-4 sm:p-7 text-white flex flex-col justify-between"
+              style={{ background: "linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%)" }}
+            >
+              <div className="text-[11px] sm:text-xs font-medium text-white/85">
                 Avg Revenue Lift
               </div>
               <div className="mt-2">
@@ -144,15 +147,15 @@ export default function WhyChooseUs() {
                 >
                   +67%
                 </div>
-                <p className="text-[#0F172A]/80 text-[11px] sm:text-sm leading-relaxed">
+                <p className="text-white/90 text-[11px] sm:text-sm leading-relaxed">
                   Conversion-focused web design, SEO &amp; Google Ads.
                 </p>
               </div>
             </div>
 
-            {/* Bottom Dark Charcoal Card */}
-            <div className="rounded-2xl sm:rounded-3xl px-4 sm:px-7 py-3.5 sm:py-6 bg-[#111315] text-white flex items-center justify-between">
-              <span className="text-[11px] sm:text-xs text-white/70 font-medium">
+            {/* Bottom Logo Blue Card */}
+            <div className="rounded-2xl sm:rounded-3xl px-4 sm:px-7 py-3.5 sm:py-6 bg-[#2563EB] text-white flex items-center justify-between">
+              <span className="text-[11px] sm:text-xs text-white/80 font-medium">
                 Support
               </span>
               <span

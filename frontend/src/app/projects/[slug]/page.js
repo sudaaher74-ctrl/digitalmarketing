@@ -46,7 +46,7 @@ export default async function ProjectPage({ params }) {
         {/* Back Breadcrumb */}
         <Link
           href="/projects"
-          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-[#2B85E4] transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-[#2563EB] transition-colors mb-8"
           style={{ fontFamily: "var(--font-heading)" }}
         >
           <span>←</span> All Case Studies
@@ -56,7 +56,7 @@ export default async function ProjectPage({ params }) {
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-12 border-b border-slate-200/80">
           <div className="lg:col-span-5">
             <span
-              className="inline-block uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider mb-4"
+              className="inline-block uppercase px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-semibold tracking-wider mb-4"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               {study.category}
@@ -156,11 +156,13 @@ export default async function ProjectPage({ params }) {
             {study.metrics.map((m, idx) => (
               <div
                 key={m.l}
-                className={`rounded-2xl p-6 flex flex-col justify-center ${
-                  idx === 0
-                    ? "bg-[#111315] text-white"
-                    : "bg-[#D8FF5E] text-[#0F172A]"
-                }`}
+                className="rounded-2xl p-6 flex flex-col justify-center text-white"
+                style={{
+                  background:
+                    idx === 0
+                      ? "linear-gradient(135deg, #10D95E 0%, #06B6D4 100%)"
+                      : "linear-gradient(135deg, #2563EB 0%, #8B5CF6 60%, #EC4899 100%)",
+                }}
               >
                 <div
                   className="text-3xl sm:text-4xl font-bold"
@@ -168,11 +170,7 @@ export default async function ProjectPage({ params }) {
                 >
                   {m.v}
                 </div>
-                <div
-                  className={`text-xs uppercase tracking-wider font-medium mt-1.5 ${
-                    idx === 0 ? "text-white/70" : "text-[#0F172A]/75"
-                  }`}
-                >
+                <div className="text-xs uppercase tracking-wider font-medium mt-1.5 text-white/85">
                   {m.l}
                 </div>
               </div>
@@ -190,7 +188,7 @@ export default async function ProjectPage({ params }) {
               >
                 <div className="flex items-center gap-3 mb-4">
                   <span
-                    className="text-xs font-bold px-2.5 py-1 rounded-full bg-sky-50 text-[#2B85E4]"
+                    className="text-xs font-bold px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB]"
                     style={{ fontFamily: "var(--font-heading)" }}
                   >
                     {String(idx + 1).padStart(2, "0")}
@@ -217,7 +215,7 @@ export default async function ProjectPage({ params }) {
                         key={i}
                         className="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-xs flex items-start gap-3.5"
                       >
-                        <span className="w-6 h-6 rounded-full bg-[#D8FF5E] text-[#0F172A] grid place-items-center shrink-0 text-xs font-bold mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-[#10D95E] text-white grid place-items-center shrink-0 text-xs font-bold mt-0.5">
                           ✓
                         </span>
                         <div className="text-[14.5px] leading-relaxed text-slate-600">
@@ -261,7 +259,7 @@ export default async function ProjectPage({ params }) {
                                 key={j}
                                 className="text-slate-600 text-[14px] leading-relaxed flex items-start gap-2.5 bg-white p-3.5 rounded-xl border border-slate-200/60"
                               >
-                                <span className="text-[#2B85E4] font-bold mt-0.5">•</span>
+                                <span className="text-[#2563EB] font-bold mt-0.5">•</span>
                                 <div>
                                   <strong className="text-[#0F172A] font-semibold">
                                     {cleanHeading(subItem.label)}
@@ -284,7 +282,7 @@ export default async function ProjectPage({ params }) {
         <div className="mt-16 pt-10 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-6">
           <Link
             href={`/projects/${nextStudy.slug}`}
-            className="group flex items-center gap-4 p-4 pr-6 rounded-2xl bg-[#F8FAFC] border border-slate-200/80 hover:border-[#2B85E4] transition-colors w-full sm:w-auto"
+            className="group flex items-center gap-4 p-4 pr-6 rounded-2xl bg-[#F8FAFC] border border-slate-200/80 hover:border-[#2563EB] transition-colors w-full sm:w-auto"
           >
             <div className="relative w-16 h-12 rounded-lg overflow-hidden shrink-0 border border-slate-200">
               <Image
@@ -300,7 +298,7 @@ export default async function ProjectPage({ params }) {
                 Next Case Study
               </div>
               <div
-                className="text-base font-bold text-[#0F172A] group-hover:text-[#2B85E4] transition-colors"
+                className="text-base font-bold text-[#0F172A] group-hover:text-[#2563EB] transition-colors"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 {nextStudy.title} →

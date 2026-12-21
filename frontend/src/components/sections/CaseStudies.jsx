@@ -36,7 +36,7 @@ export default function CaseStudies({ showFilters = false }) {
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
                     active
-                      ? "bg-[#111315] text-white shadow-sm"
+                      ? "bg-[#2563EB] text-white shadow-sm"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                   style={{ fontFamily: "var(--font-heading)" }}
@@ -106,13 +106,13 @@ export default function CaseStudies({ showFilters = false }) {
                     <div>
                       <div className="flex items-center justify-between mb-6">
                         <span
-                          className="text-4xl font-bold text-slate-200 group-hover:text-[#2B85E4] transition-colors"
+                          className="text-4xl font-bold text-slate-200 group-hover:text-[#2563EB] transition-colors"
                           style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.04em" }}
                         >
                           {String(i + 1).padStart(2, "0")}
                         </span>
                         <span
-                          className="uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider"
+                          className="uppercase px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-semibold tracking-wider"
                           style={{ fontFamily: "var(--font-heading)" }}
                         >
                           {study.category}
@@ -121,7 +121,7 @@ export default function CaseStudies({ showFilters = false }) {
 
                       <Link href={`/projects/${study.slug}`}>
                         <h3
-                          className="text-3xl sm:text-4xl font-bold text-[#0F172A] mb-3 group-hover:text-[#2B85E4] transition-colors"
+                          className="text-3xl sm:text-4xl font-bold text-[#0F172A] mb-3 group-hover:text-[#2563EB] transition-colors"
                           style={{ fontFamily: "var(--font-heading)" }}
                         >
                           {study.title}
@@ -165,7 +165,7 @@ export default function CaseStudies({ showFilters = false }) {
                       <div className="flex items-center justify-between gap-4">
                         <Link
                           href={`/projects/${study.slug}`}
-                          className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A] hover:text-[#2B85E4] transition-colors"
+                          className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A] hover:text-[#2563EB] transition-colors"
                           style={{ fontFamily: "var(--font-heading)" }}
                         >
                           Read Case Study <span>→</span>
@@ -174,8 +174,8 @@ export default function CaseStudies({ showFilters = false }) {
                           href={study.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#D8FF5E] text-[#0F172A] hover:bg-[#E2FF82] transition-colors"
-                          style={{ fontFamily: "var(--font-heading)" }}
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-white transition-all hover:opacity-90"
+                          style={{ fontFamily: "var(--font-heading)", background: "var(--brand-gradient)" }}
                         >
                           Live Site <span>↗</span>
                         </a>
