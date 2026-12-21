@@ -1,8 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Magnetic from "@/components/ui/Magnetic";
+import HummingbirdFlight from "@/components/ui/HummingbirdFlight";
 import { SITE_CONFIG, CLIENTS } from "@/lib/constants";
 
 const ARC_CARDS = [
@@ -37,6 +39,12 @@ const ARC_CARDS = [
 ];
 
 export default function Hero() {
+  const [activeCard, setActiveCard] = useState(0);
+
+  const perchGlow = (idx) =>
+    activeCard === idx
+      ? "0 0 0 2px rgba(6, 182, 212, 0.75), 0 18px 40px -10px rgba(37, 99, 235, 0.35), 0 10px 24px -8px rgba(236, 72, 153, 0.25)"
+      : undefined;
   return (
     <section id="hero" className="bg-white pt-2.5 sm:pt-3.5 px-2.5 sm:px-5 pb-4">
       {/* Rounded Sky + Clouds Hero Container */}
@@ -109,15 +117,18 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15 }}
-          className="relative z-10 mt-10 sm:mt-12 max-w-[1160px] mx-auto"
+          className="relative z-10 mt-12 sm:mt-14 max-w-[1160px] mx-auto"
         >
+          <HummingbirdFlight activeIndex={activeCard} onSelectCard={setActiveCard} />
+
           <div
             className="flex lg:grid lg:grid-cols-7 gap-2 lg:gap-1.5 overflow-x-auto lg:overflow-visible py-6 px-2 lg:px-0 snap-x snap-mandatory items-center"
           >
             {/* 1. SEO Bar Chart */}
             <div
-              className="shrink-0 w-[160px] lg:w-auto h-[138px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[0].tilt }}
+              onMouseEnter={() => setActiveCard(0)}
+              className="shrink-0 w-[160px] lg:w-auto h-[138px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[0].tilt, boxShadow: perchGlow(0) }}
             >
               <div className="text-[9px] font-semibold text-slate-500 leading-tight">
                 SEO &amp; Organic
@@ -140,8 +151,9 @@ export default function Hero() {
 
             {/* 2. Revenue Breakdown */}
             <div
-              className="shrink-0 w-[165px] lg:w-auto h-[142px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[1].tilt }}
+              onMouseEnter={() => setActiveCard(1)}
+              className="shrink-0 w-[165px] lg:w-auto h-[142px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[1].tilt, boxShadow: perchGlow(1) }}
             >
               <div>
                 <div className="flex items-baseline justify-between">
@@ -170,8 +182,9 @@ export default function Hero() {
 
             {/* 3. Visual Project Photo Card */}
             <div
-              className="shrink-0 w-[165px] lg:w-auto h-[145px] rounded-2xl overflow-hidden relative shadow-xl border-2 border-white/90 snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[2].tilt }}
+              onMouseEnter={() => setActiveCard(2)}
+              className="shrink-0 w-[165px] lg:w-auto h-[145px] rounded-2xl overflow-hidden relative shadow-xl border-2 border-white/90 snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[2].tilt, boxShadow: perchGlow(2) }}
             >
               <Image
                 src="/projects/aiva-enterprises.png"
@@ -194,8 +207,9 @@ export default function Hero() {
 
             {/* 4. Area Chart Card */}
             <div
-              className="shrink-0 w-[165px] lg:w-auto h-[146px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[3].tilt }}
+              onMouseEnter={() => setActiveCard(3)}
+              className="shrink-0 w-[165px] lg:w-auto h-[146px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[3].tilt, boxShadow: perchGlow(3) }}
             >
               <div className="text-[10px] font-semibold text-[#0F172A] leading-tight">
                 Intelligence in
@@ -224,8 +238,9 @@ export default function Hero() {
 
             {/* 5. Center Dark Studio Card */}
             <div
-              className="shrink-0 w-[170px] lg:w-auto h-[146px] rounded-2xl bg-[#111315] text-white p-4 flex flex-col justify-center shadow-2xl border border-white/15 snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[4].tilt }}
+              onMouseEnter={() => setActiveCard(4)}
+              className="shrink-0 w-[170px] lg:w-auto h-[146px] rounded-2xl bg-[#111315] text-white p-4 flex flex-col justify-center shadow-2xl border border-white/15 snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[4].tilt, boxShadow: perchGlow(4) }}
             >
               <div
                 className="text-[12px] sm:text-[13px] font-medium leading-snug text-white/95"
@@ -243,11 +258,13 @@ export default function Hero() {
 
             {/* 6. Translucent Blue + Card */}
             <div
-              className="shrink-0 w-[160px] lg:w-auto h-[142px] rounded-2xl p-4 flex flex-col items-center justify-center text-center text-white shadow-xl border border-white/30 backdrop-blur-md snap-center transition-transform duration-300 hover:-translate-y-2"
+              onMouseEnter={() => setActiveCard(5)}
+              className="shrink-0 w-[160px] lg:w-auto h-[142px] rounded-2xl p-4 flex flex-col items-center justify-center text-center text-white shadow-xl border border-white/30 backdrop-blur-md snap-center transition-all duration-300 hover:-translate-y-2"
               style={{
                 background:
                   "linear-gradient(155deg, rgba(66, 153, 235, 0.88) 0%, rgba(33, 111, 196, 0.92) 100%)",
                 transform: ARC_CARDS[5].tilt,
+                boxShadow: perchGlow(5),
               }}
             >
               <div className="w-8 h-8 rounded-full bg-white text-[#2B85E4] grid place-items-center text-lg font-bold mb-2 shadow-xs">
@@ -263,8 +280,9 @@ export default function Hero() {
 
             {/* 7. Rightmost White Metric Card */}
             <div
-              className="shrink-0 w-[160px] lg:w-auto h-[138px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-transform duration-300 hover:-translate-y-2"
-              style={{ transform: ARC_CARDS[6].tilt }}
+              onMouseEnter={() => setActiveCard(6)}
+              className="shrink-0 w-[160px] lg:w-auto h-[138px] rounded-2xl bg-white/95 backdrop-blur-md p-3.5 flex flex-col justify-between shadow-xl border border-white snap-center transition-all duration-300 hover:-translate-y-2"
+              style={{ transform: ARC_CARDS[6].tilt, boxShadow: perchGlow(6) }}
             >
               <div className="flex flex-wrap gap-1">
                 {["Web", "SEO", "Ads"].map((tag) => (
