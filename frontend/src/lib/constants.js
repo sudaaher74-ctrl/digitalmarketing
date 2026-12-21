@@ -29,6 +29,14 @@ export const STATS = [
 
 export const CLIENTS = [
   {
+    name: "reigel",
+    industry: "Global SaaS & AI SEO",
+    services: ["SaaS Platform", "SEO & AI Search", "GSC & GA4 Intelligence"],
+    description: "A global-level SEO & AI visibility platform built by Divo, driving 15,000+ Google clicks with strong US and international traffic.",
+    color: "#10D95E",
+    link: "https://reigel.in"
+  },
+  {
     name: "aivaenterprises",
     industry: "Frozen Food Export",
     services: ["Website Development", "SEO Optimization", "Product Showcase"],
@@ -137,6 +145,43 @@ export const WHY_CHOOSE_US = [
 ];
 
 export const CASE_STUDIES = [
+  {
+    title: "reigel",
+    slug: "reigel",
+    category: "Global SaaS & AI SEO",
+    challenge: "Build a global-level SEO and AI visibility SaaS platform that helps businesses diagnose why Google and AI assistants overlook their website—and verify every fix.",
+    solution: "Engineered a full-scale global SaaS platform integrating Website Auditing, GSC, GA4, Competitor & Backlink Intelligence, Local Maps SEO, AI Visibility (ChatGPT, Gemini, Claude, Perplexity), and an in-platform AI Chatbot.",
+    result: "Achieved 15,000+ organic Google clicks with strong US and global traffic, powering real SEO workflows for businesses worldwide.",
+    services: ["Global SaaS", "Technical SEO", "AI Visibility", "GSC & GA4"],
+    metrics: [{ v: "15K+", l: "Google Clicks" }, { v: "Global", l: "US & Worldwide" }],
+    color: "#10D95E",
+    link: "https://reigel.in",
+    details: [
+      {
+        title: "Project Overview",
+        content: "Reigel (reigel.in) is a flagship global-level SEO & AI Search Intelligence SaaS platform engineered by Divo. Built for founders, marketers, and agencies worldwide—with major organic adoption from the US and global markets—Reigel connects directly with Google Search Console, Google Analytics 4, and major AI assistants to turn complex technical SEO data into prioritized, verifiable action plans. It has already generated 15,000+ organic clicks on Google."
+      },
+      {
+        title: "Core Platform Modules",
+        items: [
+          { label: "Website Audit", desc: "Crawls websites and identifies SEO issues, broken links, missing metadata, and indexability problems." },
+          { label: "Organic Search", desc: "Uses Google Search Console data to track clicks, impressions, rankings, and keywords." },
+          { label: "Traffic Intelligence", desc: "Uses GA4 to understand visitors, channels, landing pages, and conversions." },
+          { label: "Competitor Intelligence", desc: "Tracks competitors and compares SEO opportunities." },
+          { label: "Backlink Intelligence", desc: "Helps identify backlink opportunities and link-related insights." },
+          { label: "Local & Maps SEO", desc: "Supports local search and Google Maps visibility tracking." },
+          { label: "AI Visibility", desc: "Tracks brand visibility across AI assistants such as ChatGPT, Gemini, Claude, and Perplexity." },
+          { label: "Action Plan", desc: "Prioritizes fixes and guides users through implementation." },
+          { label: "Monthly Reports", desc: "Summarizes performance, progress, and verified changes." },
+          { label: "Reigel Chatbot", desc: "Provides an in-platform conversational assistance interface." },
+        ]
+      },
+      {
+        title: "Global Reach & Proven Impact",
+        content: "Reigel powers both Divo's own client SEO successes (such as ranking MilquuFresh in Navi Mumbai within 4 months and BrandKettle in Indore & Pan-India) and serves global businesses—especially across the US—earning 15,000+ Google clicks and growing."
+      }
+    ]
+  },
   {
     title: "milquufresh",
     slug: "milquu-fresh",

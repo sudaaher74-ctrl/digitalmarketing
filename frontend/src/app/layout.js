@@ -39,6 +39,8 @@ export const metadata = {
     "digital marketing agency in Indore",
     "web development company Madhya Pradesh",
     "Pan India digital marketing agency",
+    "AI SEO platform development",
+    "SaaS web development India",
     "digital marketing agency in Mumbai",
     "web development company Mumbai",
     "SEO optimization services",
