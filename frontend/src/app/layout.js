@@ -28,17 +28,18 @@ export const metadata = {
     shortcut: "/divo-logo.jpg?v=2",
     apple: "/divo-logo.jpg?v=2",
   },
-  title: "Divo | Digital Marketing & Web Development Agency",
+  title: "Divo | Digital Marketing & Web Development Agency in Mumbai",
   description:
-    "We help businesses grow through powerful digital marketing strategies, high-converting websites, SEO optimization, Google Ads, and branding solutions. Get a free consultation today.",
+    "Divo is a digital marketing and web development agency in Mumbai helping businesses grow with high-converting Next.js websites, technical SEO, Google Ads, and branding.",
   keywords: [
     "digital marketing agency",
-    "web development",
-    "SEO optimization",
-    "Google Ads management",
-    "social media marketing",
-    "branding",
-    "website design",
+    "digital marketing agency in Mumbai",
+    "web development company Mumbai",
+    "SEO optimization services",
+    "Google Ads management India",
+    "social media marketing agency",
+    "branding and UI UX design",
+    "Next.js website development",
   ],
   authors: [{ name: "Divo" }],
   creator: "Divo",
@@ -53,9 +54,9 @@ export const metadata = {
     images: [
       {
         url: "/divo-logo.jpg",
-        width: 6144,
-        height: 4096,
-        alt: "Divo - Digital Marketing Agency",
+        width: 1024,
+        height: 683,
+        alt: "Divo - Digital Marketing & Web Development Agency",
       },
     ],
   },
@@ -82,18 +83,50 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Divo",
-    url: "https://divo.co.in",
-    description:
-      "Digital marketing and web development agency helping businesses grow through powerful digital experiences.",
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: "+91-87670-67884",
-      contactType: "customer service",
-      availableLanguage: ["English", "Hindi"],
-    },
-    logo: `${SITE_CONFIG.url}/divo-logo.jpg`,
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService"],
+        name: "Divo",
+        url: SITE_CONFIG.url,
+        logo: `${SITE_CONFIG.url}/divo-logo.jpg`,
+        image: `${SITE_CONFIG.url}/divo-logo.jpg`,
+        description:
+          "Digital marketing and web development agency in Mumbai helping businesses grow through high-converting websites, SEO, Google Ads, and branding.",
+        telephone: "+91-87670-67884",
+        priceRange: "$$",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Mumbai",
+          addressRegion: "Maharashtra",
+          addressCountry: "IN",
+        },
+        areaServed: [
+          { "@type": "City", name: "Mumbai" },
+          { "@type": "City", name: "Navi Mumbai" },
+          { "@type": "State", name: "Maharashtra" },
+          { "@type": "Country", name: "India" },
+        ],
+        knowsAbout: [
+          "Web Development",
+          "Search Engine Optimization",
+          "Google Ads",
+          "Social Media Marketing",
+          "Branding",
+          "Content Marketing",
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: "+91-87670-67884",
+          contactType: "customer service",
+          availableLanguage: ["English", "Hindi"],
+        },
+      },
+      {
+        "@type": "WebSite",
+        name: "Divo",
+        url: SITE_CONFIG.url,
+      },
+    ],
   };
 
   return (

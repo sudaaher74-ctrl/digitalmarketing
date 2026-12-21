@@ -93,9 +93,15 @@ export async function generateMetadata({ params }) {
   if (!service) return { title: "Not Found" };
 
   return {
-    title: `${service.title} | Divo`,
+    title: `${service.title} in Mumbai | Divo`,
     description: service.description,
     alternates: { canonical: `/services/${slug}` },
+    openGraph: {
+      title: `${service.title} | Divo`,
+      description: service.description,
+      url: `/services/${slug}`,
+      images: [{ url: "/divo-logo.jpg", width: 1024, height: 683, alt: `${service.title} by Divo` }],
+    },
   };
 }
 
@@ -117,11 +123,24 @@ export default async function ServiceDetailPage({ params }) {
     description: service.description,
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_CONFIG.url },
+      { "@type": "ListItem", position: 2, name: service.title, item: `${SITE_CONFIG.url}/services/${slug}` },
+    ],
+  };
+
   return (
     <div className="pt-28 sm:pt-32 pb-20 bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <div className="container max-w-[1040px]">
         <Link

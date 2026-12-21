@@ -5,8 +5,16 @@ import SectionHeading from "@/components/ui/SectionHeading";
 
 export const metadata = {
   alternates: { canonical: "/about" },
-  title: "About Us | Divo",
-  description: "Learn more about the team behind Divo and our mission to deliver exceptional digital experiences.",
+  title: "About Us | Divo — Digital Marketing & Web Agency",
+  description:
+    "Meet the founders and team behind Divo, a Mumbai-based digital marketing and web development agency crafting high-converting digital experiences.",
+  openGraph: {
+    title: "About Us | Divo",
+    description:
+      "Meet the founders and team behind Divo, crafting high-converting websites and marketing systems.",
+    url: "/about",
+    images: [{ url: "/divo-logo.jpg", width: 1024, height: 683, alt: "Divo Team" }],
+  },
 };
 
 export default function AboutPage() {

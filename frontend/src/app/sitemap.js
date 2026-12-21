@@ -10,13 +10,26 @@ const SERVICE_SLUGS = [
 ];
 
 export default function Sitemap() {
+  const now = new Date();
+
   return [
-    "",
-    "/about",
-    "/projects",
-    ...SERVICE_SLUGS.map((slug) => `/services/${slug}`),
-    ...CASE_STUDIES.map(({ slug }) => `/projects/${slug}`),
-  ].map((path) => ({
+    { path: "", changeFrequency: "weekly", priority: 1.0 },
+    { path: "/projects", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/about", changeFrequency: "monthly", priority: 0.8 },
+    ...SERVICE_SLUGS.map((slug) => ({
+      path: `/services/${slug}`,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    })),
+    ...CASE_STUDIES.map(({ slug }) => ({
+      path: `/projects/${slug}`,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    })),
+  ].map(({ path, changeFrequency, priority }) => ({
     url: `${SITE_CONFIG.url}${path}`,
+    lastModified: now,
+    changeFrequency,
+    priority,
   }));
 }

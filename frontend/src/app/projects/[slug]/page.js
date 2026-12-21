@@ -21,9 +21,28 @@ export async function generateMetadata({ params }) {
   if (!study) return { title: "Not Found" };
 
   return {
-    title: `${study.title} | Case Study | Divo`,
+    title: `${study.title} | ${study.category} Case Study | Divo`,
     alternates: { canonical: `/projects/${slug}` },
-    description: study.challenge,
+    description: study.solution || study.challenge,
+    openGraph: {
+      title: `${study.title} | Case Study | Divo`,
+      description: study.solution || study.challenge,
+      url: `/projects/${slug}`,
+      images: [
+        {
+          url: `/projects/${study.slug}.png`,
+          width: 1040,
+          height: 650,
+          alt: `${study.title} website preview`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${study.title} | Case Study | Divo`,
+      description: study.solution || study.challenge,
+      images: [`/projects/${study.slug}.png`],
+    },
   };
 }
 
@@ -39,8 +58,22 @@ export default async function ProjectPage({ params }) {
   const nextStudy = CASE_STUDIES[(currentIndex + 1) % CASE_STUDIES.length];
   const cleanDomain = study.link.replace(/^https?:\/\//, "");
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_CONFIG.url },
+      { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_CONFIG.url}/projects` },
+      { "@type": "ListItem", position: 3, name: study.title, item: `${SITE_CONFIG.url}/projects/${study.slug}` },
+    ],
+  };
+
   return (
     <div className="pt-24 sm:pt-28 pb-20 relative overflow-hidden min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <GalaxyBackground />
       <div className="container relative z-10">
         {/* Back Breadcrumb */}
