@@ -1,9 +1,14 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import { CASE_STUDIES } from "@/lib/constants";
+import Link from "next/link";
+import { CASE_STUDIES, SITE_CONFIG } from "@/lib/constants";
 import GalaxyBackground from "@/components/ui/GalaxyBackground";
 
-// Generate static params for SSG
+// Strip leading emoji/symbol characters for clean editorial headings
+function cleanHeading(text = "") {
+  return text.replace(/^[\p{Emoji}\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, "").trim();
+}
+
 export function generateStaticParams() {
   return CASE_STUDIES.map((study) => ({
     slug: study.slug,
@@ -14,7 +19,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const study = CASE_STUDIES.find((s) => s.slug === slug);
   if (!study) return { title: "Not Found" };
-  
+
   return {
     title: `${study.title} | Case Study | Divo`,
     alternates: { canonical: `/projects/${slug}` },
@@ -24,108 +29,243 @@ export async function generateMetadata({ params }) {
 
 export default async function ProjectPage({ params }) {
   const { slug } = await params;
-  const study = CASE_STUDIES.find((s) => s.slug === slug);
-  
+  const currentIndex = CASE_STUDIES.findIndex((s) => s.slug === slug);
+  const study = CASE_STUDIES[currentIndex];
+
   if (!study) {
     notFound();
   }
 
+  const nextStudy = CASE_STUDIES[(currentIndex + 1) % CASE_STUDIES.length];
+  const cleanDomain = study.link.replace(/^https?:\/\//, "");
+
   return (
-    <div className="pt-24 pb-20 relative overflow-hidden min-h-screen">
+    <div className="pt-24 sm:pt-28 pb-20 relative overflow-hidden min-h-screen bg-white">
       <GalaxyBackground />
       <div className="container relative z-10">
-        {/* Project Header */}
-        <div className="mb-16 border-b border-[var(--hair)] pb-12">
-          <div className="uppercase mb-4" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 13, color: "var(--violet)", fontWeight: 600 }}>
-            {study.category}
+        {/* Back Breadcrumb */}
+        <Link
+          href="/projects"
+          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-[#2B85E4] transition-colors mb-8"
+          style={{ fontFamily: "var(--font-heading)" }}
+        >
+          <span>←</span> All Case Studies
+        </Link>
+
+        {/* 2-Column Split Hero */}
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-12 border-b border-slate-200/80">
+          <div className="lg:col-span-5">
+            <span
+              className="inline-block uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider mb-4"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {study.category}
+            </span>
+
+            <h1
+              className="text-[#0F172A] mb-4 font-bold"
+              style={{
+                fontFamily: "var(--font-heading)",
+                fontSize: "clamp(36px, 4.8vw, 56px)",
+                lineHeight: 1.05,
+                letterSpacing: "-0.03em",
+              }}
+            >
+              {study.title}
+            </h1>
+
+            <p className="text-slate-600 text-base sm:text-[17px] leading-relaxed mb-6">
+              {study.solution}
+            </p>
+
+            <div className="flex flex-wrap gap-2 mb-8">
+              {study.services.map((s) => (
+                <span
+                  key={s}
+                  className="px-3 py-1 text-xs font-medium text-slate-700 rounded-full bg-slate-100 border border-slate-200/80"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {s}
+                </span>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={study.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-lime !py-3 !px-6"
+              >
+                Visit Live Website ↗
+              </a>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-outline !py-3 !px-5"
+              >
+                Build Similar
+              </a>
+            </div>
           </div>
-          <h1 className="text-[var(--text)] mb-6" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(44px, 6vw, 72px)", lineHeight: 1.1 }}>
-            {study.title}
-          </h1>
-          
-          <div className="flex flex-wrap gap-3 mb-10">
-            {study.services.map((s) => (
-              <span key={s} className="px-4 py-2 text-sm text-[var(--text)] rounded-full bg-white" style={{ border: "1px solid var(--hair)" }}>
-                {s}
-              </span>
+
+          {/* Right: Framed Website Preview */}
+          <div className="lg:col-span-7">
+            <div className="rounded-2xl sm:rounded-3xl bg-[#F5F7FA] p-3 sm:p-5 border border-slate-200/80">
+              <div className="rounded-xl sm:rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-lg">
+                <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200">
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                  </div>
+                  <span className="text-[11px] text-slate-400 font-medium">{cleanDomain}</span>
+                  <span className="w-8" />
+                </div>
+                <div className="relative aspect-[16/10] w-full bg-slate-100">
+                  <Image
+                    src={`/projects/${study.slug}.png`}
+                    alt={`${study.title} website homescreen`}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 58vw"
+                    className="object-cover object-top"
+                    priority
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Horizontal Metrics & Challenge Strip */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 my-12">
+          <div className="md:col-span-7 rounded-2xl p-6 sm:p-7 bg-[#F8FAFC] border border-slate-200/80 flex flex-col justify-center">
+            <div
+              className="text-[11px] uppercase tracking-wider font-semibold text-slate-400 mb-2"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              The Challenge
+            </div>
+            <p className="text-slate-700 text-[15px] sm:text-base leading-relaxed">
+              {study.challenge}
+            </p>
+          </div>
+
+          <div className="md:col-span-5 grid grid-cols-2 gap-4">
+            {study.metrics.map((m, idx) => (
+              <div
+                key={m.l}
+                className={`rounded-2xl p-6 flex flex-col justify-center ${
+                  idx === 0
+                    ? "bg-[#111315] text-white"
+                    : "bg-[#D8FF5E] text-[#0F172A]"
+                }`}
+              >
+                <div
+                  className="text-3xl sm:text-4xl font-bold"
+                  style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
+                >
+                  {m.v}
+                </div>
+                <div
+                  className={`text-xs uppercase tracking-wider font-medium mt-1.5 ${
+                    idx === 0 ? "text-white/70" : "text-[#0F172A]/75"
+                  }`}
+                >
+                  {m.l}
+                </div>
+              </div>
             ))}
           </div>
-
-          <a href={study.link} target="_blank" rel="noopener noreferrer" className="btn-lime">
-            Visit Live Website ↗
-          </a>
         </div>
 
-        {/* Homescreen Preview Banner */}
-        <div className="mb-16 rounded-3xl bg-[#F5F7FA] p-4 sm:p-8 border border-[var(--hair)]">
-          <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-lg">
-            <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200">
-              <div className="flex items-center gap-1.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
-                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
-                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
-              </div>
-              <span className="text-xs text-slate-400 font-medium">
-                {study.link.replace(/^https?:\/\//, "")}
-              </span>
-              <span className="w-8" />
-            </div>
-            <div className="relative aspect-[16/10] w-full bg-slate-100">
-              <Image
-                src={`/projects/${study.slug}.png`}
-                alt={`${study.title} website homescreen`}
-                fill
-                sizes="(max-width: 1200px) 100vw, 1200px"
-                className="object-cover object-top"
-                priority
-              />
-            </div>
-          </div>
-        </div>
+        {/* Structured Full-Width Case Study Sections */}
+        <div className="space-y-12">
+          {study.details &&
+            study.details.map((section, idx) => (
+              <section
+                key={idx}
+                className="pt-10 border-t border-slate-200/80"
+              >
+                <div className="flex items-center gap-3 mb-4">
+                  <span
+                    className="text-xs font-bold px-2.5 py-1 rounded-full bg-sky-50 text-[#2B85E4]"
+                    style={{ fontFamily: "var(--font-heading)" }}
+                  >
+                    {String(idx + 1).padStart(2, "0")}
+                  </span>
+                  <h2
+                    className="text-2xl sm:text-3xl font-bold text-[#0F172A]"
+                    style={{ fontFamily: "var(--font-heading)" }}
+                  >
+                    {cleanHeading(section.title)}
+                  </h2>
+                </div>
 
-        {/* Project Content */}
-        <div className="grid lg:grid-cols-[1fr_380px] gap-16">
-          <div className="space-y-12">
-
-
-            {/* Detailed Content Sections */}
-            {study.details && study.details.map((section, idx) => (
-              <section key={idx} className="mt-12 pt-12 border-t border-[var(--hair)]">
-                <h2 className="text-3xl text-[var(--text)] mb-6" style={{ fontFamily: "var(--font-heading)" }}>{section.title}</h2>
                 {section.content && (
-                  <p className="text-[var(--muted)] text-lg leading-relaxed mb-8">{section.content}</p>
+                  <p className="text-slate-600 text-base sm:text-[17px] leading-relaxed max-w-4xl mb-6">
+                    {section.content}
+                  </p>
                 )}
-                
-                {/* Regular Items List */}
+
+                {/* 2-Column Feature Cards for Items */}
                 {section.items && (
-                  <ul className="space-y-4">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {section.items.map((item, i) => (
-                      <li key={i} className="text-[var(--muted)] text-lg leading-relaxed flex items-start">
-                        <span className="text-[var(--lime)] mr-3 mt-1">✦</span>
-                        <div>
-                          <strong className="text-[var(--text)] font-medium">{item.label}</strong>
-                          {item.desc ? `: ${item.desc}` : ""}
+                      <div
+                        key={i}
+                        className="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-xs flex items-start gap-3.5"
+                      >
+                        <span className="w-6 h-6 rounded-full bg-[#D8FF5E] text-[#0F172A] grid place-items-center shrink-0 text-xs font-bold mt-0.5">
+                          ✓
+                        </span>
+                        <div className="text-[14.5px] leading-relaxed text-slate-600">
+                          <strong
+                            className="text-[#0F172A] font-semibold block mb-0.5"
+                            style={{ fontFamily: "var(--font-heading)" }}
+                          >
+                            {cleanHeading(item.label)}
+                          </strong>
+                          {item.desc}
                         </div>
-                      </li>
+                      </div>
                     ))}
-                  </ul>
+                  </div>
                 )}
-                
-                {/* Subsections (like roles or frontend/backend) */}
+
+                {/* 2-Column Bento Grid for Subsections (e.g. Frontend & Backend) */}
                 {section.subsections && (
-                  <div className="space-y-10 mt-8">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
                     {section.subsections.map((sub, i) => (
-                      <div key={i} className="bg-white border border-[var(--hair)] p-6 rounded-xl shadow-xs">
-                        <h3 className="text-xl text-[var(--text)] mb-3" style={{ fontFamily: "var(--font-heading)" }}>{sub.title}</h3>
-                        {sub.desc && <p className="text-[var(--muted)] mb-6">{sub.desc}</p>}
-                        
+                      <div
+                        key={i}
+                        className="bg-[#F8FAFC] border border-slate-200/80 p-6 sm:p-7 rounded-2xl flex flex-col"
+                      >
+                        <h3
+                          className="text-lg sm:text-xl font-bold text-[#0F172A] mb-2"
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          {cleanHeading(sub.title)}
+                        </h3>
+                        {sub.desc && (
+                          <p className="text-slate-600 text-sm mb-5 leading-relaxed">
+                            {sub.desc}
+                          </p>
+                        )}
+
                         {sub.items && (
-                          <ul className="space-y-4">
+                          <ul className="space-y-3 mt-auto">
                             {sub.items.map((subItem, j) => (
-                              <li key={j} className="text-[var(--muted)] text-[15px] leading-relaxed flex items-start">
-                                <span className="text-[var(--violet)] mr-3 mt-1">▹</span>
+                              <li
+                                key={j}
+                                className="text-slate-600 text-[14px] leading-relaxed flex items-start gap-2.5 bg-white p-3.5 rounded-xl border border-slate-200/60"
+                              >
+                                <span className="text-[#2B85E4] font-bold mt-0.5">•</span>
                                 <div>
-                                  <strong className="text-[var(--text)]">{subItem.label}</strong>
+                                  <strong className="text-[#0F172A] font-semibold">
+                                    {cleanHeading(subItem.label)}
+                                  </strong>
                                   {subItem.desc ? `: ${subItem.desc}` : ""}
                                 </div>
                               </li>
@@ -138,27 +278,44 @@ export default async function ProjectPage({ params }) {
                 )}
               </section>
             ))}
-          </div>
+        </div>
 
-          {/* Sidebar / Metrics */}
-          <div>
-            <div className="bg-white border border-[var(--hair)] rounded-2xl p-8 sticky top-32 shadow-xs">
-              <h3 className="text-xl text-[var(--text)] mb-8" style={{ fontFamily: "var(--font-heading)" }}>Project Metrics</h3>
-              
-              <div className="flex flex-col gap-8">
-                {study.metrics.map((m) => (
-                  <div key={m.l} className="border-b border-[var(--hair)] pb-6 last:border-0 last:pb-0">
-                    <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, color: study.color || "var(--lime)", fontSize: 44, letterSpacing: "-0.03em", lineHeight: 1 }}>
-                      {m.v}
-                    </div>
-                    <div className="text-[var(--muted)] text-[14px] uppercase mt-2" style={{ letterSpacing: "1px" }}>
-                      {m.l}
-                    </div>
-                  </div>
-                ))}
+        {/* Bottom Next Project + CTA Strip */}
+        <div className="mt-16 pt-10 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <Link
+            href={`/projects/${nextStudy.slug}`}
+            className="group flex items-center gap-4 p-4 pr-6 rounded-2xl bg-[#F8FAFC] border border-slate-200/80 hover:border-[#2B85E4] transition-colors w-full sm:w-auto"
+          >
+            <div className="relative w-16 h-12 rounded-lg overflow-hidden shrink-0 border border-slate-200">
+              <Image
+                src={`/projects/${nextStudy.slug}.png`}
+                alt={nextStudy.title}
+                fill
+                sizes="64px"
+                className="object-cover object-top"
+              />
+            </div>
+            <div>
+              <div className="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">
+                Next Case Study
+              </div>
+              <div
+                className="text-base font-bold text-[#0F172A] group-hover:text-[#2B85E4] transition-colors"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                {nextStudy.title} →
               </div>
             </div>
-          </div>
+          </Link>
+
+          <a
+            href={SITE_CONFIG.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-lime w-full sm:w-auto justify-center"
+          >
+            Start a Project Like This ↗
+          </a>
         </div>
       </div>
     </div>
