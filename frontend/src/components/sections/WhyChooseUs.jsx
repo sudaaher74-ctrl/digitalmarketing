@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { STATS } from "@/lib/constants";
 
 export default function WhyChooseUs() {
@@ -41,6 +42,15 @@ export default function WhyChooseUs() {
             </span>{" "}
             <span className="text-slate-500">more profitable brands</span>
           </h2>
+          <div className="mt-5">
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#2563EB] hover:underline"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Meet the Divo Team →
+            </Link>
+          </div>
         </motion.div>
 
         {/* 3-Column Bento Grid (compact on mobile) */}

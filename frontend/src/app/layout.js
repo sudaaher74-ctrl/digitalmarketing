@@ -30,7 +30,7 @@ export const metadata = {
   },
   title: "Divo | Digital Marketing & Web Development Agency in Mumbai",
   description:
-    "Divo is a digital marketing and web development agency in Mumbai helping businesses grow with high-converting Next.js websites, technical SEO, Google Ads, and branding.",
+    "Divo is a digital marketing & web development agency in Mumbai & Navi Mumbai building high-converting Next.js websites, SEO, and Google Ads.",
   keywords: [
     "digital marketing agency",
     "digital marketing agency in Navi Mumbai",

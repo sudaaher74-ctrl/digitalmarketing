@@ -5,7 +5,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 
 export const metadata = {
   alternates: { canonical: "/about" },
-  title: "About Us | Divo — Digital Marketing & Web Agency",
+  title: "About Divo | Digital Marketing & Web Agency in Navi Mumbai",
   description:
     "Meet the founders and team behind Divo, a Mumbai-based digital marketing and web development agency crafting high-converting digital experiences.",
   openGraph: {
