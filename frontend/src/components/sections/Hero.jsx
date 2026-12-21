@@ -1,222 +1,319 @@
 "use client";
 
 import { motion } from "framer-motion";
-import AnimatedCounter from "@/components/ui/AnimatedCounter";
-import GalaxyBackground from "@/components/ui/GalaxyBackground";
 import Magnetic from "@/components/ui/Magnetic";
-import { STATS, SITE_CONFIG } from "@/lib/constants";
+import { SITE_CONFIG, CLIENTS } from "@/lib/constants";
 
-const bars = [
-  { h: 34, color: "#E2E8F0" },
-  { h: 48, color: "#E2E8F0" },
-  { h: 42, color: "#E2E8F0" },
-  { h: 64, color: "#E2E8F0" },
-  { h: 56, color: "#E2E8F0" },
-  { h: 88, color: "linear-gradient(180deg, #06B6D4 0%, #2563EB 100%)" },
-  { h: 100, color: "linear-gradient(180deg, #10D95E 0%, #06B6D4 45%, #8B5CF6 80%, #EC4899 100%)" },
-];
-
-const progs = [
-  { label: "Leads", w: 72, color: "#10D95E" },
-  { label: "Convert", w: 90, color: "#06B6D4" },
-  { label: "Traffic", w: 84, color: "#EC4899" },
+const ARC_CARDS = [
+  {
+    type: "metric",
+    tag: "SEO & Growth",
+    value: "3.4x",
+    label: "Organic Traffic",
+    bars: [35, 52, 48, 70, 95],
+    tilt: "rotateY(22deg) translateY(22px) scale(0.9)",
+  },
+  {
+    type: "list",
+    tag: "Recent Results",
+    value: "+67%",
+    rows: [
+      { name: "Leads", val: "+180%" },
+      { name: "Convert", val: "4.8%" },
+      { name: "ROAS", val: "5.2x" },
+    ],
+    tilt: "rotateY(14deg) translateY(10px) scale(0.94)",
+  },
+  {
+    type: "chart",
+    tag: "Intelligence in Every Campaign",
+    value: "98.5%",
+    sub: "Client Satisfaction",
+    tilt: "rotateY(6deg) translateY(3px) scale(0.98)",
+  },
+  {
+    type: "dark",
+    title: "Strategy that Combines Design, Code, and Performance Marketing",
+    badge: "Divo Studio",
+    tilt: "rotateY(0deg) translateY(0px) scale(1.02)",
+  },
+  {
+    type: "blue",
+    icon: "+",
+    title: "Custom Websites",
+    sub: "Built to convert visitors",
+    tilt: "rotateY(-6deg) translateY(3px) scale(0.98)",
+  },
+  {
+    type: "stat",
+    tag: "Campaign Reach",
+    value: "10+",
+    sub: "Custom Projects Shipped",
+    chips: ["Web", "SEO", "Ads"],
+    tilt: "rotateY(-14deg) translateY(10px) scale(0.94)",
+  },
+  {
+    type: "lime",
+    tag: "Support",
+    value: "24/7",
+    sub: "Dedicated Team",
+    tilt: "rotateY(-22deg) translateY(22px) scale(0.9)",
+  },
 ];
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative overflow-hidden">
-      <GalaxyBackground />
-      <div className="container pt-[110px] pb-[70px] relative z-10">
-        <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-14 lg:gap-16 items-center">
-          {/* Left */}
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+    <section id="hero" className="bg-white pt-3 sm:pt-4 px-3 sm:px-6 pb-4">
+      {/* Rounded Sky-Blue Hero Container */}
+      <div
+        className="relative overflow-hidden rounded-[28px] sm:rounded-[36px] max-w-[1380px] mx-auto pt-[112px] sm:pt-[132px] pb-14 sm:pb-16 px-5 sm:px-10"
+        style={{
+          background:
+            "linear-gradient(180deg, #1E78CE 0%, #3E98E8 45%, #7FC4F7 78%, #D6ECFE 100%)",
+          boxShadow: "0 24px 60px -20px rgba(30, 120, 206, 0.35)",
+        }}
+      >
+        {/* Soft atmospheric cloud glow at bottom */}
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-56 opacity-80"
+          style={{
+            background:
+              "radial-gradient(ellipse 65% 75% at 20% 100%, rgba(255,255,255,0.85) 0%, transparent 70%), radial-gradient(ellipse 70% 80% at 80% 100%, rgba(255,255,255,0.85) 0%, transparent 70%), radial-gradient(ellipse 60% 60% at 50% 105%, rgba(255,255,255,0.9) 0%, transparent 70%)",
+          }}
+        />
+
+        {/* Centered Hero Copy */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="relative z-10 text-center max-w-[780px] mx-auto"
+        >
+          <h1
+            className="text-white font-semibold mb-5"
+            style={{
+              fontFamily: "var(--font-heading)",
+              fontSize: "clamp(38px, 5.6vw, 68px)",
+              lineHeight: 1.05,
+              letterSpacing: "-0.03em",
+            }}
           >
-            <span
-              className="inline-flex items-center gap-2 border border-[var(--hair)] bg-white/80 backdrop-blur-sm rounded-full px-4 py-2 mb-5 uppercase text-[var(--muted)] shadow-xs"
-              style={{ fontFamily: "var(--font-heading)", fontSize: 12, letterSpacing: "1.5px", fontWeight: 600 }}
-            >
-              <span className="w-2 h-2 rounded-full" style={{ background: "var(--brand-gradient)" }} />
-              Digital Marketing Agency
-            </span>
+            Growth for brands that refuse to blend in.
+          </h1>
 
-            <h1
-              className="text-[var(--text)] mb-5 font-black"
-              style={{
-                fontFamily: "var(--font-heading)",
-                fontSize: "clamp(44px, 6.4vw, 84px)",
-              }}
-            >
-              Growth for brands that refuse to{" "}
-              <span className="brand-gradient-text">blend in.</span>
-            </h1>
+          <p className="text-white/90 text-base sm:text-lg max-w-[560px] mx-auto mb-8 leading-relaxed">
+            We build high-converting websites and run marketing that generates leads,
+            drives sales, and makes your brand impossible to ignore.
+          </p>
 
-            <p
-              className="text-lg mb-7 text-[var(--muted)]"
-              style={{ maxWidth: "850px" }}
-            >
-              We build high converting websites and run marketing that generates leads,
-              drives sales, and makes your brand impossible to ignore.
-            </p>
-
-            <div className="flex flex-wrap gap-4">
-              <Magnetic>
-                <a href={SITE_CONFIG.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-brand">Get in touch →</a>
-              </Magnetic>
-              <Magnetic>
-                <a href="#case-studies" className="btn-brand-outline">View Our Work</a>
-              </Magnetic>
-            </div>
-
-            <style jsx>{`
-              .btn-brand {
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-                gap: 8px;
-                padding: 15px 28px;
-                font-family: var(--font-heading);
-                font-weight: 600;
-                font-size: 15px;
-                color: #fff;
-                text-decoration: none;
-                border-radius: 9999px;
-                background: linear-gradient(135deg, #10D95E 0%, #06B6D4 30%, #2563EB 58%, #8B5CF6 80%, #EC4899 100%);
-                box-shadow: 0 10px 28px -6px rgba(37, 99, 235, 0.38), 0 6px 16px -4px rgba(236, 72, 153, 0.25);
-                transition: all 0.3s ease;
-              }
-              .btn-brand:hover {
-                transform: translateY(-2px);
-                box-shadow: 0 14px 34px -6px rgba(37, 99, 235, 0.5), 0 8px 20px -4px rgba(236, 72, 153, 0.35);
-              }
-              .btn-brand-outline {
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-                gap: 8px;
-                padding: 15px 28px;
-                font-family: var(--font-heading);
-                font-weight: 600;
-                font-size: 15px;
-                color: var(--text);
-                text-decoration: none;
-                border-radius: 9999px;
-                background: rgba(255, 255, 255, 0.85);
-                border: 1px solid var(--hair);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
-                transition: all 0.3s ease;
-              }
-              .btn-brand-outline:hover {
-                transform: translateY(-2px);
-                background: #FFFFFF;
-                border-color: rgba(15, 23, 42, 0.25);
-                box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.1);
-              }
-            `}</style>
-          </motion.div>
-
-          {/* Right: analytics card */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            className="relative"
-          >
-            <div
-              className="p-7 rounded-2xl bg-white/95 backdrop-blur-md"
-              style={{
-                border: "1px solid var(--hair)",
-                boxShadow: "0 20px 50px -12px rgba(15, 23, 42, 0.08), 0 4px 16px -4px rgba(37, 99, 235, 0.06)",
-              }}
-            >
-              <div className="flex items-center gap-2.5">
-                <span className="w-2 h-2 rounded-full" style={{ background: "#10D95E" }} />
-                <span className="uppercase text-[var(--muted)]" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 11 }}>
-                  Live Campaign — last 30 days
+          {/* Dual Pill CTAs */}
+          <div className="flex flex-wrap items-center justify-center gap-3.5">
+            <Magnetic>
+              <a
+                href="#case-studies"
+                className="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-white bg-white/15 hover:bg-white/25 border border-white/25 backdrop-blur-md transition-all"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                View Our Work
+              </a>
+            </Magnetic>
+            <Magnetic>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#0F172A] bg-[#D8FF5E] hover:bg-[#E2FF82] transition-all shadow-lg"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                Get Started
+                <span className="w-8 h-8 rounded-full bg-[#0F172A] text-white grid place-items-center text-sm">
+                  ↗
                 </span>
-              </div>
+              </a>
+            </Magnetic>
+          </div>
+        </motion.div>
 
-              <div className="flex items-baseline gap-3 mt-5 mb-1">
-                <span className="text-[var(--text)]" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 52, letterSpacing: "-0.03em" }}>+67%</span>
-                <span className="brand-gradient-text" style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: 15 }}>▲ revenue growth</span>
-              </div>
-              <div className="text-[var(--muted-2)] text-[13px]">vs. previous period</div>
+        {/* Curved 3D Showcase Arc */}
+        <motion.div
+          initial={{ opacity: 0, y: 28 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.75, delay: 0.2 }}
+          className="relative z-10 mt-12 sm:mt-14"
+        >
+          <div
+            className="flex lg:grid lg:grid-cols-7 gap-3 sm:gap-3.5 overflow-x-auto lg:overflow-visible pb-4 lg:pb-0 snap-x snap-mandatory items-center"
+            style={{ perspective: "1400px" }}
+          >
+            {ARC_CARDS.map((card, idx) => {
+              const baseCard =
+                "shrink-0 w-[190px] sm:w-[205px] lg:w-auto h-[175px] sm:h-[185px] rounded-2xl p-4 flex flex-col justify-between snap-center transition-transform duration-300 hover:-translate-y-2 shadow-xl";
 
-              {/* Bars */}
-              <div className="flex items-end gap-2.5 h-[140px] my-6">
-                {bars.map((bar, i) => (
-                  <motion.div
-                    key={i}
-                    className="flex-1 rounded-t-md"
-                    style={{ background: bar.color }}
-                    initial={{ height: 0 }}
-                    whileInView={{ height: `${bar.h}%` }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.9, delay: 0.3 + i * 0.06, ease: [0.2, 0.8, 0.2, 1] }}
-                  />
-                ))}
-              </div>
-
-              {/* Mini progress */}
-              <div className="grid grid-cols-3 gap-3.5 pt-5" style={{ borderTop: "1px solid var(--hair)" }}>
-                {progs.map((p, i) => (
-                  <div key={p.label}>
-                    <div className="uppercase text-[var(--muted-2)] mb-2" style={{ fontFamily: "var(--font-heading)", fontSize: 10, letterSpacing: "1px" }}>{p.label}</div>
-                    <div className="h-1.5 rounded-full overflow-hidden" style={{ background: "#E2E8F0" }}>
-                      <motion.div
-                        className="h-full rounded-full"
-                        style={{ background: p.color }}
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${p.w}%` }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 1.1, delay: 0.6 + i * 0.15 }}
-                      />
+              if (card.type === "dark") {
+                return (
+                  <div
+                    key={idx}
+                    className={`${baseCard} bg-[#111315] text-white border border-white/10`}
+                    style={{ transform: card.tilt }}
+                  >
+                    <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-wider text-[#D8FF5E] font-semibold">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D8FF5E]" />
+                      {card.badge}
+                    </span>
+                    <div
+                      className="text-[13px] sm:text-sm font-medium leading-snug text-white/95"
+                      style={{ fontFamily: "var(--font-heading)" }}
+                    >
+                      {card.title}
                     </div>
                   </div>
-                ))}
-              </div>
-            </div>
+                );
+              }
 
-            {/* Floating chips */}
-            <div
-              className="absolute -top-6 -right-5 float-1 hidden sm:flex items-center gap-3 p-3 rounded-xl bg-white"
-              style={{ border: "1px solid var(--hair)", boxShadow: "0 12px 30px -8px rgba(15, 23, 42, 0.1)" }}
-            >
-              <span className="w-[30px] h-[30px] rounded-lg grid place-items-center text-sm" style={{ background: "rgba(16, 217, 94, 0.12)", color: "#059669" }}>↗</span>
-              <div>
-                <div className="text-[var(--text)]" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 16, lineHeight: 1 }}>+180%</div>
-                <div className="text-[var(--muted)] text-[11px]">Engagement</div>
-              </div>
-            </div>
-            <div
-              className="absolute -bottom-6 -left-5 float-2 hidden sm:flex items-center gap-3 p-3 rounded-xl bg-white"
-              style={{ border: "1px solid var(--hair)", boxShadow: "0 12px 30px -8px rgba(15, 23, 42, 0.1)" }}
-            >
-              <span className="w-[30px] h-[30px] rounded-lg grid place-items-center text-sm" style={{ background: "rgba(139, 92, 246, 0.12)", color: "var(--violet)" }}>◎</span>
-              <div>
-                <div className="text-[var(--text)]" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 16, lineHeight: 1 }}>98.5%</div>
-                <div className="text-[var(--muted)] text-[11px]">Satisfaction</div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
+              if (card.type === "blue") {
+                return (
+                  <div
+                    key={idx}
+                    className={`${baseCard} text-white border border-white/25`}
+                    style={{
+                      background: "linear-gradient(155deg, #3B95EC 0%, #216FC4 100%)",
+                      transform: card.tilt,
+                    }}
+                  >
+                    <div className="w-8 h-8 rounded-full bg-white/20 grid place-items-center text-white text-lg font-bold mx-auto mt-2">
+                      {card.icon}
+                    </div>
+                    <div className="text-center">
+                      <div className="font-semibold text-sm" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.title}
+                      </div>
+                      <div className="text-[11px] text-white/80 mt-0.5">{card.sub}</div>
+                    </div>
+                  </div>
+                );
+              }
 
-        {/* Stat row */}
-        <div
-          className="mt-[70px] grid grid-cols-2 md:grid-cols-4 rounded-2xl overflow-hidden"
-          style={{ background: "var(--hair)", gap: 1, border: "1px solid var(--hair)", boxShadow: "0 8px 30px -12px rgba(15, 23, 42, 0.06)" }}
-        >
-          {STATS.map((stat) => (
-            <div key={stat.label} className="px-7 py-9 bg-white">
-              <div className="brand-gradient-text" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 44, letterSpacing: "-0.03em" }}>
-                <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-              </div>
-              <div className="text-[var(--muted)] text-sm mt-1.5">{stat.label}</div>
+              if (card.type === "lime") {
+                return (
+                  <div
+                    key={idx}
+                    className={`${baseCard} bg-[#D8FF5E] text-[#0F172A] border border-black/5`}
+                    style={{ transform: card.tilt }}
+                  >
+                    <span className="text-[10px] uppercase tracking-wider font-semibold text-[#0F172A]/70">
+                      {card.tag}
+                    </span>
+                    <div>
+                      <div className="text-3xl font-bold tracking-tight" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.value}
+                      </div>
+                      <div className="text-[11px] text-[#0F172A]/80 mt-0.5">{card.sub}</div>
+                    </div>
+                  </div>
+                );
+              }
+
+              return (
+                <div
+                  key={idx}
+                  className={`${baseCard} bg-white/95 backdrop-blur-md text-[#0F172A] border border-white`}
+                  style={{ transform: card.tilt }}
+                >
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+                    {card.tag}
+                  </div>
+
+                  {card.type === "metric" && (
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.value}
+                      </div>
+                      <div className="flex items-end gap-1.5 h-12">
+                        {card.bars.map((b, bi) => (
+                          <div
+                            key={bi}
+                            className="flex-1 rounded-t-sm"
+                            style={{
+                              height: `${b}%`,
+                              background: bi >= 3 ? "#2B85E4" : "#E2E8F0",
+                            }}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {card.type === "list" && (
+                    <div className="space-y-1.5">
+                      <div className="text-xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.value}
+                      </div>
+                      {card.rows.map((r) => (
+                        <div key={r.name} className="flex justify-between text-[11px] text-slate-600 border-t border-slate-100 pt-1">
+                          <span>{r.name}</span>
+                          <span className="font-semibold text-[#2B85E4]">{r.val}</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {card.type === "chart" && (
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.value}
+                      </div>
+                      <div className="text-[11px] text-slate-500 mb-2">{card.sub}</div>
+                      <div className="h-9 w-full rounded-lg bg-gradient-to-t from-sky-100 to-sky-50 border border-sky-200/60 flex items-end overflow-hidden">
+                        <div className="w-full h-5 bg-[#3E98E8]/35 rounded-tr-full" />
+                      </div>
+                    </div>
+                  )}
+
+                  {card.type === "stat" && (
+                    <div>
+                      <div className="text-3xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        {card.value}
+                      </div>
+                      <div className="text-[11px] text-slate-500 mb-2">{card.sub}</div>
+                      <div className="flex gap-1">
+                        {card.chips.map((c) => (
+                          <span key={c} className="px-2 py-0.5 text-[10px] rounded-full bg-slate-100 text-slate-700 font-medium">
+                            {c}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Rating line */}
+          <div className="text-center mt-8">
+            <div className="text-xs sm:text-sm font-medium text-[#0F172A]/80">
+              Rated 4.9/5 by our clients
             </div>
-          ))}
+            <div className="text-[#F59E0B] tracking-[4px] text-sm mt-1">★★★★★</div>
+          </div>
+        </motion.div>
+      </div>
+
+      {/* Client Marquee Strip on Pure White */}
+      <div className="max-w-[1200px] mx-auto pt-10 pb-4">
+        <div className="marquee">
+          <div className="mq-track">
+            {[...CLIENTS, ...CLIENTS].map((client, i) => (
+              <span
+                key={`${client.name}-${i}`}
+                className="flex items-center gap-2.5 text-slate-400 font-semibold text-base sm:text-lg tracking-tight uppercase"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                <span className="w-2 h-2 rounded-full bg-slate-300" />
+                {client.name}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>
