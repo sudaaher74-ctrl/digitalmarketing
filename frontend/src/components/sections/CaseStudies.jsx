@@ -174,8 +174,8 @@ export default function CaseStudies({ showFilters = false }) {
                           href={study.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-white transition-all hover:opacity-90"
-                          style={{ fontFamily: "var(--font-heading)", background: "var(--brand-gradient)" }}
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] transition-colors"
+                          style={{ fontFamily: "var(--font-heading)" }}
                         >
                           Live Site <span>↗</span>
                         </a>

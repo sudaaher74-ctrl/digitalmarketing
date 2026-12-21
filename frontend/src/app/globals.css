@@ -130,15 +130,16 @@ h1, h2, h3, h4, .display {
   border-radius: 9999px;
 }
 .btn-lime, .btn-primary {
-  background: var(--brand-gradient);
+  background: #2563EB;
   color: #FFFFFF;
-  border-color: transparent;
-  box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.35), 0 4px 12px -4px rgba(236, 72, 153, 0.25);
+  border-color: #2563EB;
+  box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.38);
 }
 .btn-lime:hover, .btn-primary:hover {
-  background: var(--brand-gradient);
+  background: #1D4ED8;
+  border-color: #1D4ED8;
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px -6px rgba(37, 99, 235, 0.45), 0 6px 16px -4px rgba(236, 72, 153, 0.35);
+  box-shadow: 0 12px 26px -6px rgba(37, 99, 235, 0.48);
 }
 .btn-outline:hover, .btn-secondary:hover {
   transform: translateY(-2px);

@@ -19,8 +19,7 @@ export default function FloatingWhatsApp() {
       rel="noopener noreferrer"
       onClick={handleClick}
       aria-label="Chat with Divo on WhatsApp"
-      className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 pl-3 pr-4 py-2 rounded-full text-white shadow-[0_14px_32px_-8px_rgba(37,99,235,0.45)] hover:scale-105 transition-transform duration-200"
-      style={{ background: "var(--brand-gradient)" }}
+      className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 pl-3 pr-4 py-2 rounded-full text-white bg-[#2563EB] hover:bg-[#1D4ED8] shadow-[0_14px_32px_-8px_rgba(37,99,235,0.45)] hover:scale-105 transition-all duration-200"
     >
       <span className="w-7 h-7 rounded-full bg-white text-[#2563EB] grid place-items-center shrink-0">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
