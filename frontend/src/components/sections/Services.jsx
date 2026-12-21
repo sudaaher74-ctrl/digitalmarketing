@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import {
   HiOutlineCodeBracket,
   HiOutlineMagnifyingGlass,
@@ -20,6 +21,15 @@ const ICONS = {
   design: HiOutlineSwatch,
   content: HiOutlineDocumentText,
 };
+
+const SERVICE_SLUGS = [
+  "web-development",
+  "seo-optimization",
+  "google-ads",
+  "social-media-marketing",
+  "branding-design",
+  "content-marketing",
+];
 
 const TAGS = [
   ["Next.js", "E-Commerce", "Landing Pages"],
@@ -106,46 +116,51 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.5, delay: i * 0.06 }}
-                className={`group flex flex-col justify-between p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${spanClass} ${theme.bg}`}
+                className={`${spanClass}`}
               >
-                <div className="flex justify-between items-start mb-6">
-                  <span
-                    className={`w-12 h-12 rounded-2xl grid place-items-center ${theme.iconWrap}`}
-                  >
-                    <Icon size={24} />
-                  </span>
-                  <span
-                    className={`opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-1 group-hover:translate-x-0 text-xl font-bold ${theme.arrow}`}
-                  >
-                    ↗
-                  </span>
-                </div>
-
-                <div>
-                  <h3
-                    className={`mb-2.5 font-bold ${theme.title}`}
-                    style={{
-                      fontFamily: "var(--font-heading)",
-                      fontSize: isLarge ? 26 : 21,
-                    }}
-                  >
-                    {service.title}
-                  </h3>
-                  <p className={`text-[14.5px] leading-relaxed mb-5 max-w-md ${theme.desc}`}>
-                    {service.description}
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {TAGS[i]?.map((tag) => (
-                      <span
-                        key={tag}
-                        className={`px-2.5 py-1 rounded-full text-[11px] font-medium ${theme.tag}`}
-                        style={{ fontFamily: "var(--font-heading)" }}
-                      >
-                        {tag}
-                      </span>
-                    ))}
+                <Link
+                  href={`/services/${SERVICE_SLUGS[i]}`}
+                  className={`h-full group flex flex-col justify-between p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${theme.bg}`}
+                >
+                  <div className="flex justify-between items-start mb-6">
+                    <span
+                      className={`w-12 h-12 rounded-2xl grid place-items-center ${theme.iconWrap}`}
+                    >
+                      <Icon size={24} />
+                    </span>
+                    <span
+                      className={`opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-1 group-hover:translate-x-0 text-xl font-bold ${theme.arrow}`}
+                    >
+                      ↗
+                    </span>
                   </div>
-                </div>
+
+                  <div>
+                    <h3
+                      className={`mb-2.5 font-bold ${theme.title}`}
+                      style={{
+                        fontFamily: "var(--font-heading)",
+                        fontSize: isLarge ? 26 : 21,
+                      }}
+                    >
+                      {service.title}
+                    </h3>
+                    <p className={`text-[14.5px] leading-relaxed mb-5 max-w-md ${theme.desc}`}>
+                      {service.description}
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {TAGS[i]?.map((tag) => (
+                        <span
+                          key={tag}
+                          className={`px-2.5 py-1 rounded-full text-[11px] font-medium ${theme.tag}`}
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </Link>
               </motion.div>
             );
           })}

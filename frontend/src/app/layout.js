@@ -4,6 +4,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import Script from "next/script";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
 import "./globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -109,6 +110,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <FloatingWhatsApp />
         <Analytics />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-948X1VDD6J" strategy="afterInteractive" />
         <Script id="divo-google-analytics" strategy="afterInteractive">{`
