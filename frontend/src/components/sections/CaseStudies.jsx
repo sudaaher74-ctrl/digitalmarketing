@@ -1,12 +1,20 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { CASE_STUDIES } from "@/lib/constants";
 
-export default function CaseStudies() {
+export default function CaseStudies({ showFilters = false }) {
+  const [selectedCategory, setSelectedCategory] = useState("All");
+  const categories = ["All", ...Array.from(new Set(CASE_STUDIES.map((s) => s.category)))];
+  const filteredStudies =
+    selectedCategory === "All"
+      ? CASE_STUDIES
+      : CASE_STUDIES.filter((s) => s.category === selectedCategory);
+
   return (
     <section id="case-studies" className="section bg-white">
       <div className="container">
@@ -17,8 +25,31 @@ export default function CaseStudies() {
           lede="Explore how we design, build, and scale digital experiences for ambitious brands."
         />
 
+        {showFilters && (
+          <div className="flex flex-wrap gap-2 mb-10">
+            {categories.map((cat) => {
+              const active = selectedCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setSelectedCategory(cat)}
+                  className={`px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
+                    active
+                      ? "bg-[#111315] text-white shadow-sm"
+                      : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                  }`}
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {cat}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         <div className="flex flex-col gap-5 sm:gap-8">
-          {CASE_STUDIES.map((study, i) => {
+          {filteredStudies.map((study, i) => {
             const isReversed = i % 2 === 1;
             const cleanDomain = study.link.replace(/^https?:\/\//, "");
 

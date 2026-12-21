@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { HiOutlineBars3, HiXMark } from "react-icons/hi2";
+import { HiOutlineBars3, HiXMark, HiOutlinePhone } from "react-icons/hi2";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -178,14 +178,24 @@ export default function Navbar() {
                   </Link>
                 )
               ))}
-              <a
-                href={SITE_CONFIG.whatsappUrl}
-                target="_blank" rel="noopener noreferrer"
-                onClick={() => setMobileOpen(false)}
-                className="btn-lime w-full justify-center mt-5"
-              >
-                Get in touch →
-              </a>
+              <div className="mt-6 flex flex-col gap-3">
+                <a
+                  href={SITE_CONFIG.whatsappUrl}
+                  target="_blank" rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  className="btn-lime w-full justify-center"
+                >
+                  Get in touch →
+                </a>
+                <a
+                  href={`tel:+${SITE_CONFIG.whatsapp}`}
+                  onClick={() => setMobileOpen(false)}
+                  className="btn-outline w-full justify-center"
+                >
+                  <HiOutlinePhone size={16} />
+                  {SITE_CONFIG.phone}
+                </a>
+              </div>
             </motion.div>
           </>
         )}
