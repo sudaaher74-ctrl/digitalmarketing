@@ -51,10 +51,7 @@ export default function WhyChooseUs() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="col-span-2 md:col-span-1 relative rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:min-h-[340px] flex flex-col justify-between overflow-hidden"
-            style={{
-              background: "linear-gradient(155deg, #10D95E 0%, #06B6D4 48%, #2563EB 100%)",
-            }}
+            className="col-span-2 md:col-span-1 relative rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:min-h-[340px] flex flex-col justify-between overflow-hidden bg-[#2563EB]"
           >
             <div className="flex items-center justify-between">
               <span
@@ -132,28 +129,25 @@ export default function WhyChooseUs() {
             transition={{ duration: 0.5, delay: 0.16 }}
             className="col-span-1 flex flex-col gap-3 sm:gap-5 md:min-h-[340px]"
           >
-            {/* Top Logo Violet-to-Pink Card */}
-            <div
-              className="flex-1 rounded-2xl sm:rounded-3xl p-4 sm:p-7 text-white flex flex-col justify-between"
-              style={{ background: "linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%)" }}
-            >
-              <div className="text-[11px] sm:text-xs font-medium text-white/85">
+            {/* Top Soft Blue Card */}
+            <div className="flex-1 rounded-2xl sm:rounded-3xl p-4 sm:p-7 bg-[#EFF6FF] border border-blue-100 text-[#0F172A] flex flex-col justify-between">
+              <div className="text-[11px] sm:text-xs font-medium text-[#2563EB]">
                 Avg Revenue Lift
               </div>
               <div className="mt-2">
                 <div
-                  className="text-3xl sm:text-4xl font-bold mb-1 sm:mb-2"
+                  className="text-3xl sm:text-4xl font-bold mb-1 sm:mb-2 text-[#2563EB]"
                   style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
                 >
                   +67%
                 </div>
-                <p className="text-white/90 text-[11px] sm:text-sm leading-relaxed">
+                <p className="text-slate-600 text-[11px] sm:text-sm leading-relaxed">
                   Conversion-focused web design, SEO &amp; Google Ads.
                 </p>
               </div>
             </div>
 
-            {/* Bottom Logo Blue Card */}
+            {/* Bottom Solid Slate/Blue Card */}
             <div className="rounded-2xl sm:rounded-3xl px-4 sm:px-7 py-3.5 sm:py-6 bg-[#2563EB] text-white flex items-center justify-between">
               <span className="text-[11px] sm:text-xs text-white/80 font-medium">
                 Support

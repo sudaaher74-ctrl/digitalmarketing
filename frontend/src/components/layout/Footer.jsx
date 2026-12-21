@@ -38,9 +38,9 @@ export default function Footer() {
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 pb-14">
           <div>
-            <Link href="/" className="inline-flex items-center gap-3 mb-4">
-              <span className="relative block w-10 h-10 shrink-0 overflow-hidden rounded-xl bg-white border border-slate-200/80 shadow-xs">
-                <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="40px" className="object-cover" />
+            <Link href="/" className="inline-flex items-center gap-2.5 mb-4">
+              <span className="relative block w-9 h-9 shrink-0">
+                <Image src="/divo-bird.png" alt="Divo logo" fill sizes="36px" className="object-contain" />
               </span>
               <span className="text-lg font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
                 Divo

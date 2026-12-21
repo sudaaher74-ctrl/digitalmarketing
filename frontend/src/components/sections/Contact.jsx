@@ -8,10 +8,9 @@ export default function Contact() {
   return (
     <section id="contact" className="py-8 sm:py-20 px-3 sm:px-6 bg-white">
       <div
-        className="max-w-[1280px] mx-auto rounded-[24px] sm:rounded-[36px] p-5 sm:p-12 lg:p-16 relative overflow-hidden text-white"
+        className="max-w-[1280px] mx-auto rounded-[24px] sm:rounded-[36px] p-5 sm:p-12 lg:p-16 relative overflow-hidden bg-[#2563EB] text-white"
         style={{
-          background: "linear-gradient(135deg, #06B6D4 0%, #2563EB 48%, #8B5CF6 82%, #EC4899 100%)",
-          boxShadow: "0 24px 60px -20px rgba(37, 99, 235, 0.35)",
+          boxShadow: "0 24px 60px -20px rgba(37, 99, 235, 0.3)",
         }}
       >
         <div className="grid lg:grid-cols-2 gap-6 sm:gap-10 lg:gap-16 items-center relative z-10">
