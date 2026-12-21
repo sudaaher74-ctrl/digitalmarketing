@@ -8,31 +8,31 @@ import { SITE_CONFIG, CLIENTS } from "@/lib/constants";
 const ARC_CARDS = [
   {
     id: "seo",
-    tilt: "rotateY(26deg) translateY(-10px) scale(0.94)",
+    tilt: "perspective(850px) rotateY(34deg) translateY(-22px) scale(0.88)",
   },
   {
     id: "results",
-    tilt: "rotateY(16deg) translateY(-4px) scale(0.97)",
+    tilt: "perspective(850px) rotateY(22deg) translateY(-10px) scale(0.93)",
   },
   {
     id: "photo",
-    tilt: "rotateY(8deg) translateY(0px) scale(0.99)",
+    tilt: "perspective(850px) rotateY(10deg) translateY(-2px) scale(0.98)",
   },
   {
     id: "chart",
-    tilt: "rotateY(3deg) translateY(2px) scale(1)",
+    tilt: "perspective(850px) rotateY(0deg) translateY(4px) scale(1.02)",
   },
   {
     id: "dark",
-    tilt: "rotateY(0deg) translateY(2px) scale(1.02)",
+    tilt: "perspective(850px) rotateY(-4deg) translateY(2px) scale(1)",
   },
   {
     id: "blue",
-    tilt: "rotateY(-6deg) translateY(0px) scale(0.99)",
+    tilt: "perspective(850px) rotateY(-18deg) translateY(-8px) scale(0.94)",
   },
   {
     id: "projects",
-    tilt: "rotateY(-18deg) translateY(-6px) scale(0.95)",
+    tilt: "perspective(850px) rotateY(-32deg) translateY(-20px) scale(0.88)",
   },
 ];
 
@@ -112,8 +112,7 @@ export default function Hero() {
           className="relative z-10 mt-10 sm:mt-12 max-w-[1160px] mx-auto"
         >
           <div
-            className="flex lg:grid lg:grid-cols-7 gap-2.5 sm:gap-3 overflow-x-auto lg:overflow-visible py-3 px-2 lg:px-0 snap-x snap-mandatory items-center"
-            style={{ perspective: "1050px", transformStyle: "preserve-3d" }}
+            className="flex lg:grid lg:grid-cols-7 gap-2 lg:gap-1.5 overflow-x-auto lg:overflow-visible py-6 px-2 lg:px-0 snap-x snap-mandatory items-center"
           >
             {/* 1. SEO Bar Chart */}
             <div
@@ -175,11 +174,11 @@ export default function Hero() {
               style={{ transform: ARC_CARDS[2].tilt }}
             >
               <Image
-                src="/projects/milquu-fresh.png"
-                alt="MilquuFresh project"
+                src="/projects/aiva-enterprises.png"
+                alt="Aiva Enterprises project"
                 fill
                 sizes="180px"
-                className="object-cover object-top"
+                className="object-cover object-right"
               />
               <div className="absolute inset-x-2 bottom-2 grid grid-cols-2 gap-1.5">
                 <div className="bg-white/95 backdrop-blur-xs rounded-lg px-2 py-1 shadow-xs">
@@ -290,12 +289,14 @@ export default function Hero() {
           </div>
 
           {/* Rating line */}
-          <div className="text-center mt-5">
-            <div className="text-xs font-medium text-white drop-shadow-xs">
-              Rated 4.9/5 by our clients
-            </div>
-            <div className="text-[#FACC15] tracking-[4px] text-xs mt-0.5 drop-shadow-xs">
-              ★★★★★
+          <div className="text-center mt-4">
+            <div className="inline-flex flex-col items-center px-4 py-1.5 rounded-full bg-white/55 backdrop-blur-md border border-white/60 shadow-xs">
+              <div className="text-xs font-semibold text-[#0F172A]">
+                Rated 4.9/5 by our clients
+              </div>
+              <div className="text-[#F59E0B] tracking-[4px] text-xs mt-0.5">
+                ★★★★★
+              </div>
             </div>
           </div>
         </motion.div>
