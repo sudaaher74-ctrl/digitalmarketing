@@ -20,7 +20,7 @@ const Logo = () => (
     <span className="relative block w-12 h-12 shrink-0 overflow-hidden rounded-lg bg-white">
       <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="48px" className="object-cover" />
     </span>
-    <span className="text-lg font-semibold text-white" style={{ fontFamily: "var(--font-heading)" }}>
+    <span className="text-lg font-semibold text-[var(--text)]" style={{ fontFamily: "var(--font-heading)" }}>
       Divo
     </span>
   </div>
@@ -50,7 +50,7 @@ export default function Navbar() {
         style={
           scrolled
             ? {
-                background: "rgba(11,11,13,0.82)",
+                background: "rgba(255,255,255,0.88)",
                 backdropFilter: "blur(14px)",
                 WebkitBackdropFilter: "blur(14px)",
                 borderBottom: "1px solid var(--hair)",
@@ -65,18 +65,18 @@ export default function Navbar() {
             {NAV_LINKS.map((link) => (
               link.isDropdown ? (
                 <div key={link.label} className="relative group">
-                  <Link href={link.href} className="text-sm font-medium text-[var(--muted)] group-hover:text-white transition-colors py-6 flex items-center gap-1.5 cursor-pointer">
+                  <Link href={link.href} className="text-sm font-medium text-[var(--muted)] group-hover:text-[var(--text)] transition-colors py-6 flex items-center gap-1.5 cursor-pointer">
                     {link.label} <span className="text-[9px] opacity-60">▼</span>
                   </Link>
                   {/* Dropdown Menu */}
-                  <div className="absolute top-[60px] left-[-20px] min-w-[220px] bg-[var(--panel)] border border-[var(--hair)] rounded-xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col translate-y-2 group-hover:translate-y-0 shadow-2xl">
+                  <div className="absolute top-[60px] left-[-20px] min-w-[220px] bg-white border border-[var(--hair)] rounded-xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col translate-y-2 group-hover:translate-y-0 shadow-xl">
                     {CASE_STUDIES.map(study => (
-                      <Link key={study.slug} href={`/projects/${study.slug}`} className="px-5 py-3.5 hover:bg-[#202025] text-[var(--muted)] hover:text-[var(--lime)] border-b border-[var(--hair)] transition-colors text-[13px] font-medium flex items-center justify-between">
+                      <Link key={study.slug} href={`/projects/${study.slug}`} className="px-5 py-3.5 hover:bg-[var(--panel)] text-[var(--muted)] hover:text-[var(--blue)] border-b border-[var(--hair)] transition-colors text-[13px] font-medium flex items-center justify-between">
                         {study.title}
                         <span className="opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
                       </Link>
                     ))}
-                    <Link href="/projects" className="px-5 py-3.5 hover:bg-[#202025] text-[var(--muted)] hover:text-white transition-colors text-[13px] font-medium flex items-center justify-between">
+                    <Link href="/projects" className="px-5 py-3.5 hover:bg-[var(--panel)] text-[var(--muted)] hover:text-[var(--text)] transition-colors text-[13px] font-medium flex items-center justify-between">
                       View All Projects
                       <span className="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
                     </Link>
@@ -86,7 +86,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-[var(--muted)] hover:text-white transition-colors py-4"
+                  className="text-sm font-medium text-[var(--muted)] hover:text-[var(--text)] transition-colors py-4"
                 >
                   {link.label}
                 </Link>
@@ -99,7 +99,7 @@ export default function Navbar() {
 
           <button
             onClick={() => setMobileOpen(true)}
-            className="min-[900px]:hidden p-2 text-white"
+            className="min-[900px]:hidden p-2 text-[var(--text)]"
             aria-label="Open menu"
           >
             <HiOutlineBars3 size={26} />
@@ -114,7 +114,7 @@ export default function Navbar() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="fixed inset-0 z-[55] bg-black/50 min-[900px]:hidden"
+              className="fixed inset-0 z-[55] bg-slate-900/25 backdrop-blur-xs min-[900px]:hidden"
               onClick={() => setMobileOpen(false)}
             />
             <motion.div
@@ -123,11 +123,11 @@ export default function Navbar() {
               exit={{ x: "100%" }}
               transition={{ duration: 0.35, ease: [0.4, 0, 0.2, 1] }}
               className="fixed top-0 right-0 bottom-0 z-[60] w-[78%] max-w-[340px] min-[900px]:hidden px-8 pt-24 pb-8 flex flex-col gap-1.5 overflow-y-auto"
-              style={{ background: "var(--panel)", borderLeft: "1px solid var(--hair)" }}
+              style={{ background: "#FFFFFF", borderLeft: "1px solid var(--hair)" }}
             >
               <button
                 onClick={() => setMobileOpen(false)}
-                className="absolute top-6 right-6 text-white"
+                className="absolute top-6 right-6 text-[var(--text)]"
                 aria-label="Close menu"
               >
                 <HiXMark size={28} />
@@ -135,14 +135,14 @@ export default function Navbar() {
               {NAV_LINKS.map((link) => (
                 link.isDropdown ? (
                   <div key={link.label} className="border-b border-[var(--hair)] flex flex-col py-3">
-                    <Link href={link.href} onClick={() => setMobileOpen(false)} className="text-xl font-medium text-white mb-3" style={{ fontFamily: "var(--font-heading)" }}>{link.label}</Link>
+                    <Link href={link.href} onClick={() => setMobileOpen(false)} className="text-xl font-medium text-[var(--text)] mb-3" style={{ fontFamily: "var(--font-heading)" }}>{link.label}</Link>
                     <div className="flex flex-col pl-4 gap-3">
                       {CASE_STUDIES.map(study => (
-                        <Link key={study.slug} href={`/projects/${study.slug}`} onClick={() => setMobileOpen(false)} className="text-[var(--muted)] hover:text-[var(--lime)] text-[15px] flex items-center justify-between pr-4">
+                        <Link key={study.slug} href={`/projects/${study.slug}`} onClick={() => setMobileOpen(false)} className="text-[var(--muted)] hover:text-[var(--blue)] text-[15px] flex items-center justify-between pr-4">
                           {study.title} <span>↗</span>
                         </Link>
                       ))}
-                      <Link href="/projects" onClick={() => setMobileOpen(false)} className="text-[var(--muted)] hover:text-white text-[15px] flex items-center justify-between pr-4 mt-2">
+                      <Link href="/projects" onClick={() => setMobileOpen(false)} className="text-[var(--muted)] hover:text-[var(--text)] text-[15px] flex items-center justify-between pr-4 mt-2">
                         View All Projects <span>→</span>
                       </Link>
                     </div>
@@ -152,7 +152,7 @@ export default function Navbar() {
                     key={link.href}
                     href={link.href}
                     onClick={() => setMobileOpen(false)}
-                    className="py-3.5 text-xl font-medium text-white border-b border-[var(--hair)]"
+                    className="py-3.5 text-xl font-medium text-[var(--text)] border-b border-[var(--hair)]"
                     style={{ fontFamily: "var(--font-heading)" }}
                   >
                     {link.label}

@@ -13,6 +13,8 @@ const glyphMap = {
   content: "¶",
 };
 
+const logoColors = ["#10D95E", "#06B6D4", "#2563EB", "#8B5CF6", "#EC4899", "#059669"];
+
 export default function Services() {
   return (
     <section id="services" className="section">
@@ -41,18 +43,23 @@ export default function Services() {
               >
                 <div className="flex justify-between items-start">
                   <span
-                    className="block"
-                    style={{ fontFamily: "var(--font-heading)", color: "var(--lime)", fontSize: 26 }}
+                    className="block w-11 h-11 rounded-2xl grid place-items-center"
+                    style={{
+                      fontFamily: "var(--font-heading)",
+                      color: logoColors[i % logoColors.length],
+                      background: `${logoColors[i % logoColors.length]}14`,
+                      fontSize: 22,
+                    }}
                   >
                     {glyphMap[service.icon]}
                   </span>
                   <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span className="text-white text-xl">↗</span>
+                    <span className="text-[var(--text)] text-xl">↗</span>
                   </div>
                 </div>
                 
                 <div>
-                  <h3 className="text-white mb-2" style={{ fontFamily: "var(--font-heading)", fontSize: isLarge ? 28 : 22 }}>
+                  <h3 className="text-[var(--text)] mb-2" style={{ fontFamily: "var(--font-heading)", fontSize: isLarge ? 28 : 22 }}>
                     {service.title}
                   </h3>
                   <p className="text-[var(--muted)] text-[15px] leading-relaxed max-w-sm">{service.description}</p>

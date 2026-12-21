@@ -23,10 +23,10 @@ export default function WhyChooseUs() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: (i % 3) * 0.08 }}
             >
-              <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, color: "var(--lime)", fontSize: 15 }} className="mb-4">
+              <div className="brand-gradient-text mb-4" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 15 }}>
                 {String(i + 1).padStart(2, "0")}
               </div>
-              <h3 className="text-white mb-2.5" style={{ fontFamily: "var(--font-heading)", fontSize: 20 }}>
+              <h3 className="text-[var(--text)] mb-2.5" style={{ fontFamily: "var(--font-heading)", fontSize: 20 }}>
                 {item.title}
               </h3>
               <p className="text-[var(--muted)] text-[15px]">{item.description}</p>

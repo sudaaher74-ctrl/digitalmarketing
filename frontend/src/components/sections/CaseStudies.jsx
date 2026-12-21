@@ -15,7 +15,7 @@ export default function CaseStudies() {
           title="Real brands. Real results."
         />
 
-        <div style={{ border: "1px solid var(--hair)" }}>
+        <div className="bg-white rounded-2xl overflow-hidden" style={{ border: "1px solid var(--hair)" }}>
           {CASE_STUDIES.map((study, i) => {
             return (
               <Link href={`/projects/${study.slug}`} key={study.slug} passHref legacyBehavior>
@@ -24,16 +24,16 @@ export default function CaseStudies() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.5, delay: i * 0.1 }}
-                  className="group grid lg:grid-cols-[0.9fr_1.1fr_0.8fr] gap-6 lg:gap-10 items-center px-6 lg:px-10 py-11 transition-colors duration-300 hover:bg-[var(--card)] cursor-pointer"
+                  className="group grid lg:grid-cols-[0.9fr_1.1fr_0.8fr] gap-6 lg:gap-10 items-center px-6 lg:px-10 py-11 transition-colors duration-300 hover:bg-[var(--panel)] cursor-pointer"
                   style={{ borderBottom: i < CASE_STUDIES.length - 1 ? "1px solid var(--hair)" : "none", display: "grid" }}
                 >
                   <div>
                     <div className="uppercase" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 11, color: "var(--violet)", fontWeight: 600 }}>
                       {study.category}
                     </div>
-                    <h3 className="text-white my-3.5 flex items-center gap-3" style={{ fontFamily: "var(--font-heading)", fontSize: 34 }}>
+                    <h3 className="text-[var(--text)] my-3.5 flex items-center gap-3" style={{ fontFamily: "var(--font-heading)", fontSize: 34 }}>
                       {study.title}
-                      <span className="text-[var(--lime)] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">↗</span>
+                      <span className="brand-gradient-text text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">↗</span>
                     </h3>
                     <div className="flex flex-wrap gap-2">
                       {study.services.map((s) => (
@@ -49,7 +49,7 @@ export default function CaseStudies() {
                   <div className="flex gap-8">
                     {study.metrics.map((m) => (
                       <div key={m.l}>
-                        <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, color: "var(--lime)", fontSize: 34, letterSpacing: "-0.03em" }}>{m.v}</div>
+                        <div className="brand-gradient-text" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 34, letterSpacing: "-0.03em" }}>{m.v}</div>
                         <div className="text-[var(--muted)] text-[13px]">{m.l}</div>
                       </div>
                     ))}

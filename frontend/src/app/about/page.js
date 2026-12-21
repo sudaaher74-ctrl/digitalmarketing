@@ -16,7 +16,7 @@ export default function AboutPage() {
           <div className="uppercase mb-4" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 13, color: "var(--violet)", fontWeight: 600 }}>
             Who We Are
           </div>
-          <h1 className="text-white mb-6" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(44px, 6vw, 72px)", lineHeight: 1.1 }}>
+          <h1 className="text-[var(--text)] mb-6" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(44px, 6vw, 72px)", lineHeight: 1.1 }}>
             Crafting Digital Excellence.
           </h1>
           <p className="text-[var(--muted)] text-xl leading-relaxed max-w-2xl">
@@ -37,7 +37,7 @@ export default function AboutPage() {
             {TEAM_MEMBERS.map((member) => (
               <div 
                 key={member.name} 
-                className="group relative bg-[var(--card)] border border-[var(--hair)] p-8 overflow-hidden transition-colors hover:border-[var(--muted)]"
+                className="group relative bg-white border border-[var(--hair)] rounded-2xl p-8 overflow-hidden transition-colors hover:border-slate-300 shadow-xs"
               >
                 {/* Abstract Background Glow */}
                 <div 
@@ -58,12 +58,12 @@ export default function AboutPage() {
                     {member.initials}
                   </div>
                   <div>
-                    <h3 className="text-3xl text-white mb-1" style={{ fontFamily: "var(--font-heading)" }}>
+                    <h3 className="text-3xl text-[var(--text)] mb-1" style={{ fontFamily: "var(--font-heading)" }}>
                       {member.name}
                     </h3>
                     <p className="text-lg mb-2" style={{ color: member.color }}>{member.role}</p>
                     {member.phone && (
-                      <a href={`tel:+91${member.phone}`} className="inline-flex items-center gap-1.5 text-sm text-[var(--muted)] hover:text-white transition-colors">
+                      <a href={`tel:+91${member.phone}`} className="inline-flex items-center gap-1.5 text-sm text-[var(--muted)] hover:text-[var(--text)] transition-colors">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                         +91 {member.phone.substring(0,5)} {member.phone.substring(5)}
                       </a>
@@ -77,7 +77,7 @@ export default function AboutPage() {
                   </p>
 
                   <div className="space-y-3">
-                    <h4 className="text-white text-sm uppercase tracking-widest font-semibold" style={{ fontFamily: "var(--font-heading)" }}>Expertise</h4>
+                    <h4 className="text-[var(--text)] text-sm uppercase tracking-widest font-semibold" style={{ fontFamily: "var(--font-heading)" }}>Expertise</h4>
                     <div className="flex flex-wrap gap-2">
                       {member.expertise.map((skill) => (
                         <span 

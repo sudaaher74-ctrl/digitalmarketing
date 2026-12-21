@@ -29,12 +29,12 @@ export default function FAQ() {
                   aria-expanded={open}
                   className="w-full flex items-center justify-between gap-5 py-6 text-left"
                 >
-                  <span className="text-white" style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: 20, letterSpacing: "-0.02em" }}>
+                  <span className="text-[var(--text)]" style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: 20, letterSpacing: "-0.02em" }}>
                     {faq.question}
                   </span>
                   <span
-                    className="shrink-0 transition-transform duration-300"
-                    style={{ color: "var(--lime)", fontSize: 26, transform: open ? "rotate(45deg)" : "none" }}
+                    className="shrink-0 transition-transform duration-300 brand-gradient-text"
+                    style={{ fontSize: 26, transform: open ? "rotate(45deg)" : "none" }}
                   >
                     +
                   </span>

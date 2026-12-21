@@ -31,7 +31,7 @@ const columns = [
 
 export default function Footer() {
   return (
-    <footer style={{ borderTop: "1px solid var(--hair)" }} className="pt-[70px]">
+    <footer style={{ borderTop: "1px solid var(--hair)", background: "var(--panel)" }} className="pt-[70px]">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 pb-14">
           <div>
@@ -39,7 +39,7 @@ export default function Footer() {
               <span className="relative block w-12 h-12 shrink-0 overflow-hidden rounded-lg bg-white">
       <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="48px" className="object-cover" />
     </span>
-              <span className="text-lg font-semibold text-white" style={{ fontFamily: "var(--font-heading)" }}>Divo</span>
+              <span className="text-lg font-semibold text-[var(--text)]" style={{ fontFamily: "var(--font-heading)" }}>Divo</span>
             </div>
             <p className="text-[var(--muted)] text-[15px] max-w-[260px]">
               Digital marketing &amp; web solutions for brands that refuse to blend in.
@@ -52,7 +52,7 @@ export default function Footer() {
                 {col.title}
               </h4>
               {col.links.map((l) => (
-                <a key={l.label} href={l.href} className="block text-[var(--muted)] text-[15px] py-1.5 hover:text-white transition-colors">
+                <a key={l.label} href={l.href} className="block text-[var(--muted)] text-[15px] py-1.5 hover:text-[var(--text)] transition-colors">
                   {l.label}
                 </a>
               ))}

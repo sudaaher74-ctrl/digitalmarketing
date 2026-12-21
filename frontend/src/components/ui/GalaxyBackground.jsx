@@ -2,6 +2,14 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
 
+const LOGO_PALETTE = [
+  "#10D95E", // emerald green
+  "#06B6D4", // cyan
+  "#2563EB", // electric blue
+  "#8B5CF6", // violet
+  "#EC4899", // magenta pink
+];
+
 export default function GalaxyBackground() {
   const mountRef = useRef(null);
 
@@ -11,140 +19,119 @@ export default function GalaxyBackground() {
     let width = window.innerWidth;
     let height = window.innerHeight;
 
-    // 1. Setup Scene, Camera, Renderer
+    // 1. Setup Scene, Camera, Renderer on crisp white canvas
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color("#02020A");
-    
-    // Add subtle fog to blend the deep tunnel
-    scene.fog = new THREE.FogExp2("#02020A", 0.0003);
+    scene.background = new THREE.Color("#FFFFFF");
+    scene.fog = new THREE.FogExp2("#FFFFFF", 0.00035);
 
     const camera = new THREE.PerspectiveCamera(60, width / height, 1, 5000);
     camera.position.z = 400;
 
-    const renderer = new THREE.WebGLRenderer({ antialias: false, alpha: false });
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
     renderer.setSize(width, height);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     mountRef.current.appendChild(renderer.domElement);
 
-    // Responsive limits
     const isMobile = width < 768;
-    
-    // 2. Deep Space Stars (System 1)
-    const deepSpaceCount = isMobile ? 3000 : 25000;
-    const deepSpaceGeo = new THREE.BufferGeometry();
-    const deepSpacePos = new Float32Array(deepSpaceCount * 3);
-    const deepSpaceColors = new Float32Array(deepSpaceCount * 3);
-    
-    const color1 = new THREE.Color("#7A38EB");
-    const color2 = new THREE.Color("#543D98");
-    
-    for(let i=0; i<deepSpaceCount; i++) {
-      deepSpacePos[i*3] = (Math.random() - 0.5) * 4000;
-      deepSpacePos[i*3+1] = (Math.random() - 0.5) * 4000;
-      deepSpacePos[i*3+2] = (Math.random() - 0.5) * 4000 - 1000;
-      
-      const mixedColor = color1.clone().lerp(color2, Math.random());
-      deepSpaceColors[i*3] = mixedColor.r;
-      deepSpaceColors[i*3+1] = mixedColor.g;
-      deepSpaceColors[i*3+2] = mixedColor.b;
-    }
-    deepSpaceGeo.setAttribute('position', new THREE.BufferAttribute(deepSpacePos, 3));
-    deepSpaceGeo.setAttribute('color', new THREE.BufferAttribute(deepSpaceColors, 3));
-    
-    const deepSpaceMat = new THREE.PointsMaterial({
-      size: 1.5,
-      vertexColors: true,
-      sizeAttenuation: false,
-      transparent: true,
-      opacity: 0.8
-    });
-    const deepSpace = new THREE.Points(deepSpaceGeo, deepSpaceMat);
-    scene.add(deepSpace);
+    const paletteColors = LOGO_PALETTE.map((hex) => new THREE.Color(hex));
 
-    // Helper to generate a glowing circle texture for foreground stars
     const getCircleTexture = () => {
-      const canvas = document.createElement('canvas');
+      const canvas = document.createElement("canvas");
       canvas.width = 32;
       canvas.height = 32;
-      const ctx = canvas.getContext('2d');
-      
+      const ctx = canvas.getContext("2d");
+
       const gradient = ctx.createRadialGradient(16, 16, 0, 16, 16, 16);
-      gradient.addColorStop(0, 'rgba(255,255,255,1)');
-      gradient.addColorStop(0.2, 'rgba(255,255,255,0.8)');
-      gradient.addColorStop(1, 'rgba(255,255,255,0)');
-      
+      gradient.addColorStop(0, "rgba(255,255,255,1)");
+      gradient.addColorStop(0.4, "rgba(255,255,255,0.75)");
+      gradient.addColorStop(1, "rgba(255,255,255,0)");
+
       ctx.fillStyle = gradient;
       ctx.beginPath();
       ctx.arc(16, 16, 16, 0, Math.PI * 2);
       ctx.fill();
-      
-      const texture = new THREE.CanvasTexture(canvas);
-      return texture;
+
+      return new THREE.CanvasTexture(canvas);
     };
 
-    // 3. Foreground Flow / Sphere (System 2)
-    const fgCount = isMobile ? 800 : 3000;
+    const circleTex = getCircleTexture();
+
+    // 2. Ambient Spectrum Field (System 1)
+    const fieldCount = isMobile ? 900 : 3200;
+    const fieldGeo = new THREE.BufferGeometry();
+    const fieldPos = new Float32Array(fieldCount * 3);
+    const fieldColors = new Float32Array(fieldCount * 3);
+
+    for (let i = 0; i < fieldCount; i++) {
+      fieldPos[i * 3] = (Math.random() - 0.5) * 3200;
+      fieldPos[i * 3 + 1] = (Math.random() - 0.5) * 3200;
+      fieldPos[i * 3 + 2] = (Math.random() - 0.5) * 3200 - 800;
+
+      const c1 = paletteColors[i % paletteColors.length];
+      const c2 = paletteColors[(i + 1) % paletteColors.length];
+      const mixed = c1.clone().lerp(c2, Math.random());
+      fieldColors[i * 3] = mixed.r;
+      fieldColors[i * 3 + 1] = mixed.g;
+      fieldColors[i * 3 + 2] = mixed.b;
+    }
+    fieldGeo.setAttribute("position", new THREE.BufferAttribute(fieldPos, 3));
+    fieldGeo.setAttribute("color", new THREE.BufferAttribute(fieldColors, 3));
+
+    const fieldMat = new THREE.PointsMaterial({
+      size: 6,
+      map: circleTex,
+      vertexColors: true,
+      transparent: true,
+      opacity: 0.32,
+      depthWrite: false,
+    });
+    const field = new THREE.Points(fieldGeo, fieldMat);
+    scene.add(field);
+
+    // 3. Foreground Spectrum Sphere (System 2)
+    const fgCount = isMobile ? 400 : 1400;
     const fgGeo = new THREE.BufferGeometry();
     const fgPos = new Float32Array(fgCount * 3);
-    
-    for(let i=0; i<fgCount; i++) {
-      // Spherical distribution
-      const r = Math.random() * 120 + 50; // Inner radius 50, outer 170
+    const fgColors = new Float32Array(fgCount * 3);
+
+    for (let i = 0; i < fgCount; i++) {
+      const r = Math.random() * 140 + 70;
       const theta = 2 * Math.PI * Math.random();
       const phi = Math.acos(2 * Math.random() - 1);
-      
-      fgPos[i*3] = r * Math.sin(phi) * Math.cos(theta);
-      fgPos[i*3+1] = r * Math.sin(phi) * Math.sin(theta);
-      fgPos[i*3+2] = r * Math.cos(phi);
+
+      fgPos[i * 3] = r * Math.sin(phi) * Math.cos(theta);
+      fgPos[i * 3 + 1] = r * Math.sin(phi) * Math.sin(theta);
+      fgPos[i * 3 + 2] = r * Math.cos(phi);
+
+      const c = paletteColors[i % paletteColors.length];
+      fgColors[i * 3] = c.r;
+      fgColors[i * 3 + 1] = c.g;
+      fgColors[i * 3 + 2] = c.b;
     }
-    fgGeo.setAttribute('position', new THREE.BufferAttribute(fgPos, 3));
-    
+    fgGeo.setAttribute("position", new THREE.BufferAttribute(fgPos, 3));
+    fgGeo.setAttribute("color", new THREE.BufferAttribute(fgColors, 3));
+
     const fgMat = new THREE.PointsMaterial({
-      size: 2.5,
-      color: "#7C3AED",
-      map: getCircleTexture(),
+      size: 4.5,
+      map: circleTex,
+      vertexColors: true,
       transparent: true,
-      opacity: 0.9,
+      opacity: 0.4,
       sizeAttenuation: true,
-      blending: THREE.AdditiveBlending,
-      depthWrite: false
+      depthWrite: false,
     });
     const foreground = new THREE.Points(fgGeo, fgMat);
     scene.add(foreground);
 
-    // 4. Warp Tunnel (System 3)
-    const tunnelCount = isMobile ? 200 : 880;
-    const tunnelGeo = new THREE.BufferGeometry();
-    const tunnelPos = new Float32Array(tunnelCount * 3);
-    
-    for(let i=0; i<tunnelCount; i++) {
-      const angle = Math.random() * Math.PI * 2;
-      const radius = Math.random() * 300 + 100;
-      tunnelPos[i*3] = Math.cos(angle) * radius;
-      tunnelPos[i*3+1] = Math.sin(angle) * radius;
-      tunnelPos[i*3+2] = (Math.random() - 1.0) * 3000; // Z from 0 to -3000
-    }
-    tunnelGeo.setAttribute('position', new THREE.BufferAttribute(tunnelPos, 3));
-    
-    const tunnelMat = new THREE.PointsMaterial({
-      size: 2.0,
-      color: "#7C3AED",
-      sizeAttenuation: false,
-      transparent: true,
-      opacity: 0.7
-    });
-    const tunnel = new THREE.Points(tunnelGeo, tunnelMat);
-    scene.add(tunnel);
-
-    // 5. Parallax & Scroll setup
+    // 4. Parallax & Scroll setup
     let mouseX = 0;
     let mouseY = 0;
     let targetX = 0;
     let targetY = 0;
-    
+
     const onMouseMove = (event) => {
-      mouseX = (event.clientX - width / 2);
-      mouseY = (event.clientY - height / 2);
+      mouseX = event.clientX - width / 2;
+      mouseY = event.clientY - height / 2;
     };
     window.addEventListener("mousemove", onMouseMove, { passive: true });
 
@@ -163,34 +150,27 @@ export default function GalaxyBackground() {
     };
     window.addEventListener("resize", onResize, { passive: true });
 
-    // 6. Animation Loop
+    // 5. Animation Loop
     let reqId;
     const clock = new THREE.Clock();
 
     const animate = () => {
       reqId = requestAnimationFrame(animate);
-      
       const time = clock.getElapsedTime();
 
-      // Ambient Rotations
-      deepSpace.rotation.y = time * 0.01;
-      deepSpace.rotation.x = time * 0.005;
-      
-      foreground.rotation.y = time * 0.03;
-      foreground.rotation.z = time * 0.01;
-      
-      tunnel.rotation.z = time * 0.02;
+      field.rotation.y = time * 0.008;
+      field.rotation.x = time * 0.004;
 
-      // Mouse Parallax (smooth)
-      targetX = mouseX * 0.05;
-      targetY = mouseY * 0.05;
-      
+      foreground.rotation.y = time * 0.025;
+      foreground.rotation.z = time * 0.01;
+
+      targetX = mouseX * 0.04;
+      targetY = mouseY * 0.04;
+
       camera.position.x += (targetX - camera.position.x) * 0.02;
       camera.position.y += (-targetY - camera.position.y) * 0.02;
-      
-      // Scroll Parallax (Camera moves forward through tunnel)
-      // Base Z is 400. As scrollY increases, Z decreases (moving forward)
-      const targetZ = 400 - (scrollY * 0.2); 
+
+      const targetZ = 400 - scrollY * 0.15;
       camera.position.z += (targetZ - camera.position.z) * 0.05;
 
       renderer.render(scene, camera);
@@ -203,27 +183,27 @@ export default function GalaxyBackground() {
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onResize);
-      if (mountRef.current) mountRef.current.removeChild(renderer.domElement);
-      // Cleanup Three.js
-      deepSpaceGeo.dispose();
-      deepSpaceMat.dispose();
+      if (mountRef.current && renderer.domElement.parentNode === mountRef.current) {
+        mountRef.current.removeChild(renderer.domElement);
+      }
+      fieldGeo.dispose();
+      fieldMat.dispose();
       fgGeo.dispose();
       fgMat.dispose();
-      tunnelGeo.dispose();
-      tunnelMat.dispose();
+      circleTex.dispose();
       renderer.dispose();
     };
   }, []);
 
   return (
-    <div className="fixed inset-0 w-full h-full z-[-1] pointer-events-none bg-[#02020A]">
+    <div className="fixed inset-0 w-full h-full z-[-1] pointer-events-none bg-white">
       <div ref={mountRef} className="absolute inset-0 w-full h-full" />
-      {/* Soft gradient overlay matching Impulse Digital */}
-      <div 
-        className="absolute inset-0 w-full h-full" 
+      {/* Soft radial white vignette to keep center content ultra-clean */}
+      <div
+        className="absolute inset-0 w-full h-full"
         style={{
-          background: "radial-gradient(circle at center, transparent 0%, #02020A 100%)",
-          opacity: 0.8
+          background:
+            "radial-gradient(circle at 50% 35%, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.92) 70%, #FFFFFF 100%)",
         }}
       />
     </div>

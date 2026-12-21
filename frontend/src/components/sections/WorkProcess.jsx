@@ -14,7 +14,7 @@ export default function WorkProcess() {
           title="Six steps to launch & beyond"
         />
 
-        <div className="hair-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="hair-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 rounded-2xl overflow-hidden">
           {PROCESS_STEPS.map((step, i) => {
             const isFinal = i === PROCESS_STEPS.length - 1;
             return (
@@ -27,18 +27,19 @@ export default function WorkProcess() {
                 className="cell px-9 py-10 min-h-[210px]"
               >
                 <div
+                  className={isFinal ? "brand-gradient-text" : ""}
                   style={{
                     fontFamily: "var(--font-heading)",
                     fontWeight: 700,
                     fontSize: 64,
                     lineHeight: 1,
                     letterSpacing: "-0.04em",
-                    color: isFinal ? "var(--lime)" : "#1c1c21",
+                    color: isFinal ? undefined : "#E2E8F0",
                   }}
                 >
                   {String(step.step).padStart(2, "0")}
                 </div>
-                <h3 className="text-white mt-4.5 mb-2.5" style={{ fontFamily: "var(--font-heading)", fontSize: 21, marginTop: 18 }}>
+                <h3 className="text-[var(--text)] mt-4.5 mb-2.5" style={{ fontFamily: "var(--font-heading)", fontSize: 21, marginTop: 18 }}>
                   {step.title}
                 </h3>
                 <p className="text-[var(--muted)] text-[15px]">{step.description}</p>

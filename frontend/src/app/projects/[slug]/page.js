@@ -39,13 +39,13 @@ export default async function ProjectPage({ params }) {
           <div className="uppercase mb-4" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 13, color: "var(--violet)", fontWeight: 600 }}>
             {study.category}
           </div>
-          <h1 className="text-white mb-6" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(44px, 6vw, 72px)", lineHeight: 1.1 }}>
+          <h1 className="text-[var(--text)] mb-6" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(44px, 6vw, 72px)", lineHeight: 1.1 }}>
             {study.title}
           </h1>
           
           <div className="flex flex-wrap gap-3 mb-10">
             {study.services.map((s) => (
-              <span key={s} className="px-4 py-2 text-sm text-[var(--text)] rounded-full" style={{ border: "1px solid var(--hair)", background: "var(--card)" }}>
+              <span key={s} className="px-4 py-2 text-sm text-[var(--text)] rounded-full bg-white" style={{ border: "1px solid var(--hair)" }}>
                 {s}
               </span>
             ))}
@@ -64,7 +64,7 @@ export default async function ProjectPage({ params }) {
             {/* Detailed Content Sections */}
             {study.details && study.details.map((section, idx) => (
               <section key={idx} className="mt-12 pt-12 border-t border-[var(--hair)]">
-                <h2 className="text-3xl text-white mb-6" style={{ fontFamily: "var(--font-heading)" }}>{section.title}</h2>
+                <h2 className="text-3xl text-[var(--text)] mb-6" style={{ fontFamily: "var(--font-heading)" }}>{section.title}</h2>
                 {section.content && (
                   <p className="text-[var(--muted)] text-lg leading-relaxed mb-8">{section.content}</p>
                 )}
@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }) {
                       <li key={i} className="text-[var(--muted)] text-lg leading-relaxed flex items-start">
                         <span className="text-[var(--lime)] mr-3 mt-1">✦</span>
                         <div>
-                          <strong className="text-white font-medium">{item.label}</strong>
+                          <strong className="text-[var(--text)] font-medium">{item.label}</strong>
                           {item.desc ? `: ${item.desc}` : ""}
                         </div>
                       </li>
@@ -88,8 +88,8 @@ export default async function ProjectPage({ params }) {
                 {section.subsections && (
                   <div className="space-y-10 mt-8">
                     {section.subsections.map((sub, i) => (
-                      <div key={i} className="bg-[var(--card)] border border-[var(--hair)] p-6 rounded-lg">
-                        <h3 className="text-xl text-white mb-3" style={{ fontFamily: "var(--font-heading)" }}>{sub.title}</h3>
+                      <div key={i} className="bg-white border border-[var(--hair)] p-6 rounded-xl shadow-xs">
+                        <h3 className="text-xl text-[var(--text)] mb-3" style={{ fontFamily: "var(--font-heading)" }}>{sub.title}</h3>
                         {sub.desc && <p className="text-[var(--muted)] mb-6">{sub.desc}</p>}
                         
                         {sub.items && (
@@ -98,7 +98,7 @@ export default async function ProjectPage({ params }) {
                               <li key={j} className="text-[var(--muted)] text-[15px] leading-relaxed flex items-start">
                                 <span className="text-[var(--violet)] mr-3 mt-1">▹</span>
                                 <div>
-                                  <strong className="text-gray-200">{subItem.label}</strong>
+                                  <strong className="text-[var(--text)]">{subItem.label}</strong>
                                   {subItem.desc ? `: ${subItem.desc}` : ""}
                                 </div>
                               </li>
@@ -115,8 +115,8 @@ export default async function ProjectPage({ params }) {
 
           {/* Sidebar / Metrics */}
           <div>
-            <div className="bg-[var(--card)] border border-[var(--hair)] p-8 sticky top-32">
-              <h3 className="text-xl text-white mb-8" style={{ fontFamily: "var(--font-heading)" }}>Project Metrics</h3>
+            <div className="bg-white border border-[var(--hair)] rounded-2xl p-8 sticky top-32 shadow-xs">
+              <h3 className="text-xl text-[var(--text)] mb-8" style={{ fontFamily: "var(--font-heading)" }}>Project Metrics</h3>
               
               <div className="flex flex-col gap-8">
                 {study.metrics.map((m) => (

@@ -19,7 +19,7 @@ export default function SectionHeading({ number, title, subtitle, lede, center =
           {subtitle}
         </span>
         <h2
-          className="mt-4 text-white"
+          className="mt-4 text-[var(--text)]"
           style={{
             fontFamily: "var(--font-heading)",
             fontSize: "clamp(32px, 4.4vw, 52px)",
