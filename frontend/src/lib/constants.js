@@ -37,6 +37,14 @@ export const CLIENTS = [
     link: "https://reigel.in"
   },
   {
+    name: "beupros",
+    industry: "B2B Beauty & E-Commerce",
+    services: ["B2B Marketplace", "E-Commerce", "SEO & Branding"],
+    description: "India's premier wholesale salon trade marketplace featuring 4,200+ professional beauty products and verified trade accounts.",
+    color: "#EC4899",
+    link: "https://www.beupros.com"
+  },
+  {
     name: "aivaenterprises",
     industry: "Frozen Food Export",
     services: ["Website Development", "SEO Optimization", "Product Showcase"],
@@ -179,6 +187,33 @@ export const CASE_STUDIES = [
       {
         title: "Global Reach & Proven Impact",
         content: "Reigel powers both Divo's own client SEO successes (such as ranking MilquuFresh in Navi Mumbai within 4 months and BrandKettle in Indore & Pan-India) and serves global businesses—especially across the US—earning 15,000+ Google clicks and growing."
+      }
+    ]
+  },
+  {
+    title: "beupros",
+    slug: "beupros",
+    category: "B2B Beauty & E-Commerce",
+    challenge: "Build a high-trust wholesale B2B e-commerce marketplace for professional salons across India with 4,200+ SKUs and verified trade pricing.",
+    solution: "Engineered a fast, conversion-focused B2B salon trade platform featuring multi-department discovery, verified trade account onboarding, GST input credit flows, and SEO-ready catalog architecture.",
+    result: "Positioned Beupros as India's premier salon trade marketplace with seamless wholesale ordering and Pan-India B2B reach.",
+    services: ["B2B Marketplace", "E-Commerce", "UI/UX Design", "Technical SEO"],
+    metrics: [{ v: "4,200+", l: "Salon SKUs" }, { v: "Pan-India", l: "B2B Trade" }],
+    color: "#EC4899",
+    link: "https://www.beupros.com",
+    details: [
+      {
+        title: "Project Overview",
+        content: "Beupros (beupros.com) is India's premier B2B wholesale beauty & salon trade marketplace built for professional salons, stylists, and beauty pros. The platform showcases 4,200+ authentic salon consumables, hair color, backbar supplies, and professional tools with verified wholesale pricing, direct warehouse fulfillment, and GST input credit support."
+      },
+      {
+        title: "Key Platform Capabilities",
+        items: [
+          { label: "4,200+ SKU Wholesale Catalog", desc: "Structured multi-department browsing across Hair Color, Hair Care, Skin & Body, Tools & Dryers, Backbar Cans, Nails & Spa, and Hot Deals." },
+          { label: "Verified Pro Trade Accounts", desc: "Dedicated trade account application and wholesale pricing tiers exclusively for salon professionals." },
+          { label: "GST & B2B Checkout Flows", desc: "Built-in GST input credit support, free shipping thresholds, and streamlined bulk ordering." },
+          { label: "SEO & Brand Positioning", desc: "Fast-loading product and category pages structured for national Pan-India B2B search discovery." },
+        ]
       }
     ]
   },
@@ -505,7 +540,7 @@ export const CASE_STUDIES = [
     details: [
       {
         title: "🎯 Project Overview",
-        content: "dronaarchery (Sidhi Project) is a modern, high-performance marketing & lead generation web application built to promote dronaarchery located in New Panvel, Navi Mumbai. The site aims to drive local student enrollments, highlight professional coaching services, and establish authority in Olympic recurve and compound bow training."
+        content: "dronaarchery is a modern, high-performance marketing & lead generation web application built to promote dronaarchery located in New Panvel, Navi Mumbai. The site aims to drive local student enrollments, highlight professional coaching services, and establish authority in Olympic recurve and compound bow training."
       },
       {
         title: "🛠 Tech Stack & Architecture",
