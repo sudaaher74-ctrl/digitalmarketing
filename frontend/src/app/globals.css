@@ -102,7 +102,10 @@ h1, h2, h3, h4, .display {
 }
 
 .brand-gradient-text {
-  color: var(--sky);
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 /* ===== BUTTONS ===== */

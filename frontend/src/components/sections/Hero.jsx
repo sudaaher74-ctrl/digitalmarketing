@@ -6,40 +6,52 @@ import { SITE_CONFIG, CLIENTS } from "@/lib/constants";
 
 export default function Hero() {
   return (
-    <section id="hero" className="bg-white pt-0 px-0 sm:pt-3.5 sm:px-5 pb-3 sm:pb-4">
-      {/* Full-screen edge-to-edge on mobile; rounded sky+clouds card on sm+ */}
+    <section id="hero" className="relative overflow-hidden bg-white pt-0 px-0 sm:pt-3.5 sm:px-5 pb-3 sm:pb-4">
+      {/* Crisp White Hero with Subtle Logo-Spectrum Ambient Glows */}
       <div
-        className="relative overflow-hidden rounded-none sm:rounded-[34px] max-w-[1400px] mx-auto min-h-[100svh] sm:min-h-[620px] flex flex-col items-center justify-center pt-[88px] sm:pt-[110px] pb-12 sm:pb-16 px-5 sm:px-10"
-        style={{
-          backgroundImage: `linear-gradient(180deg, rgba(28, 114, 204, 0.35) 0%, rgba(28, 114, 204, 0.08) 55%, rgba(255,255,255,0.12) 100%), url('/hero-clouds.jpg')`,
-          backgroundSize: "cover",
-          backgroundPosition: "center bottom",
-          boxShadow: "0 24px 60px -20px rgba(30, 120, 206, 0.35)",
-        }}
+        className="relative overflow-hidden rounded-none sm:rounded-[34px] max-w-[1400px] mx-auto min-h-[92svh] sm:min-h-[600px] flex flex-col items-center justify-center pt-[96px] sm:pt-[110px] pb-12 sm:pb-16 px-5 sm:px-10 bg-white sm:border sm:border-slate-200/80"
       >
+        {/* Subtle Logo-Color Ambient Glows */}
+        <div
+          className="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full opacity-[0.12] blur-[100px]"
+          style={{ background: "linear-gradient(135deg, #10D95E, #06B6D4)" }}
+        />
+        <div
+          className="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 rounded-full opacity-[0.12] blur-[100px]"
+          style={{ background: "linear-gradient(135deg, #2563EB, #8B5CF6, #EC4899)" }}
+        />
+
         {/* Centered Hero Copy */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55 }}
-          className="relative z-10 text-center max-w-[760px] mx-auto"
+          className="relative z-10 text-center max-w-[780px] mx-auto"
         >
+          <span
+            className="inline-flex items-center gap-2 border border-slate-200 bg-white/90 rounded-full px-4 py-1.5 mb-6 uppercase text-slate-600 shadow-2xs"
+            style={{ fontFamily: "var(--font-heading)", fontSize: 11, letterSpacing: "1.5px", fontWeight: 600 }}
+          >
+            <span className="w-2 h-2 rounded-full" style={{ background: "var(--brand-gradient)" }} />
+            Digital Marketing Agency
+          </span>
+
           <h1
-            className="text-white font-semibold mb-5"
+            className="text-[#0F172A] font-bold mb-5"
             style={{
               fontFamily: "var(--font-heading)",
               fontSize: "clamp(38px, 5.4vw, 68px)",
               lineHeight: 1.06,
               letterSpacing: "-0.03em",
-              textShadow: "0 2px 24px rgba(15, 65, 130, 0.2)",
             }}
           >
             Growth for brands that
             <br />
-            refuse to blend in.
+            refuse to{" "}
+            <span className="brand-gradient-text">blend in.</span>
           </h1>
 
-          <p className="text-white/95 text-base sm:text-lg max-w-[560px] mx-auto mb-8 leading-relaxed">
+          <p className="text-slate-600 text-base sm:text-lg max-w-[560px] mx-auto mb-8 leading-relaxed">
             We build high-converting websites and run marketing that generates leads,
             drives sales, and makes your brand impossible to ignore.
           </p>
@@ -49,7 +61,7 @@ export default function Hero() {
             <Magnetic>
               <a
                 href="#case-studies"
-                className="inline-flex items-center justify-center px-6 py-3 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-white bg-[#1D5CA3]/55 hover:bg-[#1D5CA3]/75 border border-white/25 backdrop-blur-md transition-all"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#0F172A] bg-white hover:bg-slate-50 border border-slate-200 shadow-2xs transition-all"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 View Our Work
@@ -76,7 +88,7 @@ export default function Hero() {
 
           {/* Rating line */}
           <div className="mt-8 sm:mt-10">
-            <div className="inline-flex flex-col items-center px-4 sm:px-5 py-1.5 sm:py-2 rounded-full bg-white/75 backdrop-blur-md border border-white/80 shadow-xs">
+            <div className="inline-flex flex-col items-center px-4 sm:px-5 py-1.5 sm:py-2 rounded-full bg-slate-50 border border-slate-200/80 shadow-2xs">
               <div className="text-xs font-semibold text-[#0F172A]">
                 Rated 4.9/5 by our clients
               </div>

@@ -35,7 +35,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const lightNav = isHome && !scrolled;
+  const lightNav = false;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
