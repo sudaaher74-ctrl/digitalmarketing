@@ -1,4 +1,5 @@
 import { CASE_STUDIES, SITE_CONFIG } from "@/lib/constants";
+import { NAVI_MUMBAI_LOCATIONS } from "@/lib/locations";
 
 const SERVICE_SLUGS = [
   "web-development",
@@ -20,6 +21,11 @@ export default function Sitemap() {
       path: `/services/${slug}`,
       changeFrequency: "monthly",
       priority: 0.9,
+    })),
+    ...NAVI_MUMBAI_LOCATIONS.map((loc) => ({
+      path: `/locations/${loc.slug}`,
+      changeFrequency: "monthly",
+      priority: loc.slug === "navi-mumbai" ? 0.95 : 0.85,
     })),
     ...CASE_STUDIES.map(({ slug }) => ({
       path: `/projects/${slug}`,

@@ -33,6 +33,9 @@ export const metadata = {
     "Divo is a digital marketing and web development agency in Mumbai helping businesses grow with high-converting Next.js websites, technical SEO, Google Ads, and branding.",
   keywords: [
     "digital marketing agency",
+    "digital marketing agency in Navi Mumbai",
+    "web development company Navi Mumbai",
+    "SEO agency Navi Mumbai",
     "digital marketing agency in Mumbai",
     "web development company Mumbai",
     "SEO optimization services",

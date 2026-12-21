@@ -11,6 +11,7 @@ const columns = [
       { label: "About", href: "/about" },
       { label: "Services", href: "/#services" },
       { label: "Projects", href: "/projects" },
+      { label: "Navi Mumbai", href: "/locations/navi-mumbai" },
       { label: "Process", href: "/#process" },
     ],
   },
@@ -74,7 +75,7 @@ export default function Footer() {
 
         <div className="flex flex-col sm:flex-row justify-between gap-3 py-6 border-t border-slate-200/80">
           <span className="text-slate-400 text-[13px]">© {new Date().getFullYear()} Divo. All rights reserved.</span>
-          <span className="text-slate-400 text-[13px]">Mumbai · Maharashtra · India</span>
+          <span className="text-slate-400 text-[13px]">Mumbai · Navi Mumbai · India</span>
         </div>
       </div>
     </footer>
