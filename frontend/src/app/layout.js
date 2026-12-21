@@ -36,6 +36,9 @@ export const metadata = {
     "digital marketing agency in Navi Mumbai",
     "web development company Navi Mumbai",
     "SEO agency Navi Mumbai",
+    "digital marketing agency in Indore",
+    "web development company Madhya Pradesh",
+    "Pan India digital marketing agency",
     "digital marketing agency in Mumbai",
     "web development company Mumbai",
     "SEO optimization services",
@@ -106,7 +109,9 @@ export default function RootLayout({ children }) {
         areaServed: [
           { "@type": "City", name: "Mumbai" },
           { "@type": "City", name: "Navi Mumbai" },
+          { "@type": "City", name: "Indore" },
           { "@type": "State", name: "Maharashtra" },
+          { "@type": "State", name: "Madhya Pradesh" },
           { "@type": "Country", name: "India" },
         ],
         knowsAbout: [

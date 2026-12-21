@@ -1,17 +1,23 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { NAVI_MUMBAI_LOCATIONS } from "@/lib/locations";
+import { NAVI_MUMBAI_LOCATIONS, PAN_INDIA_LOCATIONS, ALL_LOCATIONS } from "@/lib/locations";
 import { SITE_CONFIG } from "@/lib/constants";
 
 export function generateStaticParams() {
-  return NAVI_MUMBAI_LOCATIONS.map((loc) => ({ slug: loc.slug }));
+  return ALL_LOCATIONS.map((loc) => ({ slug: loc.slug }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const loc = NAVI_MUMBAI_LOCATIONS.find((l) => l.slug === slug);
+  const loc = ALL_LOCATIONS.find((l) => l.slug === slug);
   if (!loc) return { title: "Not Found" };
+
+  const isBrandKettle = loc.proofType === "brandkettle";
+  const ogImg = isBrandKettle ? "/projects/brand-kettle.png" : "/projects/milquu-fresh.png";
+  const ogAlt = isBrandKettle
+    ? "BrandKettle — Ranked in Indore, Madhya Pradesh & Pan-India by Divo"
+    : "MilquuFresh — Ranked in Navi Mumbai in 4 months by Divo";
 
   return {
     title: `${loc.tagline} | Divo`,
@@ -23,10 +29,10 @@ export async function generateMetadata({ params }) {
       url: `/locations/${slug}`,
       images: [
         {
-          url: "/projects/milquu-fresh.png",
+          url: ogImg,
           width: 1040,
           height: 650,
-          alt: `MilquuFresh — Ranked in Navi Mumbai in 4 months by Divo`,
+          alt: ogAlt,
         },
       ],
     },
@@ -42,13 +48,17 @@ const SERVICES_LIST = [
 
 export default async function LocationPage({ params }) {
   const { slug } = await params;
-  const loc = NAVI_MUMBAI_LOCATIONS.find((l) => l.slug === slug);
+  const loc = ALL_LOCATIONS.find((l) => l.slug === slug);
   if (!loc) notFound();
+
+  const isBrandKettle = loc.proofType === "brandkettle";
 
   const faqs = [
     {
       q: `How fast can SEO rank my business in ${loc.area}?`,
-      a: `While SEO is an ongoing channel, our focused local SEO framework ranked MilquuFresh across Navi Mumbai within 4 months. Most ${loc.area} businesses start seeing measurable ranking and inquiry growth in 3–4 months.`,
+      a: isBrandKettle
+        ? `Our technical SEO and Next.js SSR architecture helped BrandKettle rank in Indore, Madhya Pradesh and scale across Pan-India—while MilquuFresh ranked in Navi Mumbai within 4 months.`
+        : `While SEO is an ongoing channel, our focused local SEO framework ranked MilquuFresh across Navi Mumbai within 4 months. Most ${loc.area} businesses start seeing measurable ranking and inquiry growth in 3–4 months.`,
     },
     {
       q: `Do you build both the website and handle SEO for ${loc.area} businesses?`,
@@ -111,8 +121,10 @@ export default async function LocationPage({ params }) {
         <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-6" style={{ fontFamily: "var(--font-heading)" }}>
           <Link href="/" className="hover:text-[#2563EB]">Home</Link>
           <span>/</span>
-          <Link href="/locations/navi-mumbai" className="hover:text-[#2563EB]">Navi Mumbai</Link>
-          {slug !== "navi-mumbai" && (
+          <Link href={isBrandKettle ? "/locations/pan-india" : "/locations/navi-mumbai"} className="hover:text-[#2563EB]">
+            {isBrandKettle ? "Pan-India" : "Navi Mumbai"}
+          </Link>
+          {slug !== "navi-mumbai" && slug !== "pan-india" && (
             <>
               <span>/</span>
               <span className="text-[#2563EB]">{loc.area}</span>
@@ -155,13 +167,16 @@ export default async function LocationPage({ params }) {
             >
               Get Free {loc.area} SEO Audit ↗
             </a>
-            <Link href="/projects/milquu-fresh" className="btn-outline">
-              See MilquuFresh Case Study
+            <Link
+              href={isBrandKettle ? "/projects/brand-kettle" : "/projects/milquu-fresh"}
+              className="btn-outline"
+            >
+              {isBrandKettle ? "See BrandKettle Case Study" : "See MilquuFresh Case Study"}
             </Link>
           </div>
         </div>
 
-        {/* Proof Spotlight: MilquuFresh Ranked in Navi Mumbai in 4 Months */}
+        {/* Proof Spotlight */}
         <div className="rounded-3xl bg-white border border-slate-200/80 overflow-hidden shadow-xs mb-14">
           <div className="grid lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 bg-[#F5F7FA] p-5 sm:p-8">
@@ -172,13 +187,19 @@ export default async function LocationPage({ params }) {
                     <span className="w-2 h-2 rounded-full bg-slate-300" />
                     <span className="w-2 h-2 rounded-full bg-slate-300" />
                   </div>
-                  <span className="text-[11px] text-slate-400 font-medium">milquufresh.in</span>
+                  <span className="text-[11px] text-slate-400 font-medium">
+                    {isBrandKettle ? "brandkettle.co.in" : "milquufresh.in"}
+                  </span>
                   <span className="w-6" />
                 </div>
                 <div className="relative aspect-[16/10] w-full">
                   <Image
-                    src="/projects/milquu-fresh.png"
-                    alt="MilquuFresh website ranked in Navi Mumbai in 4 months by Divo"
+                    src={isBrandKettle ? "/projects/brand-kettle.png" : "/projects/milquu-fresh.png"}
+                    alt={
+                      isBrandKettle
+                        ? "BrandKettle platform ranked in Indore, Madhya Pradesh and operating Pan-India"
+                        : "MilquuFresh website ranked in Navi Mumbai in 4 months by Divo"
+                    }
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover object-top"
@@ -192,42 +213,71 @@ export default async function LocationPage({ params }) {
                 className="inline-block uppercase px-3 py-1 rounded-full bg-emerald-50 text-[#10D95E] text-[11px] font-bold tracking-wider mb-3"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
-                Proven Navi Mumbai Result
+                {isBrandKettle ? "Proven Pan-India & Indore Result" : "Proven Navi Mumbai Result"}
               </span>
               <h2
                 className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-3"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
-                How we ranked MilquuFresh in Navi Mumbai within 4 months
+                {isBrandKettle
+                  ? "How BrandKettle ranks in Indore, MP & scales Pan-India"
+                  : "How we ranked MilquuFresh in Navi Mumbai within 4 months"}
               </h2>
               <p className="text-slate-600 text-sm sm:text-[15px] leading-relaxed mb-6">
-                We engineered a custom website for MilquuFresh and executed a structured local SEO &amp; technical audit workflow—taking them from zero visibility to ranking across Navi Mumbai in just 4 months.
+                {isBrandKettle
+                  ? "We built the BrandKettle Next.js platform with custom CMS and technical SEO—helping them rank in Indore, Madhya Pradesh and serve clients all over India with measurable sales growth."
+                  : "We engineered a custom website for MilquuFresh and executed a structured local SEO & technical audit workflow—taking them from zero visibility to ranking across Navi Mumbai in just 4 months."}
               </p>
 
               <div className="grid grid-cols-3 gap-4 py-4 border-t border-b border-slate-100 mb-6">
-                <div>
-                  <div className="text-2xl font-bold text-[#2563EB]" style={{ fontFamily: "var(--font-heading)" }}>
-                    4 Mo
-                  </div>
-                  <div className="text-xs text-slate-500">To Rank Locally</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
-                    +180%
-                  </div>
-                  <div className="text-xs text-slate-500">Engagement</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
-                    100%
-                  </div>
-                  <div className="text-xs text-slate-500">Mobile UX</div>
-                </div>
+                {isBrandKettle ? (
+                  <>
+                    <div>
+                      <div className="text-2xl font-bold text-[#2563EB]" style={{ fontFamily: "var(--font-heading)" }}>
+                        Pan-India
+                      </div>
+                      <div className="text-xs text-slate-500">Reach &amp; Mentions</div>
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        +150%
+                      </div>
+                      <div className="text-xs text-slate-500">Online Sales</div>
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        -40%
+                      </div>
+                      <div className="text-xs text-slate-500">Bounce Rate</div>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div>
+                      <div className="text-2xl font-bold text-[#2563EB]" style={{ fontFamily: "var(--font-heading)" }}>
+                        4 Mo
+                      </div>
+                      <div className="text-xs text-slate-500">To Rank Locally</div>
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        +180%
+                      </div>
+                      <div className="text-xs text-slate-500">Engagement</div>
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                        100%
+                      </div>
+                      <div className="text-xs text-slate-500">Mobile UX</div>
+                    </div>
+                  </>
+                )}
               </div>
 
               <div className="flex flex-wrap gap-3">
                 <Link
-                  href="/projects/milquu-fresh"
+                  href={isBrandKettle ? "/projects/brand-kettle" : "/projects/milquu-fresh"}
                   className="text-sm font-semibold text-[#2563EB] hover:underline"
                   style={{ fontFamily: "var(--font-heading)" }}
                 >
@@ -281,26 +331,50 @@ export default async function LocationPage({ params }) {
           ))}
         </div>
 
-        {/* Other Navi Mumbai Areas */}
-        <div className="pt-10 border-t border-slate-200/80">
-          <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-4" style={{ fontFamily: "var(--font-heading)" }}>
-            Areas We Serve Across Navi Mumbai
+        {/* Other Areas & Pan-India Links */}
+        <div className="pt-10 border-t border-slate-200/80 space-y-8">
+          <div>
+            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
+              Pan-India &amp; Major Cities
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {PAN_INDIA_LOCATIONS.map((item) => (
+                <Link
+                  key={item.slug}
+                  href={`/locations/${item.slug}`}
+                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
+                    item.slug === slug
+                      ? "bg-[#2563EB] text-white"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                  }`}
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {item.area}
+                </Link>
+              ))}
+            </div>
           </div>
-          <div className="flex flex-wrap gap-2">
-            {NAVI_MUMBAI_LOCATIONS.map((item) => (
-              <Link
-                key={item.slug}
-                href={`/locations/${item.slug}`}
-                className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
-                  item.slug === slug
-                    ? "bg-[#2563EB] text-white"
-                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                }`}
-                style={{ fontFamily: "var(--font-heading)" }}
-              >
-                {item.area}
-              </Link>
-            ))}
+
+          <div>
+            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
+              Areas We Serve Across Navi Mumbai
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {NAVI_MUMBAI_LOCATIONS.map((item) => (
+                <Link
+                  key={item.slug}
+                  href={`/locations/${item.slug}`}
+                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
+                    item.slug === slug
+                      ? "bg-[#2563EB] text-white"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                  }`}
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {item.area}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </div>

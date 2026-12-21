@@ -391,7 +391,7 @@ export const CASE_STUDIES = [
     slug: "brand-kettle",
     category: "Interior Design & E-Commerce",
     challenge: "Develop a high-converting e-commerce platform with a strong brand identity.",
-    solution: "Designed a modern, fast, and SEO-optimized online store with seamless checkout.",
+    solution: "Engineered a fast Next.js platform with custom CMS and SEO—ranking in Indore, Madhya Pradesh and serving clients Pan-India.",
     result: "Increased online sales, better brand positioning, and higher search rankings.",
     services: ["E-Commerce", "Branding", "SEO", "Custom CMS"],
     metrics: [{ v: "+150%", l: "Sales" }, { v: "-40%", l: "Bounce" }],
