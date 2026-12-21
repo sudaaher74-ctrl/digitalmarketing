@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { CASE_STUDIES } from "@/lib/constants";
-import SectionHeading from "@/components/ui/SectionHeading";
 import GalaxyBackground from "@/components/ui/GalaxyBackground";
 
 // Generate static params for SSG
@@ -54,6 +54,33 @@ export default async function ProjectPage({ params }) {
           <a href={study.link} target="_blank" rel="noopener noreferrer" className="btn-lime">
             Visit Live Website ↗
           </a>
+        </div>
+
+        {/* Homescreen Preview Banner */}
+        <div className="mb-16 rounded-3xl bg-[#F5F7FA] p-4 sm:p-8 border border-[var(--hair)]">
+          <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-lg">
+            <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200">
+              <div className="flex items-center gap-1.5">
+                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+              </div>
+              <span className="text-xs text-slate-400 font-medium">
+                {study.link.replace(/^https?:\/\//, "")}
+              </span>
+              <span className="w-8" />
+            </div>
+            <div className="relative aspect-[16/10] w-full bg-slate-100">
+              <Image
+                src={`/projects/${study.slug}.png`}
+                alt={`${study.title} website homescreen`}
+                fill
+                sizes="(max-width: 1200px) 100vw, 1200px"
+                className="object-cover object-top"
+                priority
+              />
+            </div>
+          </div>
         </div>
 
         {/* Project Content */}

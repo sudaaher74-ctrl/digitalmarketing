@@ -2,60 +2,157 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { CASE_STUDIES } from "@/lib/constants";
 
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="section">
+    <section id="case-studies" className="section bg-white">
       <div className="container">
         <SectionHeading
           number="03"
           subtitle="Case Studies"
           title="Real brands. Real results."
+          lede="Explore how we design, build, and scale digital experiences for ambitious brands."
         />
 
-        <div className="bg-white rounded-2xl overflow-hidden" style={{ border: "1px solid var(--hair)" }}>
+        <div className="flex flex-col gap-8">
           {CASE_STUDIES.map((study, i) => {
+            const isReversed = i % 2 === 1;
+            const cleanDomain = study.link.replace(/^https?:\/\//, "");
+
             return (
-              <Link href={`/projects/${study.slug}`} key={study.slug} passHref legacyBehavior>
-                <motion.a
-                  initial={{ opacity: 0, y: 24 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.5, delay: i * 0.1 }}
-                  className="group grid lg:grid-cols-[0.9fr_1.1fr_0.8fr] gap-6 lg:gap-10 items-center px-6 lg:px-10 py-11 transition-colors duration-300 hover:bg-[var(--panel)] cursor-pointer"
-                  style={{ borderBottom: i < CASE_STUDIES.length - 1 ? "1px solid var(--hair)" : "none", display: "grid" }}
-                >
-                  <div>
-                    <div className="uppercase" style={{ fontFamily: "var(--font-heading)", letterSpacing: "1.5px", fontSize: 11, color: "var(--violet)", fontWeight: 600 }}>
-                      {study.category}
-                    </div>
-                    <h3 className="text-[var(--text)] my-3.5 flex items-center gap-3" style={{ fontFamily: "var(--font-heading)", fontSize: 34 }}>
-                      {study.title}
-                      <span className="brand-gradient-text text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">↗</span>
-                    </h3>
-                    <div className="flex flex-wrap gap-2">
-                      {study.services.map((s) => (
-                        <span key={s} className="px-3 py-1 text-xs text-[var(--muted)]" style={{ border: "1px solid var(--hair)", fontFamily: "var(--font-heading)" }}>
-                          {s}
+              <motion.article
+                key={study.slug}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.55, delay: 0.05 }}
+                className="group rounded-3xl bg-white border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:border-slate-300/80 transition-all duration-300"
+              >
+                <div className="grid lg:grid-cols-12 items-stretch">
+                  {/* Visual Website Homescreen Preview */}
+                  <Link
+                    href={`/projects/${study.slug}`}
+                    className={`lg:col-span-7 bg-[#F5F7FA] p-5 sm:p-8 lg:p-10 flex items-center justify-center relative overflow-hidden ${
+                      isReversed ? "lg:order-2" : "lg:order-1"
+                    }`}
+                  >
+                    <div className="w-full rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-[0_18px_40px_-15px_rgba(15,23,42,0.14)] group-hover:scale-[1.015] transition-transform duration-500">
+                      {/* Minimal Browser Top Bar */}
+                      <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200/80">
+                        <div className="flex items-center gap-1.5">
+                          <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                        </div>
+                        <span className="text-[11px] text-slate-400 font-medium tracking-tight">
+                          {cleanDomain}
                         </span>
-                      ))}
+                        <span className="w-8" />
+                      </div>
+
+                      {/* Homescreen Screenshot */}
+                      <div className="relative aspect-[16/10] w-full bg-slate-100">
+                        <Image
+                          src={`/projects/${study.slug}.png`}
+                          alt={`${study.title} website homescreen`}
+                          fill
+                          sizes="(max-width: 1024px) 100vw, 60vw"
+                          className="object-cover object-top"
+                        />
+                      </div>
+                    </div>
+                  </Link>
+
+                  {/* Editorial Content & Metrics */}
+                  <div
+                    className={`lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between ${
+                      isReversed ? "lg:order-1" : "lg:order-2"
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-6">
+                        <span
+                          className="text-4xl font-bold text-slate-200 group-hover:text-[#2B85E4] transition-colors"
+                          style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.04em" }}
+                        >
+                          {String(i + 1).padStart(2, "0")}
+                        </span>
+                        <span
+                          className="uppercase px-3 py-1 rounded-full bg-sky-50 text-[#2B85E4] text-[11px] font-semibold tracking-wider"
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          {study.category}
+                        </span>
+                      </div>
+
+                      <Link href={`/projects/${study.slug}`}>
+                        <h3
+                          className="text-3xl sm:text-4xl font-bold text-[#0F172A] mb-3 group-hover:text-[#2B85E4] transition-colors"
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          {study.title}
+                        </h3>
+                      </Link>
+
+                      <p className="text-slate-600 text-[15px] leading-relaxed mb-6">
+                        {study.solution}
+                      </p>
+
+                      <div className="flex flex-wrap gap-2 mb-8">
+                        {study.services.map((s) => (
+                          <span
+                            key={s}
+                            className="px-3 py-1 rounded-full text-xs text-slate-600 bg-slate-100/80 border border-slate-200/70"
+                            style={{ fontFamily: "var(--font-heading)" }}
+                          >
+                            {s}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      {/* Metrics */}
+                      <div className="grid grid-cols-2 gap-6 py-5 border-t border-b border-slate-100 mb-6">
+                        {study.metrics.map((m) => (
+                          <div key={m.l}>
+                            <div
+                              className="text-3xl font-bold text-[#0F172A]"
+                              style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
+                            >
+                              {m.v}
+                            </div>
+                            <div className="text-slate-500 text-xs mt-0.5">{m.l}</div>
+                          </div>
+                        ))}
+                      </div>
+
+                      {/* Actions */}
+                      <div className="flex items-center justify-between gap-4">
+                        <Link
+                          href={`/projects/${study.slug}`}
+                          className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A] hover:text-[#2B85E4] transition-colors"
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          Read Case Study <span>→</span>
+                        </Link>
+                        <a
+                          href={study.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#D8FF5E] text-[#0F172A] hover:bg-[#E2FF82] transition-colors"
+                          style={{ fontFamily: "var(--font-heading)" }}
+                        >
+                          Live Site <span>↗</span>
+                        </a>
+                      </div>
                     </div>
                   </div>
-
-                  <p className="text-[var(--muted)] text-[15px]">{study.solution}</p>
-
-                  <div className="flex gap-8">
-                    {study.metrics.map((m) => (
-                      <div key={m.l}>
-                        <div className="brand-gradient-text" style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 34, letterSpacing: "-0.03em" }}>{m.v}</div>
-                        <div className="text-[var(--muted)] text-[13px]">{m.l}</div>
-                      </div>
-                    ))}
-                  </div>
-                </motion.a>
-              </Link>
+                </div>
+              </motion.article>
             );
           })}
         </div>
