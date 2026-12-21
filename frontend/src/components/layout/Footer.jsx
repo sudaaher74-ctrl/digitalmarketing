@@ -1,14 +1,16 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const columns = [
   {
     title: "Company",
     links: [
+      { label: "About", href: "/about" },
       { label: "Services", href: "/#services" },
-      { label: "Case Studies", href: "/#case-studies" },
+      { label: "Projects", href: "/projects" },
       { label: "Process", href: "/#process" },
     ],
   },
@@ -16,8 +18,9 @@ const columns = [
     title: "Services",
     links: [
       { label: "Web Development", href: "/#services" },
-      { label: "SEO", href: "/#services" },
+      { label: "SEO Optimization", href: "/#services" },
       { label: "Google Ads", href: "/#services" },
+      { label: "Branding & Design", href: "/#services" },
     ],
   },
   {
@@ -31,28 +34,37 @@ const columns = [
 
 export default function Footer() {
   return (
-    <footer style={{ borderTop: "1px solid var(--hair)", background: "var(--panel)" }} className="pt-[70px]">
+    <footer className="bg-white border-t border-slate-200/80 pt-16">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 pb-14">
           <div>
-            <div className="flex items-center gap-3 mb-4.5" style={{ marginBottom: 18 }}>
-              <span className="relative block w-12 h-12 shrink-0 overflow-hidden rounded-lg bg-white">
-      <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="48px" className="object-cover" />
-    </span>
-              <span className="text-lg font-semibold text-[var(--text)]" style={{ fontFamily: "var(--font-heading)" }}>Divo</span>
-            </div>
-            <p className="text-[var(--muted)] text-[15px] max-w-[260px]">
+            <Link href="/" className="inline-flex items-center gap-3 mb-4">
+              <span className="relative block w-10 h-10 shrink-0 overflow-hidden rounded-xl bg-white border border-slate-200/80 shadow-xs">
+                <Image src="/divo-logo.jpg" alt="Divo logo" fill sizes="40px" className="object-cover" />
+              </span>
+              <span className="text-lg font-bold text-[#0F172A]" style={{ fontFamily: "var(--font-heading)" }}>
+                Divo
+              </span>
+            </Link>
+            <p className="text-slate-500 text-[15px] max-w-[270px] leading-relaxed">
               Digital marketing &amp; web solutions for brands that refuse to blend in.
             </p>
           </div>
 
           {columns.map((col) => (
             <div key={col.title}>
-              <h4 className="uppercase text-[var(--muted-2)] mb-4.5" style={{ fontFamily: "var(--font-heading)", fontSize: 11, letterSpacing: "1.5px", fontWeight: 600, marginBottom: 18 }}>
+              <h4
+                className="uppercase text-slate-400 mb-4"
+                style={{ fontFamily: "var(--font-heading)", fontSize: 11, letterSpacing: "1.5px", fontWeight: 600 }}
+              >
                 {col.title}
               </h4>
               {col.links.map((l) => (
-                <a key={l.label} href={l.href} className="block text-[var(--muted)] text-[15px] py-1.5 hover:text-[var(--text)] transition-colors">
+                <a
+                  key={l.label}
+                  href={l.href}
+                  className="block text-slate-600 text-[14.5px] py-1.5 hover:text-[#2B85E4] transition-colors"
+                >
                   {l.label}
                 </a>
               ))}
@@ -60,9 +72,9 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="flex flex-col sm:flex-row justify-between gap-3 py-6" style={{ borderTop: "1px solid var(--hair)" }}>
-          <span className="text-[var(--muted-2)] text-[13px]">© {new Date().getFullYear()} Divo. All rights reserved.</span>
-          <span className="text-[var(--muted-2)] text-[13px]">Mumbai · Maharashtra · India</span>
+        <div className="flex flex-col sm:flex-row justify-between gap-3 py-6 border-t border-slate-200/80">
+          <span className="text-slate-400 text-[13px]">© {new Date().getFullYear()} Divo. All rights reserved.</span>
+          <span className="text-slate-400 text-[13px]">Mumbai · Maharashtra · India</span>
         </div>
       </div>
     </footer>

@@ -306,6 +306,44 @@ export default function Hero() {
             </div>
           </div>
 
+          {/* Mobile Bird Indicator + Card Dots */}
+          <div className="flex lg:hidden items-center justify-center gap-2 mt-2">
+            <motion.span
+              animate={{ y: [0, -3, 0] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+              className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/85 shadow-xs mr-1"
+              aria-hidden="true"
+            >
+              <svg width="15" height="14" viewBox="0 0 120 100" fill="none">
+                <path
+                  d="M36 86 C46 84, 54 74, 56 60 C58 46, 52 38, 40 38 C28 38, 22 46, 26 52 C32 58, 46 56, 54 48 C62 40, 72 30, 82 32 C88 33, 94 34, 108 32 C95 38, 86 41, 82 48 C78 58, 68 68, 54 70 C42 72, 34 78, 36 86 Z"
+                  stroke="#2B85E4"
+                  strokeWidth="8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <path
+                  d="M54 46 C46 28, 34 16, 24 14 C28 28, 36 40, 48 48"
+                  stroke="#EC4899"
+                  strokeWidth="8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </motion.span>
+            {ARC_CARDS.map((c, idx) => (
+              <button
+                key={c.id}
+                type="button"
+                aria-label={`Highlight card ${idx + 1}`}
+                onClick={() => setActiveCard(idx)}
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  activeCard === idx ? "w-5 bg-[#D8FF5E]" : "w-1.5 bg-white/60"
+                }`}
+              />
+            ))}
+          </div>
+
           {/* Rating line */}
           <div className="text-center mt-4">
             <div className="inline-flex flex-col items-center px-4 py-1.5 rounded-full bg-white/55 backdrop-blur-md border border-white/60 shadow-xs">
