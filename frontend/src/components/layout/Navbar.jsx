@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Services", href: "/#services" },
   { label: "Projects", isDropdown: true, href: "/projects" },
+  { label: "Blog", href: "/blog" },
   { label: "Process", href: "/#process" },
   { label: "FAQ", href: "/#faq" },
 ];

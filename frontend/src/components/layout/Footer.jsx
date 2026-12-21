@@ -11,6 +11,7 @@ const columns = [
       { label: "About", href: "/about" },
       { label: "Services", href: "/#services" },
       { label: "Projects", href: "/projects" },
+      { label: "Blog", href: "/blog" },
       { label: "Navi Mumbai", href: "/locations/navi-mumbai" },
       { label: "Pan-India", href: "/locations/pan-india" },
       { label: "Process", href: "/#process" },

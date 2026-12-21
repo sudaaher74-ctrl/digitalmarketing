@@ -1,5 +1,6 @@
 import { CASE_STUDIES, SITE_CONFIG } from "@/lib/constants";
 import { ALL_LOCATIONS } from "@/lib/locations";
+import { BLOG_POSTS } from "@/lib/blogs";
 
 const SERVICE_SLUGS = [
   "web-development",
@@ -16,7 +17,13 @@ export default function Sitemap() {
   return [
     { path: "", changeFrequency: "weekly", priority: 1.0 },
     { path: "/projects", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/blog", changeFrequency: "weekly", priority: 0.9 },
     { path: "/about", changeFrequency: "monthly", priority: 0.8 },
+    ...BLOG_POSTS.map((post) => ({
+      path: `/blog/${post.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    })),
     ...SERVICE_SLUGS.map((slug) => ({
       path: `/services/${slug}`,
       changeFrequency: "monthly",

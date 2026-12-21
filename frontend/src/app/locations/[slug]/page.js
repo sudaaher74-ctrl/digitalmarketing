@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import QuoteEstimator from "@/components/ui/QuoteEstimator";
 import { NAVI_MUMBAI_LOCATIONS, MUMBAI_LOCATIONS, PAN_INDIA_LOCATIONS, ALL_LOCATIONS } from "@/lib/locations";
 import { SITE_CONFIG } from "@/lib/constants";
 
@@ -379,6 +380,8 @@ export default async function LocationPage({ params }) {
         </div>
 
         {/* Local FAQs */}
+        <QuoteEstimator />
+
         <h2
           className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
           style={{ fontFamily: "var(--font-heading)" }}

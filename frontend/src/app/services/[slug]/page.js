@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import QuoteEstimator from "@/components/ui/QuoteEstimator";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const SERVICE_DETAILS = {
@@ -212,6 +213,8 @@ export default async function ServiceDetailPage({ params }) {
             </div>
           ))}
         </div>
+
+        <QuoteEstimator />
       </div>
     </div>
   );
