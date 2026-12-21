@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { NAVI_MUMBAI_LOCATIONS, PAN_INDIA_LOCATIONS, ALL_LOCATIONS } from "@/lib/locations";
+import { NAVI_MUMBAI_LOCATIONS, MUMBAI_LOCATIONS, PAN_INDIA_LOCATIONS, ALL_LOCATIONS } from "@/lib/locations";
 import { SITE_CONFIG } from "@/lib/constants";
 
 export function generateStaticParams() {
@@ -288,6 +288,71 @@ export default async function LocationPage({ params }) {
           </div>
         </div>
 
+        {/* Second Local Proof: Drona Archery Academy Leads Across Navi Mumbai */}
+        {!isBrandKettle && (
+          <div className="rounded-3xl bg-white border border-slate-200/80 overflow-hidden shadow-xs mb-14">
+            <div className="grid lg:grid-cols-12 items-center">
+              <div className="lg:col-span-6 p-7 sm:p-10 order-2 lg:order-1">
+                <span
+                  className="inline-block uppercase px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-bold tracking-wider mb-3"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  Live Navi Mumbai Lead Generation
+                </span>
+                <h2
+                  className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-3"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  Drona Archery Academy: Generating leads across 7+ Navi Mumbai nodes
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-[15px] leading-relaxed mb-5">
+                  We built the Drona Archery Academy website and executed their local SEO strategy. Today they consistently receive student &amp; parent inquiries from <strong>Panvel, New Panvel, Kharghar, Belapur, Seawoods, Nerul, and Vashi</strong>.
+                </p>
+                <div className="flex flex-wrap gap-1.5 mb-6">
+                  {["Panvel", "New Panvel", "Kharghar", "Belapur", "Seawoods", "Nerul", "Vashi"].map((node) => (
+                    <span
+                      key={node}
+                      className="px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700"
+                    >
+                      {node}
+                    </span>
+                  ))}
+                </div>
+                <Link
+                  href="/projects/drona-archery"
+                  className="text-sm font-semibold text-[#2563EB] hover:underline"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  Read Drona Archery Case Study →
+                </Link>
+              </div>
+
+              <div className="lg:col-span-6 bg-[#F5F7FA] p-5 sm:p-8 order-1 lg:order-2">
+                <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-md">
+                  <div className="flex items-center justify-between px-4 py-2 bg-slate-50 border-b border-slate-200">
+                    <div className="flex items-center gap-1.5">
+                      <span className="w-2 h-2 rounded-full bg-slate-300" />
+                      <span className="w-2 h-2 rounded-full bg-slate-300" />
+                      <span className="w-2 h-2 rounded-full bg-slate-300" />
+                    </div>
+                    <span className="text-[11px] text-slate-400 font-medium">dronaarchery.com</span>
+                    <span className="w-6" />
+                  </div>
+                  <div className="relative aspect-[16/10] w-full">
+                    <Image
+                      src="/projects/drona-archery.png"
+                      alt="Drona Archery Academy website generating leads across Navi Mumbai"
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Services for this Area */}
         <h2
           className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
@@ -333,6 +398,28 @@ export default async function LocationPage({ params }) {
 
         {/* Other Areas & Pan-India Links */}
         <div className="pt-10 border-t border-slate-200/80 space-y-8">
+          <div>
+            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
+              Mumbai Areas We Serve
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {MUMBAI_LOCATIONS.map((item) => (
+                <Link
+                  key={item.slug}
+                  href={`/locations/${item.slug}`}
+                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
+                    item.slug === slug
+                      ? "bg-[#2563EB] text-white"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                  }`}
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {item.area}
+                </Link>
+              ))}
+            </div>
+          </div>
+
           <div>
             <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
               Pan-India &amp; Major Cities

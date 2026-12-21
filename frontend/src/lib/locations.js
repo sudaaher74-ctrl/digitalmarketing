@@ -98,6 +98,217 @@ export const NAVI_MUMBAI_LOCATIONS = [
     localHighlight:
       "Stand out in Seawoods with modern visual branding, crisp mobile UX, and targeted Google & Instagram campaigns.",
   },
+  {
+    slug: "new-panvel",
+    area: "New Panvel",
+    fullArea: "New Panvel, Navi Mumbai",
+    tagline: "Web Development & Local SEO Agency in New Panvel, Navi Mumbai",
+    intro:
+      "Home to Drona Archery Academy—which generates daily student leads across Navi Mumbai through our website & SEO—we help New Panvel businesses rank and grow.",
+    industries: "Sports Academies, Coaching Institutes, Clinics, Real Estate & Retail",
+    localHighlight:
+      "From Sector 1 to 19 in New Panvel, we build fast websites and Google Maps SEO funnels that bring qualified local inquiries.",
+  },
+  {
+    slug: "kamothe",
+    area: "Kamothe",
+    fullArea: "Kamothe, Navi Mumbai",
+    tagline: "Digital Marketing & Website Design in Kamothe, Navi Mumbai",
+    intro:
+      "Helping Kamothe clinics, academies, local businesses, and service providers rank on Google and turn nearby searches into WhatsApp leads.",
+    industries: "Healthcare Clinics, Diagnostic Labs, Education, Local Services & Retail",
+    localHighlight:
+      "Capture high-intent local customers across Kamothe and the Panvel-Sion highway corridor with fast mobile-first sites.",
+  },
+  {
+    slug: "kalamboli",
+    area: "Kalamboli",
+    fullArea: "Kalamboli, Navi Mumbai",
+    tagline: "Web Development & SEO Agency in Kalamboli, Navi Mumbai",
+    intro:
+      "We build lead-generating websites and industrial/local SEO systems for businesses in Kalamboli's steel market, logistics hubs, and residential sectors.",
+    industries: "Steel & Industrial B2B, Logistics, Warehousing, Clinics & Local Retail",
+    localHighlight:
+      "Stand out in both B2B search and local Navi Mumbai inquiries with structured SEO and conversion-focused design.",
+  },
+  {
+    slug: "sanpada",
+    area: "Sanpada",
+    fullArea: "Sanpada, Navi Mumbai",
+    tagline: "Digital Marketing & Web Design in Sanpada, Navi Mumbai",
+    intro:
+      "Positioned right next to Vashi and Palm Beach Road, Sanpada businesses rely on sharp branding and local Google visibility to win customers.",
+    industries: "Automobile Showrooms, Clinics, Restaurants, Boutiques & Corporate Services",
+    localHighlight:
+      "We combine fast Next.js websites with local SEO and Google Ads to drive steady inquiries in Sanpada and Vashi.",
+  },
+  {
+    slug: "juinagar",
+    area: "Juinagar",
+    fullArea: "Juinagar, Navi Mumbai",
+    tagline: "Website Design & SEO Services in Juinagar, Navi Mumbai",
+    intro:
+      "Helping businesses, offices, and service brands in Juinagar establish a modern online presence that ranks across Navi Mumbai.",
+    industries: "B2B Offices, Service Providers, Healthcare, Retail & D2C Brands",
+    localHighlight:
+      "Mobile-first websites built to convert nearby searches into direct phone calls and WhatsApp conversations.",
+  },
+  {
+    slug: "turbhe",
+    area: "Turbhe",
+    fullArea: "Turbhe, Navi Mumbai",
+    tagline: "B2B Web Development & SEO in Turbhe, Navi Mumbai",
+    intro:
+      "Turbhe MIDC and commercial hubs need authoritative B2B websites and search visibility. We help manufacturers, exporters, and suppliers generate Pan-India leads.",
+    industries: "MIDC Manufacturing, B2B Exporters, Industrial Suppliers & Logistics",
+    localHighlight:
+      "From Turbhe MIDC to Pan-India B2B buyers, we engineer fast product showcase websites that rank and convert.",
+  },
+  {
+    slug: "ghansoli",
+    area: "Ghansoli",
+    fullArea: "Ghansoli, Navi Mumbai",
+    tagline: "Digital Marketing & Web Agency in Ghansoli, Navi Mumbai",
+    intro:
+      "Serving fast-growing residential and corporate sectors in Ghansoli with custom websites, local SEO, and high-ROI Google & Meta Ads.",
+    industries: "IT & Corporate Services, Clinics, Salons, Real Estate & Education",
+    localHighlight:
+      "Build instant trust with modern design and rank for high-intent Ghansoli & Navi Mumbai searches.",
+  },
+  {
+    slug: "ulwe",
+    area: "Ulwe",
+    fullArea: "Ulwe, Navi Mumbai",
+    tagline: "Web Design & Local SEO Agency in Ulwe, Navi Mumbai",
+    intro:
+      "With rapid growth around the Navi Mumbai International Airport and Atal Setu, Ulwe businesses need strong digital visibility now.",
+    industries: "Real Estate, Interior Designers, Clinics, Supermarkets & Local Services",
+    localHighlight:
+      "Lock in top Google rankings in Ulwe early with a fast website and local SEO strategy built by Divo.",
+  },
+];
+
+export const MUMBAI_LOCATIONS = [
+  {
+    slug: "mumbai",
+    area: "Mumbai",
+    fullArea: "Mumbai, Maharashtra",
+    proofType: "local-dual",
+    tagline: "Digital Marketing & Web Development Agency in Mumbai",
+    intro:
+      "Based in Mumbai, Divo builds high-converting Next.js websites, SEO engines, and performance ad campaigns for fast-growing brands across Mumbai and Navi Mumbai.",
+    industries: "D2C Brands, Interior Studios, Exporters, Healthcare, Finance & Startups",
+    localHighlight:
+      "From local Mumbai search dominance to Pan-India e-commerce scale, our engineering-first approach delivers measurable leads and revenue.",
+  },
+  {
+    slug: "andheri",
+    area: "Andheri",
+    fullArea: "Andheri, Mumbai",
+    proofType: "local-dual",
+    tagline: "Digital Marketing & Web Development in Andheri, Mumbai",
+    intro:
+      "Serving agencies, production houses, startups, and D2C brands across Andheri East & West with high-speed websites and ROI-driven SEO & Google Ads.",
+    industries: "Media & Studios, SaaS Startups, D2C Brands, Clinics & Corporate Offices",
+    localHighlight:
+      "Stand out in Mumbai's busiest commercial hub with crisp design, technical SEO, and conversion-focused landing pages.",
+  },
+  {
+    slug: "bandra",
+    area: "Bandra",
+    fullArea: "Bandra, Mumbai",
+    proofType: "local-dual",
+    tagline: "Branding, Web Design & Digital Marketing in Bandra, Mumbai",
+    intro:
+      "Bandra brands demand elevated aesthetics and performance. We craft bespoke websites, visual identities, and social/search growth campaigns.",
+    industries: "Luxury Retail, Cafes & Hospitality, Fashion, Wellness & Boutique Studios",
+    localHighlight:
+      "Pair editorial-grade design with measurable SEO and Meta/Google Ads that convert Mumbai's premium audience.",
+  },
+  {
+    slug: "powai",
+    area: "Powai",
+    fullArea: "Powai, Mumbai",
+    proofType: "local-dual",
+    tagline: "Web Development & Growth Marketing in Powai, Mumbai",
+    intro:
+      "Partnering with Powai's tech startups, SaaS founders, and local businesses to build fast Next.js platforms and scale organic search traffic.",
+    industries: "Tech Startups, SaaS, EdTech, Consulting & Premium Clinics",
+    localHighlight:
+      "From Hiranandani Gardens to national markets, we engineer websites built for Core Web Vitals and lead generation.",
+  },
+  {
+    slug: "dadar",
+    area: "Dadar",
+    fullArea: "Dadar, Mumbai",
+    proofType: "local-dual",
+    tagline: "Website Design & Local SEO Agency in Dadar, Mumbai",
+    intro:
+      "Helping established businesses, clinics, retailers, and educational brands in Dadar modernize their web presence and rank across Central Mumbai.",
+    industries: "Healthcare, Jewellery & Retail, Coaching Classes, Legal & CA Firms",
+    localHighlight:
+      "Turn decades of offline trust in Dadar into consistent online inquiries with a fast, mobile-first website.",
+  },
+  {
+    slug: "thane",
+    area: "Thane",
+    fullArea: "Thane, Maharashtra",
+    proofType: "local-dual",
+    tagline: "Digital Marketing & Web Development Agency in Thane",
+    intro:
+      "We help Thane businesses—from Ghodbunder Road to Wagle Estate—rank locally on Google, run profitable ads, and convert mobile visitors into leads.",
+    industries: "Real Estate, Interior Designers, Clinics, Manufacturing & Education",
+    localHighlight:
+      "Just like our Navi Mumbai clients ranking in 3–4 months, we build structured local SEO systems for Thane.",
+  },
+  {
+    slug: "goregaon",
+    area: "Goregaon",
+    fullArea: "Goregaon, Mumbai",
+    proofType: "local-dual",
+    tagline: "Web Development & SEO Services in Goregaon, Mumbai",
+    intro:
+      "Serving businesses around NESCO, Film City, and Goregaon East & West with custom websites, B2B lead generation, and local search optimization.",
+    industries: "B2B Exhibitors, Corporate Offices, Interior Studios & Clinics",
+    localHighlight:
+      "Capture high-intent Mumbai searches with fast Next.js websites and measurable Google Ads campaigns.",
+  },
+  {
+    slug: "malad",
+    area: "Malad",
+    fullArea: "Malad, Mumbai",
+    proofType: "local-dual",
+    tagline: "Digital Marketing & Website Design in Malad, Mumbai",
+    intro:
+      "Helping Malad's Mindspace tech firms, restaurants, clinics, and D2C brands grow through modern web engineering and local SEO.",
+    industries: "IT & BPO, Hospitality, Healthcare, Retail & E-Commerce",
+    localHighlight:
+      "Built for mobile speed and direct WhatsApp conversions across Malad and Western Suburbs.",
+  },
+  {
+    slug: "borivali",
+    area: "Borivali",
+    fullArea: "Borivali, Mumbai",
+    proofType: "local-dual",
+    tagline: "Website Design & Local SEO Agency in Borivali, Mumbai",
+    intro:
+      "We help Borivali businesses, academies, clinics, and retail brands dominate local Google Maps and organic search results.",
+    industries: "Healthcare, Coaching & Academies, Retail, Real Estate & Services",
+    localHighlight:
+      "Turn local searches across Borivali, Kandivali, and Dahisar into daily phone calls and WhatsApp leads.",
+  },
+  {
+    slug: "lower-parel",
+    area: "Lower Parel",
+    fullArea: "Lower Parel, Mumbai",
+    proofType: "local-dual",
+    tagline: "Corporate Web & Digital Growth Agency in Lower Parel, Mumbai",
+    intro:
+      "Crafting authoritative websites, B2B SEO strategies, and performance marketing for enterprises, agencies, and brands in Lower Parel & Worli.",
+    industries: "Corporate Enterprises, FinTech, Luxury Retail, Architecture & Consulting",
+    localHighlight:
+      "High-trust UI/UX paired with technical SEO and analytics built for ambitious Mumbai brands.",
+  },
 ];
 
 export const PAN_INDIA_LOCATIONS = [
@@ -124,18 +335,6 @@ export const PAN_INDIA_LOCATIONS = [
     industries: "Interior Design & Architecture, E-Commerce, Manufacturing, B2B Services & Startups",
     localHighlight:
       "From Vijay Nagar and AB Road to Pan-India B2B & D2C markets, we engineer fast Next.js platforms with custom CMS and technical SEO built to dominate search.",
-  },
-  {
-    slug: "mumbai",
-    area: "Mumbai",
-    fullArea: "Mumbai, Maharashtra",
-    proofType: "brandkettle",
-    tagline: "Digital Marketing & Web Development Agency in Mumbai",
-    intro:
-      "Based in Mumbai, Divo builds high-converting Next.js websites, SEO engines, and performance ad campaigns for fast-growing brands across Mumbai and all of India.",
-    industries: "D2C Brands, Interior Studios, Exporters, Healthcare, Finance & Startups",
-    localHighlight:
-      "From local Mumbai search dominance to Pan-India e-commerce scale, our engineering-first approach delivers measurable leads and revenue.",
   },
   {
     slug: "pune",
@@ -175,4 +374,8 @@ export const PAN_INDIA_LOCATIONS = [
   },
 ];
 
-export const ALL_LOCATIONS = [...NAVI_MUMBAI_LOCATIONS, ...PAN_INDIA_LOCATIONS];
+export const ALL_LOCATIONS = [
+  ...NAVI_MUMBAI_LOCATIONS,
+  ...MUMBAI_LOCATIONS,
+  ...PAN_INDIA_LOCATIONS.filter((l) => l.slug !== "mumbai"),
+];
