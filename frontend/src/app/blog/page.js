@@ -3,7 +3,7 @@ import { BLOG_POSTS } from "@/lib/blogs";
 import { SITE_CONFIG } from "@/lib/constants";
 
 export const metadata = {
-  title: "Blog & SEO Insights | Divo",
+  title: "Web Development & Local SEO Blog, Mumbai | Divo",
   description:
     "Actionable guides and real case studies on web development, local SEO in Mumbai & Navi Mumbai, Pan-India growth, and AI search visibility.",
   alternates: { canonical: "/blog" },

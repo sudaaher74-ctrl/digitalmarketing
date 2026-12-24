@@ -22,7 +22,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${loc.tagline} | Divo`,
-    description: loc.intro,
+    description: loc.metaDescription || loc.intro,
     alternates: { canonical: `/locations/${slug}` },
     openGraph: {
       title: `${loc.tagline} | Divo`,

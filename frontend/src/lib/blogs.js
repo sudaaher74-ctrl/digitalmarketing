@@ -2,6 +2,7 @@ export const BLOG_POSTS = [
   {
     slug: "how-milquufresh-ranked-in-navi-mumbai-in-4-months",
     title: "How We Ranked MilquuFresh Across Navi Mumbai in Just 4 Months",
+    metaTitle: "How We Ranked MilquuFresh in Navi Mumbai in 4 Months",
     category: "Local SEO Case Study",
     readTime: "4 min read",
     date: "2026-12-18",
@@ -52,6 +53,9 @@ export const BLOG_POSTS = [
   {
     slug: "drona-archery-academy-navi-mumbai-seo-case-study",
     title: "How Drona Archery Academy Generates Leads Across 7+ Navi Mumbai Nodes",
+    // Search-result title: Google cuts the full headline.
+    metaTitle: "Drona Archery Academy: Local SEO Case Study | Divo",
+    metaDescription: "How a focused website and local SEO helped Drona Archery Academy win enquiries across Navi Mumbai, from Panvel and Kharghar to Nerul and Vashi.",
     category: "Lead Generation",
     readTime: "4 min read",
     date: "2026-12-12",
@@ -64,7 +68,19 @@ export const BLOG_POSTS = [
       },
       {
         heading: "Conversion-Focused Academy UX",
-        body: "We designed Drona Archery Academy's website to highlight Olympic recurve and compound training, coaching credentials, and instant inquiry CTAs on mobile.",
+        body: "We designed Drona Archery Academy's website to highlight Olympic recurve and compound training, coaching credentials, and instant inquiry CTAs on mobile. The academy is based in New Panvel, so the site has to help a parent in Kharghar or Nerul decide whether the training is worth the trip.",
+      },
+      {
+        heading: "What We Built",
+        body: "The site is a fast React application with a sticky menu on desktop and an app-style bottom menu on phones. WhatsApp stays one tap away on every screen, because most parents would rather ask a quick question than fill in a long form. A 'Meet the Coach' section introduces the person who will teach their child, and separate pages explain each training offer instead of squeezing everything onto the homepage.",
+      },
+      {
+        heading: "Helping Google Understand the Academy",
+        body: "Each page has its own title and description, so Google can tell the training pages apart. LocalBusiness structured data states who the academy is and where it is based, and FAQ structured data marks up the questions parents ask most. Together they connect the academy to New Panvel and the areas around it.",
+      },
+      {
+        heading: "What Other Local Businesses Can Take From This",
+        body: "Give every service its own page, name the areas you really serve, show the people behind the business, and make the first message easy to send. These steps work for a clinic, a tuition centre or a gym just as well as for an archery academy.",
       },
       {
         heading: "Consistent Academy Inquiries",
@@ -75,6 +91,7 @@ export const BLOG_POSTS = [
   {
     slug: "scaling-seo-pan-india-and-globally-brandkettle-reigel",
     title: "Scaling Beyond One City: How BrandKettle & Reigel Rank Pan-India and Globally",
+    metaTitle: "How BrandKettle & Reigel Rank Pan-India and Globally",
     category: "National & Global SEO",
     readTime: "5 min read",
     date: "2026-12-10",

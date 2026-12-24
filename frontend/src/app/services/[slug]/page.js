@@ -6,6 +6,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 const SERVICE_DETAILS = {
   "web-development": {
     title: "Website Development",
+    metaDescription: "Fast, mobile-first websites and online stores built with Next.js and React for businesses in Mumbai and Navi Mumbai, tailored to your brand.",
     eyebrow: "Custom Web Engineering",
     headline: "High-converting websites built for speed, SEO, and growth.",
     description:
@@ -167,7 +168,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${service.title} in Mumbai & Navi Mumbai | Divo`,
-    description: service.description,
+    description: service.metaDescription || service.description,
     alternates: { canonical: `/services/${slug}` },
     openGraph: {
       title: `${service.title} | Divo`,

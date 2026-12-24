@@ -1,6 +1,7 @@
 export const NAVI_MUMBAI_LOCATIONS = [
   {
     slug: "navi-mumbai",
+    metaDescription: "Website development and local SEO for Navi Mumbai businesses, from the team that ranked MilquuFresh across the city in 4 months.",
     area: "Navi Mumbai",
     fullArea: "Navi Mumbai, Maharashtra",
     tagline: "Results-Driven Digital Marketing & Web Agency in Navi Mumbai",
@@ -314,6 +315,7 @@ export const MUMBAI_LOCATIONS = [
 export const PAN_INDIA_LOCATIONS = [
   {
     slug: "pan-india",
+    metaDescription: "Website development and national SEO for ambitious businesses across India, from the team behind BrandKettle in Indore, Madhya Pradesh.",
     area: "Pan-India",
     fullArea: "All Over India",
     proofType: "brandkettle",
@@ -326,6 +328,7 @@ export const PAN_INDIA_LOCATIONS = [
   },
   {
     slug: "indore",
+    metaDescription: "Website development and SEO for businesses in Indore and Madhya Pradesh, from the team that built BrandKettle and helped it rank there.",
     area: "Indore",
     fullArea: "Indore, Madhya Pradesh",
     proofType: "brandkettle",

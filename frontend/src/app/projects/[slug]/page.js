@@ -23,10 +23,10 @@ export async function generateMetadata({ params }) {
   return {
     title: `${study.title} | ${study.category} Case Study | Divo`,
     alternates: { canonical: `/projects/${slug}` },
-    description: study.solution || study.challenge,
+    description: study.metaDescription || study.solution || study.challenge,
     openGraph: {
       title: `${study.title} | Case Study | Divo`,
-      description: study.solution || study.challenge,
+      description: study.metaDescription || study.solution || study.challenge,
       url: `/projects/${slug}`,
       images: [
         {
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }) {
     twitter: {
       card: "summary_large_image",
       title: `${study.title} | Case Study | Divo`,
-      description: study.solution || study.challenge,
+      description: study.metaDescription || study.solution || study.challenge,
       images: [`/projects/${study.slug}.png`],
     },
   };

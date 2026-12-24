@@ -156,6 +156,7 @@ export const CASE_STUDIES = [
   {
     title: "reigel",
     slug: "reigel",
+    metaDescription: "Reigel is an SEO and AI visibility platform by Divo: website audits, Google data, competitor and local SEO tools, and AI assistant tracking.",
     category: "Global SaaS & AI SEO",
     challenge: "Build a global-level SEO and AI visibility SaaS platform that helps businesses diagnose why Google and AI assistants overlook their website—and verify every fix.",
     solution: "Engineered a full-scale global SaaS platform integrating Website Auditing, GSC, GA4, Competitor & Backlink Intelligence, Local Maps SEO, AI Visibility (ChatGPT, Gemini, Claude, Perplexity), and an in-platform AI Chatbot.",
@@ -193,6 +194,7 @@ export const CASE_STUDIES = [
   {
     title: "beupros",
     slug: "beupros",
+    metaDescription: "Beupros is a B2B salon marketplace built by Divo, with 4,200+ products, verified trade accounts, GST support and SEO-ready categories.",
     category: "B2B Beauty & E-Commerce",
     challenge: "Build a high-trust wholesale B2B e-commerce marketplace for professional salons across India with 4,200+ SKUs and verified trade pricing.",
     solution: "Engineered a fast, conversion-focused B2B salon trade platform featuring multi-department discovery, verified trade account onboarding, GST input credit flows, and SEO-ready catalog architecture.",
@@ -529,6 +531,7 @@ export const CASE_STUDIES = [
   {
     title: "dronaarchery",
     slug: "drona-archery",
+    metaDescription: "A fast, mobile-first website and local SEO for Drona Archery Academy, bringing student enquiries from Panvel to Vashi in Navi Mumbai.",
     category: "Sports & Academy SEO",
     challenge: "Build a high-converting website and local SEO engine for Drona Archery Academy to attract students across Navi Mumbai.",
     solution: "Built a fast, mobile-first academy website with targeted local SEO—now generating consistent leads across Panvel, New Panvel, Kharghar, Belapur, Seawoods, Nerul, and Vashi.",

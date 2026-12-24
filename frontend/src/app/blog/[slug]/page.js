@@ -13,8 +13,8 @@ export async function generateMetadata({ params }) {
   if (!post) return { title: "Not Found" };
 
   return {
-    title: `${post.title} | Divo Blog`,
-    description: post.excerpt,
+    title: post.metaTitle || `${post.title} | Divo`,
+    description: post.metaDescription || post.excerpt,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: post.title,
