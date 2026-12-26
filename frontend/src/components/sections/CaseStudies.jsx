@@ -70,28 +70,28 @@ export default function CaseStudies({ showFilters = false }) {
                       isReversed ? "lg:order-2" : "lg:order-1"
                     }`}
                   >
-                    <div className="w-full rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-[0_18px_40px_-15px_rgba(15,23,42,0.14)] group-hover:scale-[1.015] transition-transform duration-500">
+                    <div className={study.projectType === "app" ? "relative w-[min(74%,300px)] rounded-[36px] border-[8px] border-slate-900 overflow-hidden bg-black shadow-2xl group-hover:scale-[1.015] transition-transform duration-500" : "w-full rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-[0_18px_40px_-15px_rgba(15,23,42,0.14)] group-hover:scale-[1.015] transition-transform duration-500"}>
                       {/* Minimal Browser Top Bar */}
-                      <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200/80">
+                      {!study.projectType && <div className="flex items-center justify-between px-4 py-2.5 bg-slate-50 border-b border-slate-200/80">
                         <div className="flex items-center gap-1.5">
                           <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                           <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                           <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                         </div>
                         <span className="text-[11px] text-slate-400 font-medium tracking-tight">
-                          {cleanDomain || `${study.title} · App Preview`}
+                          {study.projectType ? `${study.title} · Preview` : cleanDomain}
                         </span>
                         <span className="w-8" />
-                      </div>
+                      </div>}
 
                       {/* Homescreen Screenshot */}
-                      <div className="relative aspect-[16/10] w-full bg-slate-100">
+                      <div className={study.projectType === "app" ? "relative aspect-[436/846] w-full bg-black" : "relative aspect-[16/10] w-full bg-slate-100"}>
                         <Image
                           src={`/projects/${study.slug}.png`}
                           alt={`${study.title} ${study.projectType === "app" ? "app screen" : study.projectType === "software" ? "software dashboard" : "website homescreen"}`}
                           fill
                           sizes="(max-width: 1024px) 100vw, 60vw"
-                          className={study.projectType === "app" ? "object-contain bg-[#090909]" : "object-cover object-top"}
+                          className={study.projectType === "app" ? "object-cover object-top" : "object-cover object-top"}
                         />
                       </div>
                     </div>
