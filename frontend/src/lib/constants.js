@@ -412,7 +412,6 @@ export const CASE_STUDIES = [
     }
   ],
   "color": "#4F46E5",
-  "link": "https://brandkettle-software-psi.vercel.app",
   "imageWidth": 2560,
   "imageHeight": 1664,
   "screenshots": [
