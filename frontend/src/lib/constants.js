@@ -153,6 +153,362 @@ export const WHY_CHOOSE_US = [
 ];
 
 export const CASE_STUDIES = [
+{
+  "title": "ArcherX AI",
+  "slug": "archerx-ai",
+  "category": "App Development",
+  "projectType": "app",
+  "challenge": "Give archers and coaches a practical way to record arrow scores and target positions, review practice consistency, and share round-by-round progress.",
+  "solution": "A digital archery journal and score-tracking app with interactive target plotting, voice score entry, practice logs, analytics, and downloadable scorecards for archers and coaches.",
+  "result": "A connected archery journal covering live scoring, session history, equipment, goals, and coaching insights.",
+  "services": [
+    "App Development",
+    "Interactive Target Plotting",
+    "Voice Scoring",
+    "Progress Analytics"
+  ],
+  "metrics": [
+    {
+      "v": "3",
+      "l": "Archery Modes"
+    },
+    {
+      "v": "5",
+      "l": "Target Faces"
+    }
+  ],
+  "color": "#EF3333",
+  "imageWidth": 436,
+  "imageHeight": 846,
+  "screenshots": [
+    {
+      "src": "/projects/archerx-ai.png",
+      "title": "Archer dashboard",
+      "alt": "ArcherX AI dashboard with latest score, average, practice actions, total sessions and best session",
+      "caption": "Review recent performance, arrows shot, session history, and quick actions for continuing practice or logging a score.",
+      "width": 436,
+      "height": 846
+    },
+    {
+      "src": "/projects/archerx-ai-scoring.png",
+      "title": "Live scoring & target plotting",
+      "alt": "ArcherX AI shooting screen with arrow slots, voice scoring, keypad, timer, and interactive archery target",
+      "caption": "Record each arrow using the target plot, score keypad, or voice controls, with zoom options for tight groups.",
+      "width": 436,
+      "height": 846
+    }
+  ],
+  "details": [
+    {
+      "title": "App Overview",
+      "content": "ArcherX AI is a digital archery journal for practice and competition. It brings score entry, arrow placement, round history, progress tracking, and shareable scorecards into a mobile app built around the needs of archers and coaches."
+    },
+    {
+      "title": "Built for Different Archery Disciplines",
+      "items": [
+        {
+          "label": "Outdoor, Indoor & Field",
+          "desc": "Three archery modes support recurve, compound, and Indian bows, with distance choices matched to the selected mode and bow."
+        },
+        {
+          "label": "Five Target Faces",
+          "desc": "Choose a full 10-ring face, compound 80cm face, indoor vertical 3-spot face, World Archery field face, or classic black-and-white field face before starting a round."
+        }
+      ]
+    },
+    {
+      "title": "Live Scoring at the Range",
+      "items": [
+        {
+          "label": "Round Setup",
+          "desc": "Set the event title, archery mode, bow type, distance, target face, and date and time for each practice or competition round."
+        },
+        {
+          "label": "Interactive Arrow Plotting",
+          "desc": "Tap an arrow’s landing position directly on the target to calculate its score, and zoom into the centre for closely grouped shots."
+        },
+        {
+          "label": "Keypad & Voice Entry",
+          "desc": "Use a colour-matched score keypad or speak scores and commands such as undo and submit, with spoken score feedback."
+        },
+        {
+          "label": "End Timer",
+          "desc": "Practise timed ends with a built-in countdown and whistle cues alongside the shooting workflow."
+        }
+      ]
+    },
+    {
+      "title": "Scorecards, Practice Logs & Reports",
+      "items": [
+        {
+          "label": "Digital Scorecards",
+          "desc": "Review arrows, end totals, running totals, and 10+X counts for every saved round."
+        },
+        {
+          "label": "PDF Exports",
+          "desc": "Download individual round scorecards and weekly or monthly reports to share with coaches or keep as personal records."
+        },
+        {
+          "label": "Calendar & Consistency",
+          "desc": "Browse daily sessions, a monthly practice calendar, and a consistency heatmap, or enter scores recorded on a paper scorecard."
+        },
+        {
+          "label": "Performance Analytics",
+          "desc": "Follow score trends, accuracy, consistency, and target-score goals over time."
+        }
+      ]
+    },
+    {
+      "title": "Beyond the Scorecard",
+      "items": [
+        {
+          "label": "Equipment Journal",
+          "desc": "Keep details of active, backup, and retired bows, arrows, and other equipment alongside the practice record."
+        },
+        {
+          "label": "AI Coach",
+          "desc": "Explore archery questions, technique tips, and practice drills covering topics such as bow-arm stability, clicker timing, wind, and mental focus."
+        },
+        {
+          "label": "Personal Profiles",
+          "desc": "Email and Google sign-in connect session records and progress to each archer’s personal profile."
+        },
+        {
+          "label": "Feedback & Administration",
+          "desc": "In-app feedback gives archers a way to share suggestions, while a separate admin dashboard supports user management and session summaries."
+        }
+      ]
+    }
+  ]
+},
+{
+  "title": "Sankalp",
+  "slug": "sankalp",
+  "category": "App Development",
+  "projectType": "app",
+  "challenge": "Make it easier to stay consistent with nutrition, fitness, personal finances, and everyday routines without switching between separate trackers.",
+  "solution": "A personal lifestyle app that brings calorie tracking, workout logs, personal finance, and daily activities into one mobile dashboard, with progress summaries and daily insights.",
+  "result": "A single place to record daily actions and review progress across health, spending, and personal routines.",
+  "services": [
+    "App Development",
+    "Calorie Tracking",
+    "Personal Finance",
+    "Daily Activity Tracking"
+  ],
+  "metrics": [
+    {
+      "v": "Daily",
+      "l": "Activity Overview"
+    },
+    {
+      "v": "All-in-one",
+      "l": "Personal Tracking"
+    }
+  ],
+  "color": "#3B63FF",
+  "imageWidth": 436,
+  "imageHeight": 846,
+  "screenshots": [
+    {
+      "src": "/projects/sankalp.png",
+      "title": "Your day at a glance",
+      "alt": "Sankalp home screen with daily insights, workout and water shortcuts, life score, and timeline",
+      "caption": "Daily insights, a mission checklist, hydration shortcuts, and a timeline bring everyday actions into one view.",
+      "width": 436,
+      "height": 846
+    },
+    {
+      "src": "/projects/sankalp-nutrition.png",
+      "title": "Nutrition & calorie tracking",
+      "alt": "Sankalp nutrition screen with meal scan and manual log controls and a calories remaining ring",
+      "caption": "A clear calorie overview, protein target prompts, and meal logging entry points help users keep track of their nutrition.",
+      "width": 436,
+      "height": 846
+    },
+    {
+      "src": "/projects/sankalp-workouts.png",
+      "title": "Workout logging",
+      "alt": "Sankalp workout form with category, date, duration, calories burned, exercises, repetitions and weight",
+      "caption": "Record workout sessions with exercises, sets, repetitions, weight, duration, and calories burned.",
+      "width": 436,
+      "height": 846
+    }
+  ],
+  "details": [
+    {
+      "title": "App Overview",
+      "content": "Sankalp brings health, money, and everyday routines into a personal tracking experience. Designed around quick logging and an easy-to-scan mobile interface, the app helps users see their day, record what they do, and build consistency over time."
+    },
+    {
+      "title": "Everyday Tracking",
+      "items": [
+        {
+          "label": "Calories & Nutrition",
+          "desc": "Track meals and calorie intake against daily targets. The nutrition screen combines calories remaining with protein prompts and scan or manual meal-log entry points."
+        },
+        {
+          "label": "Workouts & Exercise",
+          "desc": "Log workout categories, session dates, duration, and calories burned, then add exercises with sets, repetitions, and weights."
+        },
+        {
+          "label": "Personal Finance",
+          "desc": "Keep track of personal spending alongside everyday activities, bringing money awareness into the same daily routine as fitness and nutrition."
+        },
+        {
+          "label": "Hydration & Daily Activities",
+          "desc": "Use quick water logging, daily missions, and a timeline to keep everyday actions visible and easy to revisit."
+        }
+      ]
+    },
+    {
+      "title": "A More Connected Daily Routine",
+      "items": [
+        {
+          "label": "Daily Insights",
+          "desc": "A personalised greeting brings together prompts about sleep, hydration, workouts, spending, and goal progress in one overview."
+        },
+        {
+          "label": "Progress at a Glance",
+          "desc": "Calorie rings, mission progress, and a life-score overview present daily tracking in an easy-to-scan visual format."
+        },
+        {
+          "label": "Quick Logging",
+          "desc": "Prominent workout, water, and meal actions reduce the steps needed to record common activities."
+        },
+        {
+          "label": "Mobile App Experience",
+          "desc": "A dark interface, clear cards, large controls, and bottom navigation keep the core tracking screens within easy reach."
+        }
+      ]
+    },
+    {
+      "title": "Design Direction",
+      "content": "The experience centres on a simple daily loop: review the day, record an action, and check progress. Health, personal finance, and activity tracking share a consistent visual language, while distinct nutrition and workout screens give each task room to stay clear and focused."
+    }
+  ]
+},
+  {
+  "title": "Brandkettle Buildspaces",
+  "slug": "brandkettle-buildspaces",
+  "category": "Software Development",
+  "projectType": "software",
+  "challenge": "Bring architectural measurements, material and labour rates, project costing, and client quotations into one workspace for Indian commercial interiors and facades.",
+  "solution": "Custom BOQ and quotation software connecting CAD and AI-assisted takeoff, multi-city market rates, margin-aware pricing, and branded proposals for commercial interiors and facades.",
+  "result": "A connected estimating workflow from drawings and material specifications to internal BOQs, quote revisions, and client-ready proposals.",
+  "services": [
+    "Custom Software",
+    "CAD & AI Takeoff",
+    "BOQ & Pricing",
+    "Quotation Workflows"
+  ],
+  "metrics": [
+    {
+      "v": "4",
+      "l": "Pricing Cities"
+    },
+    {
+      "v": "13",
+      "l": "Facade Types"
+    }
+  ],
+  "color": "#4F46E5",
+  "link": "https://brandkettle-software-psi.vercel.app",
+  "imageWidth": 2560,
+  "imageHeight": 1664,
+  "screenshots": [
+    {
+      "src": "/projects/brandkettle-buildspaces.png",
+      "title": "Executive dashboard",
+      "alt": "Brandkettle Buildspaces dashboard showing pipeline, quotation and margin summaries",
+      "caption": "A shared overview of project pipeline, quotations, sector rates, and win/loss tracking."
+    },
+    {
+      "src": "/projects/brandkettle-buildspaces-rates.png",
+      "title": "Master rate library",
+      "alt": "Brandkettle rate library with material, labour, direct cost and freshness columns",
+      "caption": "Searchable BOQ rates bring material costs, labour, supplier details, and freshness indicators together."
+    },
+    {
+      "src": "/projects/brandkettle-buildspaces-market.png",
+      "title": "Multi-city market watch",
+      "alt": "Brandkettle market watch showing city filters and material rate cards linked to BOQ items",
+      "caption": "Compare city benchmarks across Indore, Mumbai, Delhi NCR, and Bengaluru, with links back to BOQ items."
+    }
+  ],
+  "details": [
+    {
+      "title": "Software Overview",
+      "content": "Brandkettle Buildspaces is a commercial estimating and quotation platform for jewellery showrooms, luxury retail, restaurants, hotels, corporate offices, and architectural facades. Teams can start from a drawing or a sector-based package, then develop quantities, specifications, pricing, and client proposals in one workspace."
+    },
+    {
+      "title": "From Drawing to BOQ",
+      "items": [
+        {
+          "label": "CAD Drawing Studio",
+          "desc": "Multi-page PDF and image drawings with per-sheet calibration, polygon areas, linear measurements, fixture counts, zoom, rotation, and snapping."
+        },
+        {
+          "label": "AI-Assisted Takeoff",
+          "desc": "Blueprint analysis with Gemini vision and a built-in architectural PDF parser. Estimators review quantities, descriptions, SKUs, and rates before applying them to the BOQ."
+        },
+        {
+          "label": "Material Specifications",
+          "desc": "Pin materials, finishes, brands, and colour references onto interior renders and connect them to BOQ line items."
+        },
+        {
+          "label": "Package & Facade Estimating",
+          "desc": "Create sector-based packages by area, city, and finish tier, or estimate 13 facade cladding and access types with height-based factors."
+        }
+      ]
+    },
+    {
+      "title": "Pricing & Market Intelligence",
+      "items": [
+        {
+          "label": "Margin-Aware Costing",
+          "desc": "Bring material, labour, wastage, transport, overheads, and contingency into a pricing waterfall with configurable target margins and approval controls for below-floor discounts."
+        },
+        {
+          "label": "Multi-City Rate Management",
+          "desc": "Maintain material and labour benchmarks for Indore, Mumbai, Delhi NCR, and Bengaluru, with rate comparisons, freshness indicators, and reviewed updates to linked BOQ items."
+        },
+        {
+          "label": "BOQ Review & Benchmarks",
+          "desc": "Review quantity accuracy, scope completeness, mapping coverage, and pending clarifications before preparing a quotation."
+        },
+        {
+          "label": "GST & Commercial Terms",
+          "desc": "Configure project tax treatment, payment milestones, and proposal terms alongside the quotation workflow."
+        }
+      ]
+    },
+    {
+      "title": "Quotations & Team Workflows",
+      "items": [
+        {
+          "label": "Client Proposals",
+          "desc": "Generate branded A4 PDF quotations with commercial line items, tax summaries, terms, and signature blocks. Client-facing views separate proposal pricing from internal costing."
+        },
+        {
+          "label": "Internal Project Workbooks",
+          "desc": "Export an authorised four-sheet workbook covering the executive summary, CAD takeoff, internal BOQ, and client quote. The internal workbook includes confidential costing for team use."
+        },
+        {
+          "label": "Revision & Outcome Tracking",
+          "desc": "Maintain sent quote revisions, create follow-up versions, and record won/lost outcomes and competitor pricing."
+        },
+        {
+          "label": "Workspace Roles",
+          "desc": "Admin, estimator, and viewer/sales roles support different workflows, with Supabase authentication and workspace storage, plus a local-mode fallback."
+        }
+      ]
+    },
+    {
+      "title": "Technical Architecture",
+      "content": "Built with React 19, TypeScript, Vite, and Tailwind CSS in a Turborepo and pnpm monorepo. Shared packages organise pricing calculations, market data, and validation. PDF.js handles drawing rendering and text extraction; Vercel serverless endpoints support AI analysis and market updates. IndexedDB stores drawings and renders locally, with optional Supabase PostgreSQL and Auth for cloud workspaces."
+    }
+  ]
+},
   {
     title: "reigel",
     slug: "reigel",

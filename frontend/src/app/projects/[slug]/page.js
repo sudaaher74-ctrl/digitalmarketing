@@ -31,9 +31,9 @@ export async function generateMetadata({ params }) {
       images: [
         {
           url: `/projects/${study.slug}.png`,
-          width: 1040,
-          height: 650,
-          alt: `${study.title} website preview`,
+          width: study.imageWidth || 1040,
+          height: study.imageHeight || 650,
+          alt: `${study.title} ${study.projectType === "app" ? "app screen" : study.projectType === "software" ? "software preview" : "website preview"}`,
         },
       ],
     },
@@ -56,7 +56,7 @@ export default async function ProjectPage({ params }) {
   }
 
   const nextStudy = CASE_STUDIES[(currentIndex + 1) % CASE_STUDIES.length];
-  const cleanDomain = study.link.replace(/^https?:\/\//, "");
+  const cleanDomain = (study.link || "").replace(/^https?:\/\//, "");
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -124,14 +124,16 @@ export default async function ProjectPage({ params }) {
             </div>
 
             <div className="flex flex-wrap items-center gap-3">
-              <a
+              {study.link && (
+                <a
                 href={study.link}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-lime !py-3 !px-6"
               >
-                Visit Live Website ↗
+                {study.projectType === "app" ? "Open App" : study.projectType === "software" ? "Open Live Software" : "Visit Live Website"} ↗
               </a>
+              )}
               <a
                 href={SITE_CONFIG.whatsappUrl}
                 target="_blank"
@@ -153,16 +155,16 @@ export default async function ProjectPage({ params }) {
                     <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                     <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                   </div>
-                  <span className="text-[11px] text-slate-400 font-medium">{cleanDomain}</span>
+                  <span className="text-[11px] text-slate-400 font-medium">{cleanDomain || `${study.title} · App Preview`}</span>
                   <span className="w-8" />
                 </div>
                 <div className="relative aspect-[16/10] w-full bg-slate-100">
                   <Image
                     src={`/projects/${study.slug}.png`}
-                    alt={`${study.title} website homescreen`}
+                    alt={`${study.title} ${study.projectType === "app" ? "app screen" : study.projectType === "software" ? "software dashboard" : "website homescreen"}`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 58vw"
-                    className="object-cover object-top"
+                    className={study.projectType === "app" ? "object-contain bg-[#090909]" : "object-cover object-top"}
                     priority
                   />
                 </div>
@@ -210,6 +212,27 @@ export default async function ProjectPage({ params }) {
             ))}
           </div>
         </div>
+
+        {study.screenshots?.length > 0 && (
+          <section className="my-12" aria-labelledby="project-screenshots">
+            <h2 id="project-screenshots" className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6" style={{ fontFamily: "var(--font-heading)" }}>
+              {study.projectType === "app" ? "Inside the App" : "Inside the Software"}
+            </h2>
+            <div className={study.projectType === "app" ? "grid grid-cols-1 md:grid-cols-3 gap-6 items-start" : "space-y-6"}>
+              {study.screenshots.map((screenshot) => (
+                <figure key={screenshot.src} className="rounded-2xl overflow-hidden border border-slate-200 bg-[#F8FAFC]">
+                  <a href={screenshot.src} target="_blank" rel="noopener noreferrer" aria-label={`View ${screenshot.title.toLowerCase()} screenshot at full size (opens in a new tab)`}>
+                    <Image src={screenshot.src} alt={screenshot.alt} width={screenshot.width || 2560} height={screenshot.height || 1664} sizes={study.projectType === "app" ? "(max-width: 768px) 100vw, 33vw" : "(max-width: 1280px) 100vw, 1280px"} className="w-full h-auto" />
+                  </a>
+                  <figcaption className="p-5 sm:p-6 text-sm text-slate-600 leading-relaxed">
+                    <h3 className="text-base font-semibold text-[#0F172A] mb-1">{screenshot.title}</h3>
+                    {screenshot.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Structured Full-Width Case Study Sections */}
         <div className="space-y-12">

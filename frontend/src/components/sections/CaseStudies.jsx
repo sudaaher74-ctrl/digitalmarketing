@@ -51,7 +51,7 @@ export default function CaseStudies({ showFilters = false }) {
         <div className="flex flex-col gap-5 sm:gap-8">
           {filteredStudies.map((study, i) => {
             const isReversed = i % 2 === 1;
-            const cleanDomain = study.link.replace(/^https?:\/\//, "");
+            const cleanDomain = (study.link || "").replace(/^https?:\/\//, "");
 
             return (
               <motion.article
@@ -79,7 +79,7 @@ export default function CaseStudies({ showFilters = false }) {
                           <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
                         </div>
                         <span className="text-[11px] text-slate-400 font-medium tracking-tight">
-                          {cleanDomain}
+                          {cleanDomain || `${study.title} · App Preview`}
                         </span>
                         <span className="w-8" />
                       </div>
@@ -88,10 +88,10 @@ export default function CaseStudies({ showFilters = false }) {
                       <div className="relative aspect-[16/10] w-full bg-slate-100">
                         <Image
                           src={`/projects/${study.slug}.png`}
-                          alt={`${study.title} website homescreen`}
+                          alt={`${study.title} ${study.projectType === "app" ? "app screen" : study.projectType === "software" ? "software dashboard" : "website homescreen"}`}
                           fill
                           sizes="(max-width: 1024px) 100vw, 60vw"
-                          className="object-cover object-top"
+                          className={study.projectType === "app" ? "object-contain bg-[#090909]" : "object-cover object-top"}
                         />
                       </div>
                     </div>
@@ -170,15 +170,17 @@ export default function CaseStudies({ showFilters = false }) {
                         >
                           Read Case Study <span>→</span>
                         </Link>
-                        <a
+                        {study.link && (
+                          <a
                           href={study.link}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] transition-colors"
                           style={{ fontFamily: "var(--font-heading)" }}
                         >
-                          Live Site <span>↗</span>
+                          {study.projectType === "app" ? "Open App" : study.projectType === "software" ? "Open Software" : "Live Site"} <span>↗</span>
                         </a>
+                        )}
                       </div>
                     </div>
                   </div>

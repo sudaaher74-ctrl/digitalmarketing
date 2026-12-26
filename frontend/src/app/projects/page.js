@@ -5,13 +5,13 @@ import { SITE_CONFIG } from "@/lib/constants";
 
 export const metadata = {
   alternates: { canonical: "/projects" },
-  title: "Portfolio & Case Studies | Web & SEO Results by Divo",
+  title: "Portfolio & Case Studies | Apps, Software, Web & SEO by Divo",
   description:
-    "Explore Divo's portfolio of custom websites, B2B marketplaces, SaaS platforms, and local SEO case studies across Navi Mumbai, Mumbai, and India.",
+    "Explore Divo's portfolio of apps, custom software, websites, B2B marketplaces, SaaS platforms, and local SEO case studies across Navi Mumbai, Mumbai, and India.",
   openGraph: {
-    title: "Portfolio & Case Studies | Web & SEO Results by Divo",
+    title: "Portfolio & Case Studies | Apps, Software, Web & SEO by Divo",
     description:
-      "Explore Divo's portfolio of custom websites, e-commerce stores, and digital marketing case studies.",
+      "Explore Divo's portfolio of apps, custom software, websites, e-commerce stores, and digital marketing case studies.",
     url: "/projects",
     images: [{ url: "/divo-logo.jpg", width: 1024, height: 683, alt: "Divo Case Studies" }],
   },
@@ -39,10 +39,10 @@ export default function ProjectsPage() {
                 letterSpacing: "-0.03em",
               }}
             >
-              Websites, SaaS &amp; SEO Case Studies Built to Convert.
+              Apps, Software, Websites &amp; SEO Case Studies.
             </h1>
             <p className="text-slate-600 text-base sm:text-lg leading-relaxed max-w-3xl mb-6">
-              Every project at Divo combines custom Next.js or React engineering with technical SEO and conversion-focused UI/UX. From global SaaS platforms like Reigel (15,000+ Google clicks) and B2B marketplaces like Beupros (4,200+ salon SKUs) to local growth stories like MilquuFresh (ranked in Navi Mumbai in 4 months) and Drona Archery Academy (generating leads across Panvel, Kharghar, Belapur, Nerul, and Vashi), our work is measured by real traffic and revenue.
+              Our work includes ArcherX AI for archery scoring and practice journals, personal apps like Sankalp for calories, workouts, finance, and daily activities, custom business software, Next.js and React websites, and SEO. Brandkettle Buildspaces connects CAD takeoff, BOQ costing, and quotations for commercial interiors and facades. From global SaaS platforms like Reigel (15,000+ Google clicks) and B2B marketplaces like Beupros (4,200+ salon SKUs) to local growth stories like MilquuFresh (ranked in Navi Mumbai in 4 months) and Drona Archery Academy (generating leads across Panvel, Kharghar, Belapur, Nerul, and Vashi), our work is measured by real traffic and revenue.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <a
