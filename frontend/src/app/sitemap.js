@@ -13,48 +13,38 @@ const SERVICE_SLUGS = [
   "content-marketing",
 ];
 
-export default function Sitemap() {
-  const now = new Date();
+const SITE_UPDATED = "2026-12-30";
 
+export default function Sitemap() {
   return [
-    { path: "", changeFrequency: "weekly", priority: 1.0 },
-    { path: "/projects", changeFrequency: "weekly", priority: 0.9 },
-    { path: "/blog", changeFrequency: "weekly", priority: 0.9 },
-    { path: "/about", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_CONFIG.url}`, lastModified: SITE_UPDATED },
+    { url: `${SITE_CONFIG.url}/projects`, lastModified: SITE_UPDATED },
+    { url: `${SITE_CONFIG.url}/blog`, lastModified: SITE_UPDATED },
+    { url: `${SITE_CONFIG.url}/about`, lastModified: SITE_UPDATED },
+    { url: `${SITE_CONFIG.url}/privacy-policy`, lastModified: SITE_UPDATED },
     ...BLOG_POSTS.map((post) => ({
-      path: `/blog/${post.slug}`,
-      changeFrequency: "monthly",
-      priority: 0.85,
+      url: `${SITE_CONFIG.url}/blog/${post.slug}`,
+      lastModified: post.date,
     })),
     ...NAVI_MUMBAI_INTENT_PAGES.map((p) => ({
-      path: `/${p.slug}`,
-      changeFrequency: "weekly",
-      priority: 0.95,
+      url: `${SITE_CONFIG.url}/${p.slug}`,
+      lastModified: SITE_UPDATED,
     })),
     ...INDUSTRIES.map((ind) => ({
-      path: `/industries/${ind.slug}`,
-      changeFrequency: "monthly",
-      priority: 0.9,
+      url: `${SITE_CONFIG.url}/industries/${ind.slug}`,
+      lastModified: SITE_UPDATED,
     })),
     ...SERVICE_SLUGS.map((slug) => ({
-      path: `/services/${slug}`,
-      changeFrequency: "monthly",
-      priority: 0.9,
+      url: `${SITE_CONFIG.url}/services/${slug}`,
+      lastModified: SITE_UPDATED,
     })),
     ...ALL_LOCATIONS.map((loc) => ({
-      path: `/locations/${loc.slug}`,
-      changeFrequency: "monthly",
-      priority: loc.slug === "navi-mumbai" || loc.slug === "pan-india" ? 0.95 : 0.85,
+      url: `${SITE_CONFIG.url}/locations/${loc.slug}`,
+      lastModified: SITE_UPDATED,
     })),
     ...CASE_STUDIES.map(({ slug }) => ({
-      path: `/projects/${slug}`,
-      changeFrequency: "monthly",
-      priority: 0.85,
+      url: `${SITE_CONFIG.url}/projects/${slug}`,
+      lastModified: SITE_UPDATED,
     })),
-  ].map(({ path, changeFrequency, priority }) => ({
-    url: `${SITE_CONFIG.url}${path}`,
-    lastModified: now,
-    changeFrequency,
-    priority,
-  }));
+  ];
 }

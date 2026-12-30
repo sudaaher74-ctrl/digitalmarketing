@@ -119,7 +119,7 @@ export default function Testimonials() {
               letterSpacing: "-0.03em",
             }}
           >
-            What They Say?
+            What clients say
           </h2>
           <p className="text-slate-500 text-sm mt-2">
             Click or hover any card to bring it forward

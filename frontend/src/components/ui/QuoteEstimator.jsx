@@ -17,7 +17,7 @@ const SCOPES = [
 ];
 
 export default function QuoteEstimator() {
-  const [typeId, setTypeId] = useState("bundle");
+  const [typeId, setTypeId] = useState("website");
   const [scopeId, setScopeId] = useState("local");
 
   const selectedType = PROJECT_TYPES.find((t) => t.id === typeId) || PROJECT_TYPES[0];

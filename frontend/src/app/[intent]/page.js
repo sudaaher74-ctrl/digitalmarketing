@@ -200,7 +200,7 @@ export default async function NaviMumbaiIntentPage({ params }) {
                 className="inline-block uppercase px-3 py-1 rounded-full bg-emerald-50 text-[#10D95E] text-[11px] font-bold tracking-wider mb-3"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
-                Verified Client Result
+                {page.proofProject.badge || "Featured Project"}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-3" style={{ fontFamily: "var(--font-heading)" }}>
                 {page.proofProject.headline}
@@ -267,7 +267,7 @@ export default async function NaviMumbaiIntentPage({ params }) {
 
           <div>
             <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
-              Navi Mumbai Areas We Serve
+              Locations We Serve
             </div>
             <div className="flex flex-wrap gap-2">
               {NAVI_MUMBAI_LOCATIONS.map((loc) => (
@@ -280,6 +280,20 @@ export default async function NaviMumbaiIntentPage({ params }) {
                   {loc.area}
                 </Link>
               ))}
+              <Link
+                href="/locations/mumbai"
+                className="px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                Mumbai
+              </Link>
+              <Link
+                href="/locations/indore"
+                className="px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                Indore
+              </Link>
             </div>
           </div>
         </div>

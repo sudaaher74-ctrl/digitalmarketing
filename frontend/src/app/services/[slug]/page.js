@@ -167,8 +167,8 @@ export async function generateMetadata({ params }) {
   if (!service) return { title: "Not Found" };
 
   return {
-    title: `${service.title} in Mumbai & Navi Mumbai | Divo`,
-    description: service.metaDescription || service.description,
+    title: `${service.title} Services | Divo`,
+    description: service.description,
     alternates: { canonical: `/services/${slug}` },
     openGraph: {
       title: `${service.title} | Divo`,

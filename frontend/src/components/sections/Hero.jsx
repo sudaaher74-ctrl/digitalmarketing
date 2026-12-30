@@ -33,27 +33,23 @@ export default function Hero() {
             style={{ fontFamily: "var(--font-heading)", fontSize: 11, letterSpacing: "1.5px", fontWeight: 600 }}
           >
             <span className="w-2 h-2 rounded-full" style={{ background: "var(--brand-gradient)" }} />
-            Web, SEO &amp; Marketing Agency • Navi Mumbai &amp; India
+            Growth for brands that refuse to blend in
           </span>
 
           <h1
             className="text-[#0F172A] font-bold mb-5"
             style={{
               fontFamily: "var(--font-heading)",
-              fontSize: "clamp(38px, 5.4vw, 68px)",
-              lineHeight: 1.06,
+              fontSize: "clamp(34px, 4.8vw, 60px)",
+              lineHeight: 1.07,
               letterSpacing: "-0.03em",
             }}
           >
-            Growth for brands that
-            <br />
-            refuse to{" "}
-            <span className="brand-gradient-text">blend in.</span>
+            Websites, <span className="brand-gradient-text">SEO</span> and Google Ads for growing Indian businesses.
           </h1>
 
           <p className="text-slate-600 text-base sm:text-lg max-w-[590px] mx-auto mb-8 leading-relaxed">
-            We build high-converting Next.js websites and run SEO &amp; Google Ads that generate leads,
-            drive sales, and scale brands across Navi Mumbai, Mumbai, and India.
+            We design and build your website, then bring customers to it through search and ads. Business websites start at ₹15,000.
           </p>
 
           {/* Dual Pill CTAs */}
@@ -81,18 +77,6 @@ export default function Hero() {
                 </span>
               </a>
             </Magnetic>
-          </div>
-
-          {/* Rating line */}
-          <div className="mt-8 sm:mt-10">
-            <div className="inline-flex flex-col items-center px-4 sm:px-5 py-1.5 sm:py-2 rounded-full bg-slate-50 border border-slate-200/80 shadow-2xs">
-              <div className="text-xs font-semibold text-[#0F172A]">
-                Rated 4.9/5 by our clients
-              </div>
-              <div className="text-[#F59E0B] tracking-[4px] text-xs mt-0.5">
-                ★★★★★
-              </div>
-            </div>
           </div>
         </motion.div>
       </div>

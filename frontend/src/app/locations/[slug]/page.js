@@ -122,15 +122,11 @@ export default async function LocationPage({ params }) {
         <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-6" style={{ fontFamily: "var(--font-heading)" }}>
           <Link href="/" className="hover:text-[#2563EB]">Home</Link>
           <span>/</span>
-          <Link href={isBrandKettle ? "/locations/pan-india" : "/locations/navi-mumbai"} className="hover:text-[#2563EB]">
-            {isBrandKettle ? "Pan-India" : "Navi Mumbai"}
+          <Link href="/digital-marketing-agency-navi-mumbai" className="hover:text-[#2563EB]">
+            Locations
           </Link>
-          {slug !== "navi-mumbai" && slug !== "pan-india" && (
-            <>
-              <span>/</span>
-              <span className="text-[#2563EB]">{loc.area}</span>
-            </>
-          )}
+          <span>/</span>
+          <span className="text-[#2563EB]">{loc.area}</span>
         </div>
 
         {/* Hero Block */}
@@ -399,72 +395,33 @@ export default async function LocationPage({ params }) {
           ))}
         </div>
 
-        {/* Other Areas & Pan-India Links */}
-        <div className="pt-10 border-t border-slate-200/80 space-y-8">
-          <div>
-            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
-              Mumbai Areas We Serve
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {MUMBAI_LOCATIONS.map((item) => (
-                <Link
-                  key={item.slug}
-                  href={`/locations/${item.slug}`}
-                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
-                    item.slug === slug
-                      ? "bg-[#2563EB] text-white"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                  }`}
-                  style={{ fontFamily: "var(--font-heading)" }}
-                >
-                  {item.area}
-                </Link>
-              ))}
-            </div>
+        {/* Verified Location Links */}
+        <div className="pt-10 border-t border-slate-200/80">
+          <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
+            Locations &amp; Core Pages
           </div>
-
-          <div>
-            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
-              Pan-India &amp; Major Cities
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {PAN_INDIA_LOCATIONS.map((item) => (
-                <Link
-                  key={item.slug}
-                  href={`/locations/${item.slug}`}
-                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
-                    item.slug === slug
-                      ? "bg-[#2563EB] text-white"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                  }`}
-                  style={{ fontFamily: "var(--font-heading)" }}
-                >
-                  {item.area}
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <div className="text-xs uppercase tracking-wider font-semibold text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
-              Areas We Serve Across Navi Mumbai
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {NAVI_MUMBAI_LOCATIONS.map((item) => (
-                <Link
-                  key={item.slug}
-                  href={`/locations/${item.slug}`}
-                  className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
-                    item.slug === slug
-                      ? "bg-[#2563EB] text-white"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                  }`}
-                  style={{ fontFamily: "var(--font-heading)" }}
-                >
-                  {item.area}
-                </Link>
-              ))}
-            </div>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/digital-marketing-agency-navi-mumbai"
+              className="px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Navi Mumbai
+            </Link>
+            {ALL_LOCATIONS.map((item) => (
+              <Link
+                key={item.slug}
+                href={`/locations/${item.slug}`}
+                className={`px-4 py-2 rounded-full text-xs font-semibold transition-colors ${
+                  item.slug === slug
+                    ? "bg-[#2563EB] text-white"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                }`}
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                {item.area}
+              </Link>
+            ))}
           </div>
         </div>
       </div>

@@ -38,8 +38,10 @@ export default async function BlogPostPage({ params }) {
         "@type": "Article",
         headline: post.title,
         description: post.excerpt,
+        image: `${SITE_CONFIG.url}/divo-logo.jpg`,
         datePublished: post.date,
-        author: { "@type": "Organization", name: "Divo", url: SITE_CONFIG.url },
+        dateModified: post.date,
+        author: { "@type": "Person", name: "Sudarshan Aher", url: `${SITE_CONFIG.url}/about` },
         publisher: { "@type": "Organization", name: "Divo", url: SITE_CONFIG.url },
       },
       {

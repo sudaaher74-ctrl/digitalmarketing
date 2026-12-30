@@ -77,7 +77,7 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
       },
       {
         q: "How fast can we start getting leads?",
-        a: "Google Ads and Meta lead campaigns can start generating inquiries within 48–72 hours of launch, while local SEO compounds organic traffic over 3–4 months.",
+        a: "Google Ads and Meta lead campaigns can start generating inquiries within 48–72 hours of launch, while local SEO compounds organic traffic over 3–6 months (with stronger results in 6–12 months).",
       },
       {
         q: "Do you offer custom monthly marketing retainers?",
@@ -88,35 +88,36 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
   {
     slug: "seo-agency-navi-mumbai",
     keyword: "SEO Agency in Navi Mumbai",
-    metaTitle: "SEO Agency in Navi Mumbai | Rank on Google in 4 Months | Divo",
+    metaTitle: "SEO Agency in Navi Mumbai | Local & Technical SEO | Divo",
     metaDescription:
-      "Top SEO agency in Navi Mumbai. We ranked MilquuFresh in 4 months & drive leads for Drona Archery across Vashi, Nerul, Kharghar & Panvel.",
+      "Local & technical SEO agency in Navi Mumbai. Backed by our in-house Reigel SEO platform, helping businesses across Vashi, Nerul, Kharghar & Panvel grow.",
     eyebrow: "Navi Mumbai • SEO Agency",
-    h1: "SEO Agency in Navi Mumbai That Delivers Page-1 Rankings.",
+    h1: "SEO agency in Navi Mumbai for local businesses.",
     intro:
-      "Stop losing local customers to competitors on Google. Divo is a technical and local SEO agency in Navi Mumbai powered by our own Reigel AI SEO platform—helping local brands rank across Google Search, Google Maps, and AI assistants.",
-    whySectionTitle: "Proven local SEO across Navi Mumbai—powered by Reigel",
+      "Help local customers find your business on Google Search and Google Maps. Divo is a technical and local SEO agency in Navi Mumbai powered by our in-house Reigel SEO platform.",
+    whySectionTitle: "Technical & local SEO built for Navi Mumbai—powered by Reigel",
     whyCopy:
-      "We don't guess what Google wants—we audit, fix, and verify every change using Google Search Console, GA4, and Reigel (our global SEO SaaS platform with 15,000+ Google clicks). That exact methodology ranked MilquuFresh across Navi Mumbai within 4 months, drives multi-node leads for Drona Archery Academy, and scales BrandKettle in Indore & Pan-India.",
+      "We don't guess what Google wants—we audit, fix, and verify every change using Google Search Console, GA4, and Reigel (our in-house SEO platform with 15,000+ Google clicks). Most sites see early movement in 3–6 months and stronger results in 6–12 months depending on competition and starting point.",
     deliverables: [
       { title: "Technical SEO & Core Web Vitals", desc: "Fix crawl errors, slow LCP, missing metadata, broken links, and mobile usability issues." },
-      { title: "Hyper-Local Navi Mumbai SEO", desc: "Dedicated location & service pages targeting Vashi, Nerul, Kharghar, Belapur, Panvel & Airoli." },
-      { title: "Google Business & Maps SEO", desc: "Optimize your Google Business Profile, NAP citations, and review velocity for Map Pack rankings." },
-      { title: "AI Search Visibility (GEO)", desc: "Structure entity data and FAQs so ChatGPT, Gemini, Claude, and Perplexity recommend your brand." },
+      { title: "Local Navi Mumbai Landing Pages", desc: "Focused service and proof-backed pages for customers across Navi Mumbai." },
+      { title: "Google Business & Maps SEO", desc: "Optimize your Google Business Profile, NAP citations, and review workflows for local visibility." },
+      { title: "AI Search Visibility (GEO)", desc: "Structure clear entity data and FAQs so ChatGPT, Gemini, Claude, and Perplexity understand your brand." },
     ],
     proofProject: {
-      title: "Reigel & MilquuFresh",
+      title: "Reigel",
       slug: "reigel",
       image: "/projects/reigel.png",
       domain: "reigel.in",
-      headline: "15,000+ Google clicks on Reigel & 4-month Navi Mumbai rankings",
+      badge: "In-House Product • Built by Divo",
+      headline: "15,000+ Google clicks on our in-house SEO platform, Reigel",
       summary:
-        "Our in-house SEO intelligence engine Reigel powers technical audits, GSC/GA4 tracking, and local SEO campaigns that rank Navi Mumbai businesses fast.",
+        "Reigel is Divo's own SEO intelligence engine—powering technical audits, GSC/GA4 tracking, and local SEO workflows for our clients.",
     },
     faqs: [
       {
-        q: "How long does SEO take to rank in Navi Mumbai?",
-        a: "With clean technical architecture and targeted local pages, most Navi Mumbai businesses see strong ranking momentum within 3–4 months—just like MilquuFresh.",
+        q: "How long does SEO take to show results in Navi Mumbai?",
+        a: "Most sites see early movement in 3–6 months and stronger results in 6–12 months. Competition and your starting point affect both.",
       },
       {
         q: "What is included in your monthly SEO service?",

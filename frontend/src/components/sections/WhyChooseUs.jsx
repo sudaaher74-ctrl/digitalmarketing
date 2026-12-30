@@ -98,23 +98,23 @@ export default function WhyChooseUs() {
           >
             <div>
               <div className="text-slate-500 text-[11px] sm:text-xs font-medium mb-1 sm:mb-2">
-                Measurable ROI
+                Reigel AI SEO Clicks
               </div>
               <div
                 className="text-3xl sm:text-5xl font-bold text-[#0F172A]"
                 style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
               >
-                100%
+                15K+
               </div>
             </div>
 
             <div className="mt-4">
               <div className="flex -space-x-2 mb-2.5 sm:mb-4">
                 {[
-                  { init: "AE", bg: "#10D95E" },
-                  { init: "MF", bg: "#06B6D4" },
-                  { init: "OS", bg: "#2563EB" },
-                  { init: "BK", bg: "#EC4899" },
+                  { init: "RG", bg: "#10D95E" },
+                  { init: "BP", bg: "#06B6D4" },
+                  { init: "MF", bg: "#2563EB" },
+                  { init: "DA", bg: "#EC4899" },
                 ].map((av) => (
                   <span
                     key={av.init}
@@ -126,12 +126,12 @@ export default function WhyChooseUs() {
                 ))}
               </div>
               <p className="text-slate-600 text-[11px] sm:text-sm leading-relaxed">
-                &ldquo;Backed by data, mobile-first code, and tailored to your goals.&rdquo;
+                Built in-house by Divo to audit websites, Search Console, and AI visibility.
               </p>
             </div>
           </motion.div>
 
-          {/* Right Stacked Lime + Dark Cards */}
+          {/* Right Stacked Cards */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -142,17 +142,17 @@ export default function WhyChooseUs() {
             {/* Top Soft Blue Card */}
             <div className="flex-1 rounded-2xl sm:rounded-3xl p-4 sm:p-7 bg-[#EFF6FF] border border-blue-100 text-[#0F172A] flex flex-col justify-between">
               <div className="text-[11px] sm:text-xs font-medium text-[#2563EB]">
-                Avg Revenue Lift
+                Beupros B2B Catalog
               </div>
               <div className="mt-2">
                 <div
                   className="text-3xl sm:text-4xl font-bold mb-1 sm:mb-2 text-[#2563EB]"
                   style={{ fontFamily: "var(--font-heading)", letterSpacing: "-0.03em" }}
                 >
-                  +67%
+                  4,200+
                 </div>
                 <p className="text-slate-600 text-[11px] sm:text-sm leading-relaxed">
-                  Conversion-focused web design, SEO &amp; Google Ads.
+                  Salon trade SKUs engineered on a custom Next.js wholesale storefront.
                 </p>
               </div>
             </div>

@@ -509,7 +509,7 @@ export const CASE_STUDIES = [
   ]
 },
   {
-    title: "reigel",
+    title: "Reigel",
     slug: "reigel",
     metaDescription: "Reigel is an SEO and AI visibility platform by Divo: website audits, Google data, competitor and local SEO tools, and AI assistant tracking.",
     category: "Global SaaS & AI SEO",
@@ -547,7 +547,7 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "beupros",
+    title: "Beupros",
     slug: "beupros",
     metaDescription: "Beupros is a B2B salon marketplace built by Divo, with 4,200+ products, verified trade accounts, GST support and SEO-ready categories.",
     category: "B2B Beauty & E-Commerce",
@@ -575,14 +575,14 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "milquufresh",
+    title: "MilquuFresh",
     slug: "milquu-fresh",
     category: "Dairy Products",
-    challenge: "Build a strong online presence for a dairy brand entering the competitive market with no digital footprint.",
-    solution: "Custom website design with modern branding, intuitive mobile optimization, and a compelling product showcase.",
-    result: "Professional digital presence established, significant boost in customer engagement and brand recognition.",
-    services: ["Website Design", "Branding", "Mobile UX"],
-    metrics: [{ v: "+180%", l: "Engagement" }, { v: "100%", l: "Satisfaction" }],
+    challenge: "Build a milk subscription platform and local digital presence in Navi Mumbai from scratch.",
+    solution: "Built a mobile-first milk subscription platform with wallet, inventory, delivery workflows, and local SEO for Navi Mumbai.",
+    result: "Active daily subscription platform with local Navi Mumbai search visibility.",
+    services: ["Subscriptions", "Website & App", "Local SEO"],
+    metrics: [{ v: "4 Mo", l: "To Rank Locally" }, { v: "B2C/B2B", l: "Delivery App" }],
     color: "#6C63FF",
     link: "https://milquufresh.in",
     details: [
@@ -660,14 +660,14 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "aivaenterprises",
+    title: "Aiva Enterprises",
     slug: "aiva-enterprises",
     category: "Frozen Food Export",
     challenge: "Establish trust and credibility for an export-focused business targeting international clients.",
-    solution: "Corporate website with professional product showcase, trust signals, and international-grade UX design.",
-    result: "Improved brand credibility, stronger international client relationships, and increased inquiry conversion.",
+    solution: "Corporate website with a structured export product showcase, admin CMS, and international-grade UX.",
+    result: "Improved international buyer trust and streamlined B2B export inquiries.",
     services: ["Corporate Website", "Product Showcase", "SEO"],
-    metrics: [{ v: "+200%", l: "Credibility" }, { v: "+75%", l: "Inquiries" }],
+    metrics: [{ v: "Global", l: "Export Ready" }, { v: "Custom CMS", l: "Admin Portal" }],
     color: "#00E5FF",
     link: "https://aivaenterprises.com",
     details: [
@@ -741,7 +741,7 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "osinterior",
+    title: "OS Interior",
     slug: "os-interior",
     category: "Interior Design",
     challenge: "Generate quality leads through an online portfolio that showcases design expertise effectively.",
@@ -824,7 +824,7 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "brandkettle",
+    title: "BrandKettle",
     slug: "brand-kettle",
     category: "Interior Design & E-Commerce",
     challenge: "Develop a high-converting e-commerce platform with a strong brand identity.",
@@ -884,7 +884,7 @@ export const CASE_STUDIES = [
     ]
   },
   {
-    title: "dronaarchery",
+    title: "Drona Archery Academy",
     slug: "drona-archery",
     metaDescription: "A fast, mobile-first website and local SEO for Drona Archery Academy, bringing student enquiries from Panvel to Vashi in Navi Mumbai.",
     category: "Sports & Academy SEO",
