@@ -1,6 +1,7 @@
 import { CASE_STUDIES, SITE_CONFIG } from "@/lib/constants";
 import { ALL_LOCATIONS } from "@/lib/locations";
 import { BLOG_POSTS } from "@/lib/blogs";
+import { NAVI_MUMBAI_INTENT_PAGES } from "@/lib/naviMumbaiPages";
 
 const SERVICE_SLUGS = [
   "web-development",
@@ -23,6 +24,11 @@ export default function Sitemap() {
       path: `/blog/${post.slug}`,
       changeFrequency: "monthly",
       priority: 0.85,
+    })),
+    ...NAVI_MUMBAI_INTENT_PAGES.map((p) => ({
+      path: `/${p.slug}`,
+      changeFrequency: "weekly",
+      priority: 0.95,
     })),
     ...SERVICE_SLUGS.map((slug) => ({
       path: `/services/${slug}`,

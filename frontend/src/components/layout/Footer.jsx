@@ -20,10 +20,11 @@ const columns = [
   {
     title: "Services",
     links: [
-      { label: "Web Development", href: "/#services" },
-      { label: "SEO Optimization", href: "/#services" },
-      { label: "Google Ads", href: "/#services" },
-      { label: "Branding & Design", href: "/#services" },
+      { label: "Web Development Navi Mumbai", href: "/web-development-navi-mumbai" },
+      { label: "Marketing Agency Navi Mumbai", href: "/digital-marketing-agency-navi-mumbai" },
+      { label: "SEO Agency Navi Mumbai", href: "/seo-agency-navi-mumbai" },
+      { label: "Google Ads Navi Mumbai", href: "/google-ads-agency-navi-mumbai" },
+      { label: "E-Commerce Navi Mumbai", href: "/ecommerce-development-navi-mumbai" },
     ],
   },
   {
