@@ -28,7 +28,7 @@ export const metadata = {
     shortcut: "/divo-logo.jpg?v=2",
     apple: "/divo-logo.jpg?v=2",
   },
-  title: "Divo | Digital Marketing & Web Development Agency in Mumbai",
+  title: "Divo | Web Development & Digital Marketing Agency in Navi Mumbai & India",
   description:
     "Divo is a digital marketing & web development agency in Mumbai & Navi Mumbai building high-converting Next.js websites, SEO, and Google Ads.",
   keywords: [
@@ -40,7 +40,11 @@ export const metadata = {
     "web development company Madhya Pradesh",
     "Pan India digital marketing agency",
     "AI SEO platform development",
-    "SaaS web development India",
+    "digital marketing agency in India",
+    "website design for interior designers Mumbai",
+    "b2b ecommerce development company India",
+    "digital marketing for academies Navi Mumbai",
+    "export company website design Mumbai",
     "digital marketing agency in Mumbai",
     "web development company Mumbai",
     "SEO optimization services",

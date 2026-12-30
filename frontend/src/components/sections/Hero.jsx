@@ -33,7 +33,7 @@ export default function Hero() {
             style={{ fontFamily: "var(--font-heading)", fontSize: 11, letterSpacing: "1.5px", fontWeight: 600 }}
           >
             <span className="w-2 h-2 rounded-full" style={{ background: "var(--brand-gradient)" }} />
-            Digital Marketing Agency
+            Web, SEO &amp; Marketing Agency • Navi Mumbai &amp; India
           </span>
 
           <h1
@@ -51,9 +51,9 @@ export default function Hero() {
             <span className="brand-gradient-text">blend in.</span>
           </h1>
 
-          <p className="text-slate-600 text-base sm:text-lg max-w-[560px] mx-auto mb-8 leading-relaxed">
-            We build high-converting websites and run marketing that generates leads,
-            drives sales, and makes your brand impossible to ignore.
+          <p className="text-slate-600 text-base sm:text-lg max-w-[590px] mx-auto mb-8 leading-relaxed">
+            We build high-converting Next.js websites and run SEO &amp; Google Ads that generate leads,
+            drive sales, and scale brands across Navi Mumbai, Mumbai, and India.
           </p>
 
           {/* Dual Pill CTAs */}
