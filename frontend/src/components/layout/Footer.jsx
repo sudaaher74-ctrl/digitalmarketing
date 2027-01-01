@@ -81,11 +81,22 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col sm:flex-row justify-between gap-3 py-6 border-t border-slate-200/80">
-          <div className="flex items-center gap-5 text-slate-400 text-[13px]">
+          <div className="flex flex-wrap items-center gap-4 text-slate-400 text-[13px]">
             <span>© {new Date().getFullYear()} Divo. All rights reserved.</span>
             <Link href="/privacy-policy" className="hover:text-[#2563EB] transition-colors">
               Privacy Policy
             </Link>
+            <span>
+              SEO monitored with{" "}
+              <a
+                href="https://reigel.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-600 font-medium hover:text-[#2563EB] transition-colors"
+              >
+                Reigel
+              </a>
+            </span>
           </div>
           <span className="text-slate-400 text-[13px]">Mumbai · Navi Mumbai · Pan-India</span>
         </div>
