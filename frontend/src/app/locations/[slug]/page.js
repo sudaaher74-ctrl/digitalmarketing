@@ -78,10 +78,15 @@ export default async function LocationPage({ params }) {
         "@type": "Service",
         name: loc.tagline,
         provider: {
-          "@type": "ProfessionalService",
+          "@type": ["ProfessionalService", "LocalBusiness"],
           name: "Divo",
           url: SITE_CONFIG.url,
           telephone: "+91-87670-67884",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: loc.area,
+            addressCountry: "IN",
+          },
         },
         areaServed: {
           "@type": "Place",

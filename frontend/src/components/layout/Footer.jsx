@@ -24,6 +24,7 @@ const columns = [
       { label: "Marketing Agency Navi Mumbai", href: "/digital-marketing-agency-navi-mumbai" },
       { label: "SEO Agency Navi Mumbai", href: "/seo-agency-navi-mumbai" },
       { label: "Google Ads Navi Mumbai", href: "/google-ads-agency-navi-mumbai" },
+      { label: "Performance Marketing", href: "/services/performance-marketing" },
       { label: "E-Commerce Navi Mumbai", href: "/ecommerce-development-navi-mumbai" },
     ],
   },

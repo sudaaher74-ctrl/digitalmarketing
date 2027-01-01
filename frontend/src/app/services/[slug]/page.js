@@ -28,6 +28,18 @@ const SERVICE_DETAILS = {
         q: "How long does it take to launch a custom website?",
         a: "Most business and portfolio websites launch within 2–3 weeks, including mobile optimization, SEO setup, and Google Analytics integration.",
       },
+      {
+        q: "Why does Divo build with Next.js instead of basic templates?",
+        a: "Next.js delivers faster mobile load times, cleaner HTML for Google crawlers, stronger Core Web Vitals, and better conversion rates than bloated drag-and-drop themes.",
+      },
+      {
+        q: "Will my website be SEO-ready and mobile-friendly from day one?",
+        a: "Yes. Every build includes mobile-first layouts, clean URLs, XML sitemaps, structured JSON-LD schema, and Google Analytics 4 event tracking.",
+      },
+      {
+        q: "Do you provide ongoing maintenance and updates after launch?",
+        a: "Yes—we offer ongoing support for content updates, speed monitoring, security checks, and new landing pages as your business grows.",
+      },
     ],
   },
   "seo-optimization": {
@@ -42,16 +54,28 @@ const SERVICE_DETAILS = {
       { title: "Technical SEO Audits", desc: "Core Web Vitals, crawlability, sitemaps, canonicals, and clean URL structure." },
       { title: "On-Page & Keyword Strategy", desc: "Targeted headings, metadata, and search-intent content optimization." },
       { title: "Local SEO & Google Business", desc: "Dominate local map packs and regional searches in Mumbai and across India." },
-      { title: "Schema & Rich Snippets", desc: "JSON-LD structured data for Organization, FAQ, and Service rich results." },
+      { title: "Schema & Structured Data", desc: "JSON-LD structured data for Organization, LocalBusiness, Service, and BreadcrumbList." },
     ],
     faqs: [
       {
         q: "How long does SEO take to show ranking results?",
-        a: "Most local businesses in Mumbai and Navi Mumbai see measurable ranking and traffic improvements within 3–4 months, as demonstrated by MilquuFresh.",
+        a: "Most sites see early movement in 3–6 months and stronger results in 6–12 months. Competition and your starting point affect both.",
       },
       {
         q: "Do you optimize for AI search engines like ChatGPT and Gemini too?",
         a: "Yes. We structure clear entity data, FAQs, and authoritative service/location pages so your brand is discoverable on Google as well as AI assistants.",
+      },
+      {
+        q: "What is included in a Divo technical SEO audit?",
+        a: "We audit crawlability, broken links, metadata lengths, Core Web Vitals (LCP/CLS), canonicals, internal linking, and structured schema using Google Search Console, GA4, and Reigel.",
+      },
+      {
+        q: "How is local SEO different from national SEO?",
+        a: "Local SEO focuses on Google Business Profile, regional intent ('near me', Mumbai, Navi Mumbai), and local proof, whereas national SEO targets broader category and comparison terms across India.",
+      },
+      {
+        q: "Can you fix SEO on an existing WordPress, Shopify, or React website?",
+        a: "Yes—we audit existing sites, resolve indexability and speed bottlenecks, rewrite thin pages, and track every improvement in Search Console.",
       },
     ],
   },
@@ -71,12 +95,24 @@ const SERVICE_DETAILS = {
     ],
     faqs: [
       {
+        q: "How do you measure ROI for Google Ads?",
+        a: "We track conversion-based metrics—qualified WhatsApp inquiries, phone calls, and form submissions—not just raw clicks or impressions.",
+      },
+      {
+        q: "How is Divo different from national agencies?",
+        a: "We provide hyper-local Mumbai and Navi Mumbai market insights, custom conversion landing pages, and dedicated account management without bloated agency retainers.",
+      },
+      {
         q: "How soon can Google Ads start generating leads?",
         a: "Once your campaign and landing page go live, qualified search clicks and WhatsApp/phone inquiries typically start arriving within the first 48–72 hours.",
       },
       {
         q: "Do you manage both the ad spend strategy and landing pages?",
         a: "Yes—we design and optimize the landing pages as well so your Quality Score stays high and cost-per-lead stays low.",
+      },
+      {
+        q: "What monthly ad budget do small and mid-sized businesses need?",
+        a: "Local service businesses typically start with ₹10,000–₹25,000/month in ad spend and scale up once cost-per-lead is proven.",
       },
     ],
   },
@@ -103,6 +139,18 @@ const SERVICE_DETAILS = {
         q: "Do you handle both organic content and paid Meta Ads?",
         a: "Yes, we create your visual content calendar and run targeted Meta Ads and website retargeting campaigns.",
       },
+      {
+        q: "How do you connect social media to actual website leads?",
+        a: "We pair reels and creatives with clear WhatsApp CTAs, Meta Pixel tracking, and fast mobile landing pages so engagement converts into inquiries.",
+      },
+      {
+        q: "How many posts or reels are included each month?",
+        a: "Retainers are customized to your goals, typically combining weekly reels, carousels, and active retargeting campaigns.",
+      },
+      {
+        q: "Can social media help B2B companies in Mumbai and India?",
+        a: "Yes—LinkedIn positioning and retargeting help B2B founders, exporters, and SaaS teams stay visible to decision-makers.",
+      },
     ],
   },
   "branding-design": {
@@ -128,6 +176,18 @@ const SERVICE_DETAILS = {
         q: "Can you redesign an existing brand and website together?",
         a: "Yes, most clients pair a visual brand refresh with a new Next.js website so the entire customer experience feels unified.",
       },
+      {
+        q: "Do you design product packaging for D2C and export brands?",
+        a: "Yes—we design print-ready labels, bottles, and packaging alongside digital storefronts, as seen in our work for MilquuFresh and Aiva Enterprises.",
+      },
+      {
+        q: "How many logo concepts and revisions do you provide?",
+        a: "We present distinct visual directions grounded in your market, followed by iterative refinements until the final mark is launch-ready.",
+      },
+      {
+        q: "How long does a complete brand identity project take?",
+        a: "Most logo and visual identity systems are completed in 1–2 weeks before moving into website design and development.",
+      },
     ],
   },
   "content-marketing": {
@@ -152,6 +212,55 @@ const SERVICE_DETAILS = {
       {
         q: "Do you write website copy as well as blog articles?",
         a: "Yes—we write conversion copy for landing pages, service pages, and ongoing SEO blog articles.",
+      },
+      {
+        q: "How do you choose which topics to write about?",
+        a: "We analyze Google Search Console queries, competitor topic gaps, and real customer pricing/how-to questions so every article targets real search intent.",
+      },
+      {
+        q: "Does content marketing help with AI assistant visibility?",
+        a: "Yes—clear, factual guides with structured headings and verifiable proof help ChatGPT, Gemini, and Perplexity cite your brand accurately.",
+      },
+      {
+        q: "How long should an SEO guide or service page be?",
+        a: "Depth matters more than word count alone, but thorough guides and service pages typically cover 500–1,000+ words answering every key buyer question.",
+      },
+    ],
+  },
+  "performance-marketing": {
+    title: "Performance Marketing",
+    eyebrow: "ROI & Full-Funnel Growth",
+    headline: "Outcome-focused performance marketing built for measurable leads and sales.",
+    description:
+      "We combine Google Ads, Meta retargeting, high-converting landing pages, and GA4 conversion tracking so every marketing rupee is tied to real inquiries and revenue.",
+    whyDivo:
+      "Most agencies report clicks and impressions while hiding cost-per-lead. At Divo, performance marketing means engineering the entire funnel: fast Next.js landing pages, high-intent search and social ads, and strict GA4 + WhatsApp conversion tracking. Whether you want local leads in Mumbai and Navi Mumbai or Pan-India e-commerce sales like BrandKettle and Beupros, we optimize weekly for real ROI.",
+    deliverables: [
+      { title: "Full-Funnel Google & Meta Ads", desc: "Capture active search demand on Google and retarget high-intent visitors on Instagram and Facebook." },
+      { title: "Custom Conversion Landing Pages", desc: "Dedicated high-speed pages engineered to maximize Quality Score and WhatsApp/call conversion rates." },
+      { title: "GA4 & Attribution Tracking", desc: "Track every call, WhatsApp click, and quote estimate back to the exact campaign and keyword." },
+      { title: "Weekly Creative & Bid Optimization", desc: "Continuous A/B testing of ad copy, hooks, negative keywords, and landing page CTAs." },
+    ],
+    faqs: [
+      {
+        q: "What is performance marketing and how does it differ from regular digital marketing?",
+        a: "Performance marketing focuses strictly on measurable actions—leads, calls, bookings, and sales—rather than vanity metrics like likes or raw impressions.",
+      },
+      {
+        q: "How do you measure ROI across Google Ads and Meta Ads?",
+        a: "We configure GA4 conversion events for WhatsApp taps, phone calls, and quote submissions so you see your exact cost per lead and return on ad spend.",
+      },
+      {
+        q: "Do you build the landing pages as part of performance marketing?",
+        a: "Yes—we design and ship dedicated fast-loading Next.js landing pages tailored to each ad group so paid traffic converts cleanly.",
+      },
+      {
+        q: "How quickly can a performance marketing campaign launch?",
+        a: "Campaigns and tracking typically go live within 5–7 days, with initial lead data arriving within the first week.",
+      },
+      {
+        q: "How is Divo different from national performance marketing agencies?",
+        a: "You get direct access to the engineers and strategists running your funnel, transparent pricing, and deep Mumbai & Navi Mumbai market understanding.",
       },
     ],
   },

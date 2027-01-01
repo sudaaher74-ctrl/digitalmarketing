@@ -107,4 +107,85 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "website-designer-charges-in-mumbai",
+    title: "Website Designer Charges in Mumbai & Navi Mumbai (2027 Breakdown)",
+    category: "Pricing Guide",
+    readTime: "5 min read",
+    date: "2027-01-01",
+    excerpt:
+      "A clear, honest guide to website designer charges in Mumbai and Navi Mumbai—covering business sites, e-commerce platforms, custom SaaS, and ongoing running costs.",
+    sections: [
+      {
+        heading: "How much does a website designer charge in Mumbai?",
+        body: "Website designer charges in Mumbai and Navi Mumbai vary widely depending on whether you hire a freelancer using a basic template or an engineering-led agency building a fast, SEO-ready custom site. At Divo, custom business websites start at ₹15,000–₹35,000, Website + Local SEO bundles range from ₹28,000–₹60,000, and custom E-Commerce or SaaS platforms start at ₹40,000–₹95,000+.",
+      },
+      {
+        heading: "What factors change the cost of a website?",
+        body: "The four biggest cost drivers are: (1) Number of unique page templates and custom UI components, (2) E-commerce or B2B features like wholesale trade accounts, GST billing, and payment gateways, (3) Technical SEO foundations including schema markup, XML sitemaps, and local landing pages, and (4) Custom admin dashboards or API integrations.",
+      },
+      {
+        heading: "Are domain, hosting, and SEO included in the build price?",
+        body: "Standard website builds include mobile responsiveness, on-page SEO setup, and GA4 analytics. Third-party domain renewals (₹900–₹1,500/year) and paid ad spend are billed directly to your accounts, while static/Next.js hosting on Vercel keeps monthly server costs minimal until high traffic scales.",
+      },
+      {
+        heading: "How do I avoid overpaying for a slow website?",
+        body: "Before hiring any agency in Mumbai, test their own live portfolio sites on mobile, check whether they include real Search Console and GA4 tracking, and ask if you own 100% of your code and domain.",
+      },
+    ],
+  },
+  {
+    slug: "mumbai-digital-marketing-guide-divo-vs-national-agencies",
+    title: "Mumbai Digital Marketing Guide: Divo vs. National Agencies",
+    category: "Comparison Guide",
+    readTime: "5 min read",
+    date: "2027-01-01",
+    excerpt:
+      "Should Mumbai and Navi Mumbai businesses hire a large national agency or a focused performance-first team like Divo? Here is an honest comparison.",
+    sections: [
+      {
+        heading: "How do large national agencies differ from Divo?",
+        body: "Large national agencies often charge high monthly retainers for junior account managers, separate website engineering from SEO teams, and publish broad national content that overlooks local Mumbai and Navi Mumbai buyer intent. Divo combines Next.js web engineering, technical SEO, and Google/Meta Ads under one focused team.",
+      },
+      {
+        heading: "Why does hyper-local Mumbai & Navi Mumbai context matter?",
+        body: "Buyers searching in Vashi, Nerul, Kharghar, New Panvel, Bandra, or Andheri look for fast mobile answers, transparent INR pricing, and one-tap WhatsApp or phone contact. Our work for Drona Archery Academy across 7+ Navi Mumbai nodes and MilquuFresh in Navi Mumbai proves how local specificity outperforms generic campaigns.",
+      },
+      {
+        heading: "When is a smaller, engineering-led agency the better fit?",
+        body: "If you want fast turnaround (2–3 weeks for websites), direct access to the developers and strategists building your funnel, and transparent conversion tracking without bloated retainers, a performance-first local partner delivers higher ROI.",
+      },
+    ],
+  },
+  {
+    slug: "digital-marketing-glossary-and-myths-debunked",
+    title: "Digital Marketing Glossary & Common Myths Debunked",
+    category: "SEO & Growth Basics",
+    readTime: "6 min read",
+    date: "2027-01-01",
+    excerpt:
+      "Plain-English answers to 6 common digital marketing questions—covering SEO timelines, Core Web Vitals, LocalBusiness schema, ROAS, and AI search visibility.",
+    sections: [
+      {
+        heading: "Myth 1: Does SEO guarantee #1 rankings in 30 days?",
+        body: "No legitimate agency can guarantee a #1 Google ranking in 30 days. Most websites see early movement in 3–6 months and stronger, compounding results in 6–12 months depending on competition and domain history.",
+      },
+      {
+        heading: "Myth 2: Are more pages always better for SEO?",
+        body: "No. Publishing dozens of thin or duplicate city pages risks doorway-page filters. Fewer, proof-backed pages with real case studies, pricing, and clear answers rank much more reliably.",
+      },
+      {
+        heading: "What is LocalBusiness & Structured Data Schema?",
+        body: "JSON-LD structured data tells Google and AI assistants exactly who you are, what services you offer, where you operate, and how to contact you—improving entity recognition across Search.",
+      },
+      {
+        heading: "What are Core Web Vitals (LCP and CLS)?",
+        body: "Largest Contentful Paint (LCP) measures how fast your main content loads, while Cumulative Layout Shift (CLS) measures visual stability. Fast mobile Core Web Vitals improve both SEO and ad conversion rates.",
+      },
+      {
+        heading: "What is AI Search Visibility (GEO)?",
+        body: "Generative Engine Optimization (GEO) ensures your brand is accurately cited by AI assistants like ChatGPT, Gemini, Claude, and Perplexity through clear factual copy, structured data, and external authority.",
+      },
+    ],
+  },
 ];

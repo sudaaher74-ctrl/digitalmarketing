@@ -11,9 +11,10 @@ const SERVICE_SLUGS = [
   "social-media-marketing",
   "branding-design",
   "content-marketing",
+  "performance-marketing",
 ];
 
-const SITE_UPDATED = "2026-12-30";
+const SITE_UPDATED = "2027-01-01";
 
 export default function Sitemap() {
   return [

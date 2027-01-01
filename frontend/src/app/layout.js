@@ -75,7 +75,7 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "ProfessionalService"],
+        "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
         name: "Divo",
         url: SITE_CONFIG.url,
         logo: `${SITE_CONFIG.url}/divo-logo.jpg`,
