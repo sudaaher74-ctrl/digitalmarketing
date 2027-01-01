@@ -30,6 +30,7 @@ const columns = [
   {
     title: "Connect",
     links: [
+      { label: "Reigel AI SEO", href: "https://reigel.in", external: true },
       { label: "Interior Designers", href: "/industries/interior-designers" },
       { label: "B2B E-Commerce", href: "/industries/b2b-ecommerce" },
       { label: "Academies & Coaching", href: "/industries/academies-coaching" },
