@@ -193,6 +193,31 @@ export default async function IndustryPage({ params }) {
 
         <QuoteEstimator />
 
+        {ind.relatedServices && ind.relatedServices.length > 0 && (
+          <div className="mb-14 rounded-2xl bg-blue-50/60 border border-blue-100 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-1">
+                Recommended Services
+              </div>
+              <p className="text-sm text-slate-600">
+                Explore how Divo pairs visual identity and conversion engineering for D2C brands.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {ind.relatedServices.map((rs) => (
+                <Link
+                  key={rs.href}
+                  href={rs.href}
+                  className="px-4 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#0F172A] hover:border-[#2563EB] hover:text-[#2563EB] transition-colors"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {rs.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="mb-14">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-5" style={{ fontFamily: "var(--font-heading)" }}>
             Frequently Asked Questions

@@ -110,6 +110,25 @@ export default async function BlogPostPage({ params }) {
           ))}
         </div>
 
+        {post.relatedLinks && post.relatedLinks.length > 0 && (
+          <div className="mt-10 pt-8 border-t border-slate-200/80">
+            <div className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3" style={{ fontFamily: "var(--font-heading)" }}>
+              Explore Related Divo Services
+            </div>
+            <div className="flex flex-wrap gap-3">
+              {post.relatedLinks.map((rl) => (
+                <Link
+                  key={rl.href}
+                  href={rl.href}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-blue-50 text-[#2563EB] text-sm font-semibold hover:bg-blue-100 transition-colors"
+                >
+                  {rl.label} →
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="mt-14 rounded-3xl bg-[#F8FAFC] border border-slate-200/80 p-7 sm:p-9 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-xl font-bold text-[#0F172A] mb-1" style={{ fontFamily: "var(--font-heading)" }}>

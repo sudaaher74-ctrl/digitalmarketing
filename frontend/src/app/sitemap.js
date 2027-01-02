@@ -14,7 +14,7 @@ const SERVICE_SLUGS = [
   "performance-marketing",
 ];
 
-const SITE_UPDATED = "2027-01-01";
+const SITE_UPDATED = "2027-01-02";
 
 export default function Sitemap() {
   return [

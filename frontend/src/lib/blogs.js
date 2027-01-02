@@ -33,6 +33,7 @@ export const BLOG_POSTS = [
   {
     slug: "website-development-cost-navi-mumbai",
     title: "Website Development Cost in Navi Mumbai & Mumbai (2026 Guide)",
+    metaDescription: "Website development cost in Navi Mumbai & Mumbai: business sites from ₹15,000, SEO bundles, e-commerce pricing, and running costs.",
     category: "Pricing & Strategy",
     readTime: "4 min read",
     date: "2026-12-15",
@@ -60,6 +61,7 @@ export const BLOG_POSTS = [
   {
     slug: "drona-archery-academy-navi-mumbai-seo-case-study",
     title: "How Drona Archery Academy Generates Leads Across Navi Mumbai",
+    metaDescription: "How Drona Archery Academy in New Panvel captures student leads across Panvel, Kharghar, Belapur, Seawoods, Nerul, and Vashi.",
     category: "Lead Generation",
     readTime: "4 min read",
     date: "2026-12-12",
@@ -110,6 +112,7 @@ export const BLOG_POSTS = [
   {
     slug: "website-designer-charges-in-mumbai",
     title: "Website Designer Charges in Mumbai & Navi Mumbai (2027 Breakdown)",
+    metaTitle: "Website Designer Charges in Mumbai | Divo",
     category: "Pricing Guide",
     readTime: "5 min read",
     date: "2027-01-01",
@@ -137,6 +140,10 @@ export const BLOG_POSTS = [
   {
     slug: "mumbai-digital-marketing-guide-divo-vs-national-agencies",
     title: "Mumbai Digital Marketing Guide: Divo vs. National Agencies",
+    relatedLinks: [
+      { label: "Social Media Marketing", href: "/services/social-media-marketing" },
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+    ],
     category: "Comparison Guide",
     readTime: "5 min read",
     date: "2027-01-01",
@@ -160,6 +167,10 @@ export const BLOG_POSTS = [
   {
     slug: "digital-marketing-glossary-and-myths-debunked",
     title: "Digital Marketing Glossary & Common Myths Debunked",
+    relatedLinks: [
+      { label: "Social Media Marketing", href: "/services/social-media-marketing" },
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+    ],
     category: "SEO & Growth Basics",
     readTime: "6 min read",
     date: "2027-01-01",

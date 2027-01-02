@@ -45,7 +45,7 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
   {
     slug: "digital-marketing-agency-navi-mumbai",
     keyword: "Marketing Agency in Navi Mumbai",
-    metaTitle: "Digital Marketing Agency in Navi Mumbai | ROI & Leads | Divo",
+    metaTitle: "Digital Marketing Agency in Navi Mumbai | Divo",
     metaDescription:
       "Result-driven digital marketing agency in Navi Mumbai. Divo grows local brands with SEO, Google Ads, Meta Ads & high-converting websites.",
     eyebrow: "Navi Mumbai • Marketing Agency",
@@ -54,7 +54,48 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
       "We help businesses across Navi Mumbai turn online attention into measurable WhatsApp inquiries, phone calls, and sales. Instead of vanity impressions, Divo pairs high-converting websites with targeted SEO, Google Ads, and Meta retargeting.",
     whySectionTitle: "Full-funnel marketing built for Navi Mumbai's competitive market",
     whyCopy:
-      "Whether you run a clinic in Vashi, a coaching academy in New Panvel, an interior studio in Kharghar, or a D2C delivery brand across Navi Mumbai, your customers search Google and Instagram before they call. We align your website messaging, local SEO, and paid ad campaigns so every rupee works harder—proven by Drona Archery Academy's consistent leads across 7+ Navi Mumbai nodes and BrandKettle's +150% online sales growth.",
+      "Whether you run a clinic in Vashi, a coaching academy in New Panvel, an interior studio in Kharghar, or a D2C delivery brand across Navi Mumbai, your customers search Google and Instagram before they call. We align your website messaging, local SEO, and paid ad campaigns so every rupee works harder—proven by Drona Archery Academy's consistent leads across 7+ Navi Mumbai nodes and MilquuFresh's local growth in Navi Mumbai.",
+    howItWorksTitle: "How it works in Navi Mumbai",
+    howItWorksIntro:
+      "Navi Mumbai buyers rarely search generically—they search by node (Vashi, Nerul, Kharghar, CBD Belapur, Seawoods, Panvel, New Panvel, Ulwe, or Airoli) and expect fast mobile answers with instant WhatsApp or phone contact. Here is how we run campaigns locally:",
+    howItWorksSteps: [
+      {
+        step: "01",
+        title: "Local Market & Node Audit",
+        desc: "We audit your current website speed, Google Business Profile, and local search demand across Navi Mumbai nodes to identify where high-intent inquiries are being lost.",
+      },
+      {
+        step: "02",
+        title: "Fast Conversion Pages & Tracking",
+        desc: "Before spending on ads, we fix or build fast mobile landing pages with clear INR pricing cues, real proof, and GA4 tracking on every WhatsApp click, call tap, and form submission.",
+      },
+      {
+        step: "03",
+        title: "Targeted Search, Local SEO & Meta Funnels",
+        desc: "We launch Google Search campaigns for immediate leads (typically within 48–72 hours) while building technical and local SEO that compounds organic traffic over 3–6 months and stronger results in 6–12 months.",
+      },
+      {
+        step: "04",
+        title: "Weekly Optimization & Transparent Reporting",
+        desc: "You get direct access to our team on +91 87670 67884 (Mon–Sat, 10:00 AM – 7:00 PM IST) and monthly reports tied to real leads and Search Console data—not vanity impressions.",
+      },
+    ],
+    projectBreakdown: {
+      client: "Drona Archery Academy (New Panvel, Navi Mumbai)",
+      problem:
+        "Parents and students across Navi Mumbai were searching for archery coaching near their commute, but Drona Archery Academy lacked a conversion-ready website and local node visibility outside immediate word-of-mouth.",
+      whatWeDid:
+        "We designed and built a mobile-first academy website showcasing Olympic recurve and compound training, coaching credentials, and one-tap WhatsApp/call booking, then structured local SEO targeting New Panvel, Panvel, Kharghar, Belapur, Seawoods, Nerul, and Vashi.",
+      whatChanged:
+        "The academy now captures steady student inquiries across 7+ Navi Mumbai nodes directly from local Google searches and mobile visitors.",
+      href: "/projects/drona-archery",
+    },
+    showReviews: true,
+    relatedServices: [
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+      { label: "Google Ads Management", href: "/services/google-ads" },
+      { label: "Social Media Marketing", href: "/services/social-media-marketing" },
+    ],
     deliverables: [
       { title: "Google Search & Lead Ads", desc: "High-intent search campaigns targeting buyers actively looking for your service in Navi Mumbai." },
       { title: "Local & Technical SEO", desc: "Rank organically across Vashi, Nerul, Kharghar, Belapur, and Panvel without paying for every click." },
@@ -88,16 +129,56 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
   {
     slug: "seo-agency-navi-mumbai",
     keyword: "SEO Agency in Navi Mumbai",
-    metaTitle: "SEO Agency in Navi Mumbai | Local & Technical SEO | Divo",
+    metaTitle: "SEO Company in Navi Mumbai | Divo",
     metaDescription:
-      "Local & technical SEO agency in Navi Mumbai. Backed by our in-house Reigel SEO platform, helping businesses across Vashi, Nerul, Kharghar & Panvel grow.",
+      "Local & technical SEO company in Navi Mumbai. Backed by our in-house Reigel SEO platform, helping businesses across Vashi, Nerul, Kharghar & Panvel grow.",
     eyebrow: "Navi Mumbai • SEO Agency",
     h1: "SEO agency in Navi Mumbai for local businesses.",
     intro:
-      "Help local customers find your business on Google Search and Google Maps. Divo is a technical and local SEO agency in Navi Mumbai powered by our in-house Reigel SEO platform.",
+      "Help local customers find your business on Google Search and Google Maps. Divo is a technical and local SEO company in Navi Mumbai powered by our in-house Reigel SEO platform.",
     whySectionTitle: "Technical & local SEO built for Navi Mumbai—powered by Reigel",
     whyCopy:
       "We don't guess what Google wants—we audit, fix, and verify every change using Google Search Console, GA4, and Reigel (our in-house SEO platform with 15,000+ Google clicks). Most sites see early movement in 3–6 months and stronger results in 6–12 months depending on competition and starting point.",
+    howItWorksTitle: "How it works in Navi Mumbai",
+    howItWorksIntro:
+      "Ranking a local service, clinic, academy, or D2C delivery brand in Navi Mumbai requires clean technical foundations paired with genuine local proof across nodes like Vashi, Nerul, Kharghar, CBD Belapur, Seawoods, and Panvel.",
+    howItWorksSteps: [
+      {
+        step: "01",
+        title: "Full Reigel Crawl & Search Console Audit",
+        desc: "We crawl every URL with Reigel to uncover broken links, slow Core Web Vitals, duplicate metadata, and indexability gaps, then benchmark current impressions in Google Search Console.",
+      },
+      {
+        step: "02",
+        title: "Local Intent & Service Page Architecture",
+        desc: "Instead of creating thin doorway pages, we build focused, proof-backed service and local pages that answer real Navi Mumbai buyer questions around pricing, timelines, and delivery areas.",
+      },
+      {
+        step: "03",
+        title: "Schema Markup, Internal Links & Google Maps",
+        desc: "We implement accurate LocalBusiness and Service JSON-LD, connect related guides and case studies with descriptive internal links, and optimize Google Business Profile signals.",
+      },
+      {
+        step: "04",
+        title: "Monthly Verification & Lead Tracking",
+        desc: "Every month we review organic clicks, ranking shifts, and WhatsApp/phone conversions in GA4—with direct support on +91 87670 67884 (Mon–Sat, 10:00 AM – 7:00 PM IST).",
+      },
+    ],
+    projectBreakdown: {
+      client: "MilquuFresh (Navi Mumbai)",
+      problem:
+        "MilquuFresh was launching a fresh milk subscription and daily delivery service in Navi Mumbai with zero organic search presence and strong competition from established grocery apps.",
+      whatWeDid:
+        "Divo built a mobile-first subscription platform with wallet, inventory, and delivery workflows, then executed technical and local SEO using our in-house Reigel platform—targeting Navi Mumbai local search intent with clean metadata and fast Core Web Vitals.",
+      whatChanged:
+        "MilquuFresh built active local search visibility across Navi Mumbai within 4 months alongside an active daily customer subscription platform.",
+      href: "/projects/milquu-fresh",
+    },
+    showReviews: true,
+    relatedServices: [
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+      { label: "Web Development", href: "/services/web-development" },
+    ],
     deliverables: [
       { title: "Technical SEO & Core Web Vitals", desc: "Fix crawl errors, slow LCP, missing metadata, broken links, and mobile usability issues." },
       { title: "Local Navi Mumbai Landing Pages", desc: "Focused service and proof-backed pages for customers across Navi Mumbai." },
@@ -132,6 +213,10 @@ export const NAVI_MUMBAI_INTENT_PAGES = [
   {
     slug: "google-ads-agency-navi-mumbai",
     keyword: "Google Ads Agency in Navi Mumbai",
+    relatedServices: [
+      { label: "Google Ads Management", href: "/services/google-ads" },
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+    ],
     metaTitle: "Google Ads Agency in Navi Mumbai | PPC & Lead Gen | Divo",
     metaDescription:
       "ROI-focused Google Ads agency in Navi Mumbai. Capture high-intent local leads across Vashi, Kharghar, Nerul & Panvel with tracked PPC campaigns.",

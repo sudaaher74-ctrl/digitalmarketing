@@ -156,6 +156,7 @@ export const CASE_STUDIES = [
 {
   "title": "ArcherX AI",
   "slug": "archerx-ai",
+  "metaDescription": "ArcherX AI is a mobile archery journal built by Divo with interactive target plotting, voice scoring, and session analytics.",
   "category": "App Development",
   "projectType": "app",
   "challenge": "Give archers and coaches a practical way to record arrow scores and target positions, review practice consistency, and share round-by-round progress.",
@@ -284,6 +285,7 @@ export const CASE_STUDIES = [
 {
   "title": "Sankalp",
   "slug": "sankalp",
+  "metaDescription": "Sankalp is an all-in-one lifestyle app built by Divo for calorie tracking, workout logs, personal finance, and daily routines.",
   "category": "App Development",
   "projectType": "app",
   "challenge": "Make it easier to stay consistent with nutrition, fitness, personal finances, and everyday routines without switching between separate trackers.",
@@ -390,6 +392,7 @@ export const CASE_STUDIES = [
   {
   "title": "Brandkettle Buildspaces",
   "slug": "brandkettle-buildspaces",
+  "metaDescription": "Custom BOQ and quotation software built by Divo for commercial interiors and facades, with CAD takeoff and multi-city pricing.",
   "category": "Software Development",
   "projectType": "software",
   "challenge": "Bring architectural measurements, material and labour rates, project costing, and client quotations into one workspace for Indian commercial interiors and facades.",
@@ -551,26 +554,30 @@ export const CASE_STUDIES = [
     slug: "beupros",
     metaDescription: "Beupros is a B2B salon marketplace built by Divo, with 4,200+ products, verified trade accounts, GST support and SEO-ready categories.",
     category: "B2B Beauty & E-Commerce",
-    challenge: "Build a high-trust wholesale B2B e-commerce marketplace for professional salons across India with 4,200+ SKUs and verified trade pricing.",
+    challenge: "Professional salons across India needed a single wholesale B2B marketplace where verified stylists could browse 4,200+ genuine salon consumables, compare trade pricing, and claim GST input credit without juggling fragmented distributors.",
     solution: "Engineered a fast, conversion-focused B2B salon trade platform featuring multi-department discovery, verified trade account onboarding, GST input credit flows, and SEO-ready catalog architecture.",
-    result: "Positioned Beupros as India's premier salon trade marketplace with seamless wholesale ordering and Pan-India B2B reach.",
+    result: "Launched Beupros as a Pan-India B2B salon trade marketplace with 4,200+ structured SKUs, verified trade pricing, and search-ready category architecture.",
     services: ["B2B Marketplace", "E-Commerce", "UI/UX Design", "Technical SEO"],
     metrics: [{ v: "4,200+", l: "Salon SKUs" }, { v: "Pan-India", l: "B2B Trade" }],
     color: "#EC4899",
     link: "https://www.beupros.com",
     details: [
       {
-        title: "Project Overview",
-        content: "Beupros (beupros.com) is India's premier B2B wholesale beauty & salon trade marketplace built for professional salons, stylists, and beauty pros. The platform showcases 4,200+ authentic salon consumables, hair color, backbar supplies, and professional tools with verified wholesale pricing, direct warehouse fulfillment, and GST input credit support."
+        title: "The Problem We Solved",
+        content: "Salon owners and independent stylists across India often source hair color, backbar consumables, and styling tools from multiple regional wholesalers with inconsistent pricing, unclear authenticity, and no unified GST invoicing. Beupros needed a fast, trustworthy B2B storefront that felt modern on mobile while supporting bulk trade workflows."
       },
       {
-        title: "Key Platform Capabilities",
+        title: "What Divo Built & Delivered",
         items: [
-          { label: "4,200+ SKU Wholesale Catalog", desc: "Structured multi-department browsing across Hair Color, Hair Care, Skin & Body, Tools & Dryers, Backbar Cans, Nails & Spa, and Hot Deals." },
-          { label: "Verified Pro Trade Accounts", desc: "Dedicated trade account application and wholesale pricing tiers exclusively for salon professionals." },
-          { label: "GST & B2B Checkout Flows", desc: "Built-in GST input credit support, free shipping thresholds, and streamlined bulk ordering." },
-          { label: "SEO & Brand Positioning", desc: "Fast-loading product and category pages structured for national Pan-India B2B search discovery." },
+          { label: "4,200+ SKU Wholesale Catalog", desc: "Structured multi-department browsing across Hair Color, Hair Care, Skin & Body, Tools & Dryers, Backbar Cans, Nails & Spa, and Hot Deals with clean URLs and fast category filters." },
+          { label: "Verified Pro Trade Accounts", desc: "Dedicated trade account application and wholesale pricing tiers exclusively for verified salon professionals and academy buyers." },
+          { label: "GST & B2B Checkout Flows", desc: "Built-in GST input credit support, minimum order and free shipping thresholds, and streamlined repeat ordering for salon managers." },
+          { label: "Technical SEO & Brand Positioning", desc: "Fast-loading product and category pages with clean metadata and schema structured for Pan-India B2B search discovery." },
         ]
+      },
+      {
+        title: "What Changed & Commercial Scope",
+        content: "Beupros now operates at beupros.com as a unified Pan-India B2B salon marketplace covering 4,200+ products with direct warehouse fulfillment and verified trade onboarding. Looking to build a similar B2B e-commerce or marketplace platform? Custom B2B e-commerce builds at Divo start from ₹45,000 depending on catalog size, trade account workflows, and ERP/GST integrations — call or WhatsApp +91 87670 67884 (Mon–Sat, 10:00 AM – 7:00 PM IST) for a tailored quote."
       }
     ]
   },

@@ -89,14 +89,22 @@ export default function BlogIndexPage() {
               Message us on WhatsApp for a free website &amp; SEO audit.
             </p>
           </div>
-          <a
-            href={SITE_CONFIG.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#2563EB] font-semibold text-sm hover:bg-white/90 transition-colors shrink-0"
-          >
-            Get Free Audit ↗
-          </a>
+          <div className="flex flex-wrap gap-3 shrink-0">
+            <Link
+              href="/services/seo-optimization"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/15 text-white font-semibold text-sm hover:bg-white/25 transition-colors"
+            >
+              SEO Optimization →
+            </Link>
+            <a
+              href={SITE_CONFIG.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#2563EB] font-semibold text-sm hover:bg-white/90 transition-colors"
+            >
+              Get Free Audit ↗
+            </a>
+          </div>
         </div>
       </div>
     </div>

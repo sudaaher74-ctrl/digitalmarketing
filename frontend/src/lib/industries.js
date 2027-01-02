@@ -150,6 +150,10 @@ export const INDUSTRIES = [
         a: "Yes—we design your visual identity, website UI/UX, and SEO/marketing campaigns together.",
       },
     ],
+    relatedServices: [
+      { label: "Branding", href: "/services/branding-design" },
+      { label: "Website Development", href: "/services/web-development" },
+    ],
   },
   {
     slug: "exporters-manufacturing",

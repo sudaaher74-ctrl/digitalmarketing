@@ -4,7 +4,7 @@ import Link from "next/link";
 import QuoteEstimator from "@/components/ui/QuoteEstimator";
 import { NAVI_MUMBAI_INTENT_PAGES } from "@/lib/naviMumbaiPages";
 import { NAVI_MUMBAI_LOCATIONS } from "@/lib/locations";
-import { SITE_CONFIG } from "@/lib/constants";
+import { SITE_CONFIG, TESTIMONIALS } from "@/lib/constants";
 
 export const dynamicParams = false;
 
@@ -220,6 +220,125 @@ export default async function NaviMumbaiIntentPage({ params }) {
         </div>
 
         <QuoteEstimator />
+
+        {/* How It Works in Navi Mumbai */}
+        {page.howItWorksSteps && (
+          <div className="mb-14">
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-3"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {page.howItWorksTitle || "How it works in Navi Mumbai"}
+            </h2>
+            {page.howItWorksIntro && (
+              <p className="text-slate-600 text-base leading-relaxed mb-6 max-w-3xl">
+                {page.howItWorksIntro}
+              </p>
+            )}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {page.howItWorksSteps.map((s) => (
+                <div key={s.step} className="rounded-2xl bg-[#F8FAFC] border border-slate-200/80 p-6">
+                  <div className="text-xs font-bold text-[#2563EB] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+                    STEP {s.step}
+                  </div>
+                  <h3 className="text-lg font-bold text-[#0F172A] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+                    {s.title}
+                  </h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">{s.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Real Project Breakdown: Problem / What We Did / What Changed */}
+        {page.projectBreakdown && (
+          <div className="mb-14 rounded-3xl bg-[#F8FAFC] border border-slate-200/80 p-7 sm:p-9">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+              Real Project Breakdown
+            </div>
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {page.projectBreakdown.client}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-5">
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Problem</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{page.projectBreakdown.problem}</p>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-2">What We Did</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{page.projectBreakdown.whatWeDid}</p>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#10D95E] mb-2">What Changed</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{page.projectBreakdown.whatChanged}</p>
+              </div>
+            </div>
+            <Link
+              href={page.projectBreakdown.href}
+              className="text-sm font-semibold text-[#2563EB] hover:underline"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              View full project case study →
+            </Link>
+          </div>
+        )}
+
+        {/* Real Customer Reviews */}
+        {page.showReviews && (
+          <div className="mb-14">
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              What Clients Say About Working With Divo
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {TESTIMONIALS.map((t) => (
+                <div key={t.name} className="rounded-2xl bg-white border border-slate-200/80 p-6 shadow-xs flex flex-col justify-between">
+                  <p className="text-slate-600 text-sm leading-relaxed mb-4">
+                    &ldquo;{t.quote}&rdquo;
+                  </p>
+                  <div>
+                    <div className="font-bold text-sm text-[#0F172A]">{t.name}</div>
+                    <div className="text-xs text-slate-500">
+                      {t.role}, {t.company}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Related Core Service Links */}
+        {page.relatedServices && page.relatedServices.length > 0 && (
+          <div className="mb-14 rounded-2xl bg-blue-50/60 border border-blue-100 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-1">
+                Explore Our Core Service Pages
+              </div>
+              <p className="text-sm text-slate-600">
+                See detailed deliverables, pricing options, and project examples.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {page.relatedServices.map((rs) => (
+                <Link
+                  key={rs.href}
+                  href={rs.href}
+                  className="px-4 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#0F172A] hover:border-[#2563EB] hover:text-[#2563EB] transition-colors"
+                  style={{ fontFamily: "var(--font-heading)" }}
+                >
+                  {rs.label} →
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* FAQs */}
         <div className="mb-14">

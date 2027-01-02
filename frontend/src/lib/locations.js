@@ -20,6 +20,7 @@ export const MUMBAI_LOCATIONS = [
     fullArea: "Mumbai, Maharashtra",
     proofType: "local-dual",
     tagline: "Digital Marketing & Web Development Agency in Mumbai",
+    metaDescription: "Web development, SEO, and Google Ads agency in Mumbai. Divo builds fast Next.js websites and lead campaigns for growing businesses.",
     intro:
       "Based in Mumbai, Divo builds high-converting Next.js websites, SEO engines, and Google Ads campaigns for fast-growing businesses like OS Interior and Aiva Enterprises.",
     industries: "Interior Studios, B2B Exporters, D2C Brands, Healthcare & Startups",
@@ -35,6 +36,7 @@ export const PAN_INDIA_LOCATIONS = [
     fullArea: "Indore, Madhya Pradesh",
     proofType: "brandkettle",
     tagline: "Web Development & SEO Agency in Indore, Madhya Pradesh",
+    metaDescription: "Web development and SEO agency in Indore, Madhya Pradesh. Divo builds fast Next.js websites and search campaigns that scale Pan-India.",
     intro:
       "We help Indore and Madhya Pradesh businesses build fast digital platforms and rank on Google—backed by our work for BrandKettle, ranking in Indore and serving customers Pan-India.",
     industries: "Interior Design & Architecture, E-Commerce, Manufacturing & B2B Services",

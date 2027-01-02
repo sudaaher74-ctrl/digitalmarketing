@@ -59,6 +59,9 @@ export default function ProjectsPage() {
               <Link href="/locations/navi-mumbai" className="btn-outline !py-2.5 !px-5 !text-xs uppercase tracking-wider">
                 Navi Mumbai SEO
               </Link>
+              <Link href="/services/seo-optimization" className="btn-outline !py-2.5 !px-5 !text-xs uppercase tracking-wider">
+                SEO Optimization
+              </Link>
             </div>
           </div>
         </div>

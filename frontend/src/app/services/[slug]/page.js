@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 const SERVICE_DETAILS = {
   "web-development": {
     title: "Website Development",
-    metaDescription: "Fast, mobile-first websites and online stores built with Next.js and React for businesses in Mumbai and Navi Mumbai, tailored to your brand.",
+    metaDescription: "Fast, mobile-first Next.js websites and online stores built for businesses in Mumbai and Navi Mumbai. Tailored UX, SEO, and lead tracking.",
     eyebrow: "Custom Web Engineering",
     headline: "High-converting websites built for speed, SEO, and growth.",
     description:
@@ -44,12 +44,45 @@ const SERVICE_DETAILS = {
   },
   "seo-optimization": {
     title: "SEO Optimization",
+    metaTitle: "SEO Optimization | Divo",
     eyebrow: "Organic Search Growth",
     headline: "Rank higher on Google and capture high-intent organic traffic.",
     description:
       "We combine technical SEO audits, on-page optimization, local Mumbai & India search targeting, and structured schema markup to drive sustainable rankings.",
     whyDivo:
-      "Good SEO isn't guesswork—it is a measurable engineering and content system. Using our own Reigel AI SEO platform alongside Google Search Console and GA4, we fix crawl bottlenecks, optimize metadata, build local entity authority, and target commercial-intent keywords. That same system ranked MilquuFresh across Navi Mumbai within 4 months, drives steady leads for Drona Archery Academy across 7+ Navi Mumbai nodes, and scales BrandKettle Pan-India.",
+      "Good SEO isn't guesswork—it is a measurable engineering and content system. Using our own Reigel AI SEO platform alongside Google Search Console and GA4, we fix crawl bottlenecks, optimize metadata, build local entity authority, and target commercial-intent keywords. That same system ranked MilquuFresh across Navi Mumbai within 4 months, drives steady leads for Drona Archery Academy across 7+ Navi Mumbai nodes, and scales BrandKettle Pan-India. Most websites see early movement in 3–6 months and stronger, compounding results in 6–12 months depending on competition and starting point.",
+    optionsTitle: "SEO Service Options & Commercial Deliverables",
+    options: [
+      {
+        name: "Local SEO for Mumbai & Navi Mumbai",
+        price: "₹12,000 – ₹25,000 / month",
+        bestFor: "Clinics, coaching academies, interior studios, and local D2C services",
+        includes: "Google Business Profile optimization, local node landing pages (Vashi, Nerul, Kharghar, Panvel, Mumbai), LocalBusiness JSON-LD schema, and WhatsApp/call conversion tracking.",
+      },
+      {
+        name: "Technical SEO & Site Recovery Audit",
+        price: "₹15,000 – ₹30,000 one-time",
+        bestFor: "Existing Next.js, React, WordPress, or Shopify sites with indexing or speed drops",
+        includes: "Full Reigel crawl across every URL, Core Web Vitals (LCP/CLS) fixes, canonical & redirect cleanup, XML sitemap repair, and meta title/description optimization.",
+      },
+      {
+        name: "Pan-India & E-Commerce SEO",
+        price: "₹25,000 – ₹45,000+ / month",
+        bestFor: "B2B marketplaces, SaaS platforms, and multi-city brands across India",
+        includes: "Category & product architecture, commercial comparison guides, Search Console query gap expansion, and monthly verified progress reports.",
+      },
+    ],
+    projectBreakdown: {
+      client: "MilquuFresh (Navi Mumbai)",
+      problem:
+        "MilquuFresh launched a daily milk subscription and delivery service in Navi Mumbai with zero organic search visibility and stiff competition from large national delivery apps.",
+      whatWeDid:
+        "We engineered a fast, mobile-first web platform with subscription, wallet, and delivery workflows, then used our in-house Reigel SEO platform to structure Navi Mumbai search intent, clean metadata, and local schema.",
+      whatChanged:
+        "MilquuFresh achieved active local search rankings across Navi Mumbai within 4 months alongside an active daily customer subscription platform.",
+      href: "/projects/milquu-fresh",
+    },
+    contactBlock: true,
     deliverables: [
       { title: "Technical SEO Audits", desc: "Core Web Vitals, crawlability, sitemaps, canonicals, and clean URL structure." },
       { title: "On-Page & Keyword Strategy", desc: "Targeted headings, metadata, and search-intent content optimization." },
@@ -81,12 +114,45 @@ const SERVICE_DETAILS = {
   },
   "google-ads": {
     title: "Google Ads Management",
+    metaTitle: "Google Ads Management | Divo",
     eyebrow: "Performance Advertising",
     headline: "ROI-focused ad campaigns that turn clicks into qualified leads.",
     description:
       "We manage search, display, and conversion-focused Google Ads campaigns with tight keyword targeting, landing page alignment, and continuous A/B optimization.",
     whyDivo:
-      "Running ads without conversion-ready landing pages wastes budget. We align every Google Ads campaign with high-speed landing pages, exact-match commercial keywords ('best', 'near me', 'cost'), negative keyword filtering, and WhatsApp/phone conversion tracking. Whether you need immediate leads in Mumbai and Navi Mumbai or Pan-India e-commerce sales, every rupee is tracked against real inquiries.",
+      "Running ads without conversion-ready landing pages wastes budget. We align every Google Ads campaign with high-speed Next.js landing pages, exact-match commercial keywords ('best', 'near me', 'cost', 'agency'), aggressive negative keyword filtering, and WhatsApp/phone conversion tracking in GA4. Whether you are a startup in Mumbai validating demand or a Pan-India B2B brand scaling leads, every rupee is tracked against real inquiries rather than raw clicks.",
+    optionsTitle: "Google Ads Campaign Options & Deliverables",
+    options: [
+      {
+        name: "Local Search & Call/WhatsApp Lead Campaigns",
+        price: "Management from ₹10,000/mo + Ad Spend",
+        bestFor: "Mumbai & Navi Mumbai clinics, academies, interior studios, and local services",
+        includes: "Exact & phrase-match commercial keyword bidding, geo-radius targeting (Vashi, Nerul, Kharghar, Panvel, Mumbai), call extensions, and WhatsApp conversion tracking.",
+      },
+      {
+        name: "Startup Launch & Landing Page Funnel",
+        price: "₹25,000 – ₹45,000 setup + monthly tuning",
+        bestFor: "Startups in Mumbai and India testing new offers or validating cost-per-lead",
+        includes: "Dedicated fast-loading conversion landing page, A/B tested ad copy, negative keyword lists, and GA4 lead attribution.",
+      },
+      {
+        name: "Shopping, Display & Retargeting",
+        price: "Custom retainer based on SKU count & spend",
+        bestFor: "E-commerce stores and high-consideration B2B services",
+        includes: "Google Merchant Center feed optimization, remarketing audiences for website visitors, and weekly ROAS & CPA tuning.",
+      },
+    ],
+    projectBreakdown: {
+      client: "OS Interior (Mumbai & Navi Mumbai)",
+      problem:
+        "OS Interior needed a steady pipeline of residential and commercial interior design consultations rather than relying solely on offline referrals.",
+      whatWeDid:
+        "We rebuilt their portfolio experience for mobile speed and clear project proof, paired it with structured inquiry routes, and aligned search & lead funnels around high-intent design searches.",
+      whatChanged:
+        "OS Interior recorded +120% qualified leads and +90% consultation bookings with a mobile-ready portfolio that converts visitors into direct inquiries.",
+      href: "/projects/os-interior",
+    },
+    contactBlock: true,
     deliverables: [
       { title: "Search & Lead Campaigns", desc: "High-intent keyword bidding designed to lower cost-per-lead." },
       { title: "Landing Page Alignment", desc: "Dedicated conversion pages matched to ad copy for higher Quality Scores." },
@@ -114,10 +180,76 @@ const SERVICE_DETAILS = {
         q: "What monthly ad budget do small and mid-sized businesses need?",
         a: "Local service businesses typically start with ₹10,000–₹25,000/month in ad spend and scale up once cost-per-lead is proven.",
       },
+      {
+        q: "Which agencies offer Google Ads Management for startups in Mumbai?",
+        a: "Divo offers dedicated Google Ads Management for startups and growing businesses in Mumbai and Navi Mumbai. Unlike large agencies that separate ad buyers from developers, Divo builds fast Next.js landing pages, sets up GA4 + WhatsApp/call conversion tracking, and manages exact-match Search campaigns under one team—starting with transparent INR budgets and direct support on +91 87670 67884.",
+      },
     ],
   },
   "social-media-marketing": {
     title: "Social Media Marketing",
+    metaTitle: "Social Media Marketing | Divo",
+    eyebrow: "Brand Community & Reach",
+    headline: "Grow an engaged audience across Instagram, Facebook, and LinkedIn.",
+    description:
+      "We craft scroll-stopping visual content, reels, and targeted social campaigns that build brand authority and drive consistent inbound inquiries.",
+    whyDivo:
+      "Social media should do more than collect likes—it should build brand equity, earn trust, and drive qualified visitors to your website or WhatsApp. We combine crisp visual storytelling, short-form reels, carousels, and targeted Meta/LinkedIn retargeting so prospects who discover you organically or visit your website see your brand consistently. From D2C brands and academies in Navi Mumbai to B2B exporters across India, we connect social creative directly to measurable inquiries.",
+    optionsTitle: "Social Media Marketing Options & Deliverables",
+    options: [
+      {
+        name: "Organic Content & Reels Engine",
+        price: "₹15,000 – ₹30,000 / month",
+        bestFor: "Consumer brands, clinics, academies, and local Mumbai/Navi Mumbai businesses",
+        includes: "Monthly content calendar, short-form Reels scripts & edits, educational carousels, brand-consistent graphics, and profile optimization.",
+      },
+      {
+        name: "Paid Social & Website Retargeting (Meta Ads)",
+        price: "Management + direct Meta ad spend",
+        bestFor: "Businesses turning website traffic and reel viewers into WhatsApp leads or D2C orders",
+        includes: "Meta Pixel & Conversions API setup, lookalike and retargeting audiences, creative A/B testing, and lead-form or WhatsApp ad funnels.",
+      },
+      {
+        name: "LinkedIn B2B Authority & Demand",
+        price: "Custom monthly retainer",
+        bestFor: "B2B manufacturers, exporters, SaaS founders, and commercial service firms",
+        includes: "Founder & company page positioning, case-study carousels, and targeted B2B lead campaigns.",
+      },
+    ],
+    projectBreakdown: {
+      client: "Drona Archery Academy (New Panvel, Navi Mumbai)",
+      problem:
+        "Parents and students across Navi Mumbai wanted to see real training sessions, coaching credibility, and safety standards before booking an academy trial.",
+      whatWeDid:
+        "We paired a conversion-focused website with visual storytelling and local digital outreach highlighting Olympic recurve and compound training with instant WhatsApp inquiry routes.",
+      whatChanged:
+        "The academy now generates consistent student inquiries across Panvel, New Panvel, Kharghar, Belapur, Seawoods, Nerul, and Vashi.",
+      href: "/projects/drona-archery",
+    },
+    deepDiveTitle: "Social Media Marketing Strategy: Key Questions Answered",
+    deepDiveSections: [
+      {
+        q: "Why Are Effective Social Media Marketing Techniques Crucial for Brand Equity?",
+        a: "Brand equity is built through repeated, credible impressions over time. When buyers in Mumbai or across India research a business, they check Instagram and LinkedIn right after Google. Consistent visual identity, real client proof, and helpful educational posts signal legitimacy before a prospect ever taps WhatsApp—reducing price-only shopping and raising conversion rates across your paid and organic channels.",
+      },
+      {
+        q: "How Do You Design a Multi-Platform Social Media Marketing Strategy?",
+        a: "We assign each platform a clear job instead of copy-pasting identical posts everywhere: Instagram and Facebook handle visual discovery, Reels, local reach, and D2C/service retargeting; LinkedIn handles B2B credibility, founder insights, and commercial case studies; and your website acts as the conversion hub tracked with GA4 and Meta Pixel.",
+      },
+      {
+        q: "What Formats Drive the Highest Organic Social Media Engagement Today?",
+        a: "Short-form vertical Reels (15–45 seconds) with strong 3-second visual hooks drive discovery and non-follower reach, while saveable educational carousels (pricing breakdowns, checklists, before-and-after project walkthroughs) drive profile visits, shares, and DMs.",
+      },
+      {
+        q: "How Can Brands Leverage User-Generated Content and Micro-Influencer Collaborations?",
+        a: "Authentic customer clips, unboxing reels, student/client testimonials, and local Mumbai/Navi Mumbai micro-creators outperform overly polished studio ads because they feel relatable. We repurpose client-shot proof and creator collaborations into both organic posts and whitelisted Meta ad creatives.",
+      },
+      {
+        q: "How Do You Integrate Paid Social Campaigns with Organic Distribution?",
+        a: "Organic posts act as a live testing ground: topics, hooks, and Reels that earn high saves and shares organically are promoted with Meta Ads to cold local audiences and warm website visitors, keeping acquisition costs lower than running untested cold ads.",
+      },
+    ],
+    contactBlock: true,
     eyebrow: "Brand Community & Reach",
     headline: "Grow an engaged audience across Instagram, Facebook, and LinkedIn.",
     description:
@@ -151,10 +283,15 @@ const SERVICE_DETAILS = {
         q: "Can social media help B2B companies in Mumbai and India?",
         a: "Yes—LinkedIn positioning and retargeting help B2B founders, exporters, and SaaS teams stay visible to decision-makers.",
       },
+      {
+        q: "Which agencies handle Social Media Marketing for brands in Mumbai?",
+        a: "Divo handles Social Media Marketing for D2C, local service, and B2B brands in Mumbai and Navi Mumbai—combining Reels and carousel production, Meta Ads retargeting, LinkedIn positioning, and conversion-ready landing pages with direct support on +91 87670 67884.",
+      },
     ],
   },
   "branding-design": {
     title: "Branding & Design",
+    metaTitle: "Branding | Divo",
     eyebrow: "Visual Identity",
     headline: "Memorable brand identities that make you impossible to ignore.",
     description:
@@ -192,6 +329,10 @@ const SERVICE_DETAILS = {
   },
   "content-marketing": {
     title: "Content Marketing",
+    relatedLinks: [
+      { label: "Social Media Marketing", href: "/services/social-media-marketing" },
+      { label: "SEO Optimization", href: "/services/seo-optimization" },
+    ],
     eyebrow: "Authority & Organic Reach",
     headline: "Strategic content that educates, ranks, and converts.",
     description:
@@ -224,6 +365,10 @@ const SERVICE_DETAILS = {
       {
         q: "How long should an SEO guide or service page be?",
         a: "Depth matters more than word count alone, but thorough guides and service pages typically cover 500–1,000+ words answering every key buyer question.",
+      },
+      {
+        q: "Who provides Content Marketing services for businesses in Navi Mumbai?",
+        a: "Divo provides Content Marketing services for businesses in Navi Mumbai and Mumbai—writing conversion website copy, SEO-driven blog guides, local service pages, and case-study breakdowns backed by Search Console data and our in-house Reigel platform.",
       },
     ],
   },
@@ -276,8 +421,8 @@ export async function generateMetadata({ params }) {
   if (!service) return { title: "Not Found" };
 
   return {
-    title: `${service.title} Services | Divo`,
-    description: service.description,
+    title: service.metaTitle || `${service.title} Services | Divo`,
+    description: service.metaDescription || service.description,
     alternates: { canonical: `/services/${slug}` },
     openGraph: {
       title: `${service.title} | Divo`,
@@ -435,6 +580,142 @@ export default async function ServiceDetailPage({ params }) {
         </div>
 
         <QuoteEstimator />
+
+        {/* Service Options & Deliverables */}
+        {service.options && (
+          <div className="mt-12 mb-12">
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {service.optionsTitle || "Service Options & Packages"}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {service.options.map((opt) => (
+                <div key={opt.name} className="rounded-2xl bg-white border border-slate-200/80 p-6 shadow-xs flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-lg font-bold text-[#0F172A] mb-1.5" style={{ fontFamily: "var(--font-heading)" }}>
+                      {opt.name}
+                    </h3>
+                    <div className="text-xs font-bold text-[#2563EB] mb-3">{opt.price}</div>
+                    <p className="text-xs text-slate-500 mb-3">
+                      <span className="font-semibold text-slate-700">Best for:</span> {opt.bestFor}
+                    </p>
+                    <p className="text-slate-600 text-sm leading-relaxed">{opt.includes}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Real Project Breakdown */}
+        {service.projectBreakdown && (
+          <div className="mb-12 rounded-3xl bg-[#F8FAFC] border border-slate-200/80 p-7 sm:p-9">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+              Real Project Breakdown
+            </div>
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-6"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {service.projectBreakdown.client}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-5">
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Problem</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{service.projectBreakdown.problem}</p>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-2">What We Did</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{service.projectBreakdown.whatWeDid}</p>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/80 p-5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#10D95E] mb-2">What Changed</div>
+                <p className="text-slate-600 text-sm leading-relaxed">{service.projectBreakdown.whatChanged}</p>
+              </div>
+            </div>
+            <Link
+              href={service.projectBreakdown.href}
+              className="text-sm font-semibold text-[#2563EB] hover:underline"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              View full project case study →
+            </Link>
+          </div>
+        )}
+
+        {/* Deep-Dive Strategy Questions */}
+        {service.deepDiveSections && (
+          <div className="mb-12">
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-5"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              {service.deepDiveTitle}
+            </h2>
+            <div className="space-y-4">
+              {service.deepDiveSections.map((sec) => (
+                <div key={sec.q} className="rounded-2xl bg-white border border-slate-200/80 p-6 shadow-xs">
+                  <h3 className="text-lg font-bold text-[#0F172A] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+                    {sec.q}
+                  </h3>
+                  <p className="text-slate-600 text-sm sm:text-base leading-relaxed">{sec.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Direct Phone, WhatsApp & Support Hours */}
+        {service.contactBlock && (
+          <div className="mb-12 rounded-3xl bg-blue-50/60 border border-blue-100 p-7 sm:p-9 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+              <div className="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-1">
+                Talk Directly With Divo
+              </div>
+              <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
+                Call or WhatsApp {SITE_CONFIG.phone}
+              </h2>
+              <p className="text-slate-600 text-sm">
+                Our team answers inquiries Monday to Saturday, 10:00 AM – 7:00 PM IST. Email: {SITE_CONFIG.email}
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <a
+                href={`tel:${SITE_CONFIG.phone.replace(/\s+/g, "")}`}
+                className="btn-outline"
+              >
+                Call {SITE_CONFIG.phone}
+              </a>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-lime"
+              >
+                WhatsApp Now ↗
+              </a>
+            </div>
+          </div>
+        )}
+
+        {/* Related Services */}
+        {service.relatedLinks && service.relatedLinks.length > 0 && (
+          <div className="mb-12 flex flex-wrap items-center gap-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Related Services:</span>
+            {service.relatedLinks.map((rl) => (
+              <Link
+                key={rl.href}
+                href={rl.href}
+                className="px-4 py-2 rounded-full bg-slate-100 text-xs font-semibold text-[#0F172A] hover:bg-blue-50 hover:text-[#2563EB] transition-colors"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                {rl.label} →
+              </Link>
+            ))}
+          </div>
+        )}
 
         {/* Service FAQs */}
         <div className="mt-12">
